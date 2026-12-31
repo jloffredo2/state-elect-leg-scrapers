@@ -345,11 +345,48 @@ def process_session(s, bill_list):
 
     return pd.concat(text_links_local, ignore_index=True)
 
+LINKS_FILE = "GA/output/ga_bill_text_links.csv"
+
+
+def save_links(new_links):
+    """Add text links to ga_bill_text_links.csv, keeping rows already there."""
+    if os.path.exists(LINKS_FILE):
+        new_links = pd.concat([pd.read_csv(LINKS_FILE), new_links], ignore_index=True)
+    new_links = new_links.drop_duplicates(subset=["uuid", "text_version"], keep="first")
+    new_links.to_csv(LINKS_FILE + ".tmp", index=False)
+    os.replace(LINKS_FILE + ".tmp", LINKS_FILE)
+
+
+def links_only(bill_list, uuids=None):
+    """Text links (no votes, sponsors or history) for bills not yet in ga_bill_text_links.csv."""
+    have = set(pd.read_csv(LINKS_FILE)["uuid"]) if os.path.exists(LINKS_FILE) else set()
+    todo = bill_list[~bill_list["UUID"].isin(have)]
+    if uuids:
+        todo = todo[todo["UUID"].isin(uuids)]
+    lservice = get_client("Legislation").service
+    links = []
+    for _, row in todo.iterrows():
+        instrument = backoff(lservice.GetLegislationDetail, int(row["ga_id"]))
+        versions = instrument.Versions["DocumentDescription"] if instrument.Versions else []
+        df = get_bill_text_link(row["UUID"], versions)
+        df["description"] = [v["Description"] for v in versions]
+        links.append(df)
+    if links:
+        save_links(pd.concat(links, ignore_index=True))
+    logging.info(f"Text links for {len(links)} bills")
+
+
 # === Main Execution ===
+# python GA/code/scrape_bills.py              full scrape of bills without metadata
+# python GA/code/scrape_bills.py links-only [UUID ...]   text links only
 if __name__ == "__main__":
+    import sys
     logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 
     bill_list = pd.read_csv("GA/output/ga_legislation_by_session_merged.csv")
+    if len(sys.argv) > 1 and sys.argv[1] == "links-only":
+        links_only(bill_list, sys.argv[2:])
+        sys.exit(0)
     metadata_dir = "GA/output/bill_metadata"
     existing_uuids = {filename.removesuffix(".json") for filename in os.listdir(metadata_dir)}
 
@@ -369,5 +406,4 @@ if __name__ == "__main__":
             except Exception as exc:
                 logging.error(f"{s} generated an exception: {exc}")
 
-    final_text_links = pd.concat(all_text_links, ignore_index=True)
-    final_text_links.to_csv("GA/output/ga_bill_text_links.csv", index=False)
+    save_links(pd.concat(all_text_links, ignore_index=True))

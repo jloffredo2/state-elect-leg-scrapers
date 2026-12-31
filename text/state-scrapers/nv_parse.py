@@ -171,8 +171,8 @@ async def main():
 
     logging.info(f"Processing {len(pdf_paths)} files with async Claude...")
 
-    # Limit to 6 concurrent jobs
-    semaphore = asyncio.Semaphore(6)
+    # Limit to 8 concurrent jobs
+    semaphore = asyncio.Semaphore(8)
 
     tasks = [scrape_text(path, semaphore) for path in pdf_paths]
     results = await asyncio.gather(*tasks)

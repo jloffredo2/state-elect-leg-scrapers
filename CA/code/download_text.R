@@ -17,6 +17,28 @@ library(fs)
 
 plan(multisession, workers = 11)
 
+# Some leginfo pages print the digest and bill body twice in a row (e.g. SB 37 2007-08 enrolled);
+# drop a run of 3+ lines that repeats the run just before it.
+drop_repeated_blocks <- function(text) {
+  lines <- str_split_1(text, "\n")
+  key <- str_squish(lines)
+  i <- 1
+  while (i <= length(lines)) {
+    max_p <- (length(lines) - i + 1) %/% 2
+    hit <- FALSE
+    for (p in rev(seq_len(max_p))) {
+      if (p >= 3 && all(key[i:(i + p - 1)] == key[(i + p):(i + 2 * p - 1)]) && any(key[i:(i + p - 1)] != "")) {
+        lines <- lines[-((i + p):(i + 2 * p - 1))]
+        key <- key[-((i + p):(i + 2 * p - 1))]
+        hit <- TRUE
+        break
+      }
+    }
+    if (!hit) i <- i + 1
+  }
+  str_flatten(lines, "\n")
+}
+
 scrape_text <- function(UUID, session, url){
   TEXT_OUTPUT_PATH <- '/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/california'
   
@@ -33,7 +55,7 @@ scrape_text <- function(UUID, session, url){
   
   lapply(text_links, function(link) {
     page <- read_html(link)
-    text <- page |> html_element("pre") |> html_text2() |> str_trim() |> str_squish()
+    text <- page |> html_element("pre") |> html_text2() |> drop_repeated_blocks() |> str_trim() |> str_squish()
     
     file_name <- basename(link) |> str_remove(".html")
     dest_file_path <- glue("{TEXT_OUTPUT_PATH}/{UUID}/{file_name}.txt")

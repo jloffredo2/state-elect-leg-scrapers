@@ -1,50 +1,101 @@
 UUID,ga_id,session,bill_number,caption
+GA2001H110,2388,2001_02,HB 110,Elections Code; amend
 GA2001H111,2389,2001_02,HB 111,Elections; time for closing of polls; certain cities
 GA2001H112,2391,2001_02,HB 112,Elections; absentee voting; amend provisions
 GA2001H113,2392,2001_02,HB 113,Elections; recount or recanvass of votes; amend provisions
 GA2001H177,2539,2001_02,HB 177,Elections; absentee voting; campaign activity restrictions
 GA2001H182,2558,2001_02,HB 182,Elections; procedure for certain unopposed primary candidates
+GA2001H188,2565,2001_02,HB 188,Voter Choice and  Election Access Reform; enact
+GA2001H23,2235,2001_02,HB 23,Elections; age of children in voting booths with parents
+GA2001H41,2326,2001_02,HB 41,Election fraud; governor reward for information
+GA2001H45,2329,2001_02,HB 45,Election fraud; governor provide rewards to persons reporting
+GA2001H479,3223,2001_02,HB 479,Elections; amend provisions
 GA2001H688,3688,2001_02,HB 688,Elections; certain driver's license or ID card; proof of voter registration
+GA2001H814,4072,2001_02,HB 814,Voter Choice and Election Access Reform Act of 2001; enact
 GA2001H839,4132,2001_02,HB 839,Voter Choice and Ballot Retention Reform Act of 2001; enact
 GA2001S212,3611,2001_02,SB 212,"Elections; voting by paper ballot or optical scan voting systems; revise methods, procedures"
 GA2001S213,3612,2001_02,SB 213,"Elections, Primaries and Voting; comprehensive revisions; 21st Century Voting Commission to review equipment"
 GA2001S8,2236,2001_02,SB 8,"Voters; photographic ID at polling places; eliminate affidavit in lieu of ID
 (PF)"
 GA2002H1092,5455,2001_02,HB 1092,Polling places; elections; prohibit voice amplification devices
+GA2002H1120,5513,2001_02,HB 1120,Elections; qualifying period; federal declaration of emergency
 GA2002H1213,5837,2001_02,HB 1213,Elections and primaries; amend provisions
+GA2002H1305,6073,2001_02,HB 1305,Elections; nomination of candidates by petition; number of signers required
 GA2002H1335,6165,2001_02,HB 1335,"Voter registration; application through Department of Natural Resources; hunting, fishing, trapping licenses"
 GA2002H1554,6665,2001_02,HB 1554,Elections; political party primaries; procedures
 GA2002H1770,7410,2001_02,HB 1770,Elections; on-site absentee voting period; provisions
 GA2002S414,6016,2001_02,SB 414,Elections; balloting and voting; state shall furnish uniform system of direct recording electronic (DRE) equipment by 2004
 GA2003H114,8134,2003_04,HB 114,Election superintendent; office to remain open until ballots are counted
 GA2003H128,8171,2003_04,HB 128,Elections; absentee voting; provisions
+GA2003H14,7957,2003_04,HB 14,Election fraud; information leading to arrest; reward
+GA2003H27,7979,2003_04,HB 27,Elections; political party candidates; nominate by plurality vote
 GA2003H28,7980,2003_04,HB 28,Voter registration; declare political party; primaries; vote declared party ballot only
+GA2003H355,8705,2003_04,HB 355,Voter Choice and Election Access Reform Act of 2003; enact
+GA2003H405,8841,2003_04,HB 405,Elected public officers; residency requirements; oath and affidavit
+GA2003H408,8844,2003_04,HB 408,Candidates for nonjudicial offices in nonpartisan election; provisions
+GA2003H427,8891,2003_04,HB 427,Elections; direct recording electronic voting systems; amend provisions
+GA2003H723,9584,2003_04,HB 723,Elections; petition candidates; notification of requirements
 GA2003H752,9651,2003_04,HB 752,Elections; on-site absentee voting; provisions
+GA2003S128,8671,2003_04,SB 128,Elections and run-off elections; candidates receiving majority of votes shall be elected
+GA2003S153,8868,2003_04,SB 153,Election; qualifying fees; county officials; calculation
 GA2003S258,9497,2003_04,SB 258,Elections; conversion to direct recording electronic (DRE) voting systems; absentee ballot oath; handicapped assistance; polling places
+GA2003S340,9978,2003_04,SB 340,Voting; direct recorded electronic voting systems; provide voter printed record of the vote cast
+GA2004H1142,11106,2003_04,HB 1142,Elections; candidate qualification challenges; amend provisions
+GA2004H1228,11312,2003_04,HB 1228,Voting precincts; boundaries; gated community or planned unit development
+GA2004H1481,12045,2003_04,HB 1481,Elections; voting precinct; boundaries; gated community
 GA2004H49,8032,2003_04,HB 49,Elections; campaign activities; prohibit on certain grounds
+GA2004H729,9595,2003_04,HB 729,Elections; superior court clerks; nonpartisan
 GA2004S500,11826,2003_04,SB 500,Electronic Voting System; permanent paper record; recounts/election proceedings
+GA2004S533,12169,2003_04,SB 533,Voter Choice/Election Access Reform Act; political bodies nominate candidates
+GA2004S534,12191,2003_04,SB 534,Poll Officers; residents of the county/municipality served; remove requirements
 GA2004S541,12241,2003_04,SB 541,"Voters; application for fishing, hunting serve as registration; procedures"
+GA2004S552,12334,2003_04,SB 552,Elections; nominees of political parties may not change party affiliation
 GA2005H219,14387,2005_06,HB 219,Elections; absentee voting; certain campaign activities; restrictions
 GA2005H229,14398,2005_06,HB 229,Elections; absentee elector; extend time for advanced voting
+GA2005H244,14446,2005_06,HB 244,Elections and voting; amend provisions
 GA2005H33,13976,2005_06,HB 33,Election superintendent; office to remain open until ballots are counted
+GA2005H580,15243,2005_06,HB 580,Electronic recording voting systems; permanent paper records; provisions
+GA2005H597,15264,2005_06,HB 597,Elections; amend provisions
 GA2005H61,14039,2005_06,HB 61,Elections and primaries; change form of official primary ballots
+GA2005H66,14045,2005_06,HB 66,Elections; candidate qualification challenges; amend provisions
+GA2005H740,15791,2005_06,HB 740,Electronic voting systems; require permanent paper record
 GA2005H743,15794,2005_06,HB 743,Elections; absentee elector; time for advanced voting
+GA2005H75,14066,2005_06,HB 75,Elections; certain violations of provisions; prohibit certain activities
+GA2005H790,15941,2005_06,HB 790,Electronic voting systems; require permanent paper record
 GA2005H882,16382,2005_06,HB 882,Elections; photographs on voter registration cards; provisions
+GA2005H89,14109,2005_06,HB 89,Elections; withdrawal of candidates; amend provisions
+GA2005H927,16758,2005_06,HB 927,Elections; nomination of candidates by petition; amend provisions
+GA2005S222,15171,2005_06,SB 222,"Electronic Recording Voting Systems; 
+produce permanent paper record"
+GA2005S84,14333,2005_06,SB 84,Polls; change forms of identification
 GA2006H1015,17226,2005_06,HB 1015,Absentee elector; advance voting; amend provisions
 GA2006H1045,17313,2005_06,HB 1045,Absentee voting; casting of ballot; provisions
 GA2006H1165,17620,2005_06,HB 1165,Election day registration; provide
+GA2006H1245,17908,2005_06,HB 1245,Special elections; certain General Assembly vacancies; change procedures
 GA2006H1286,17972,2005_06,HB 1286,Elections; absentee ballots; provisions
+GA2006H1435,18591,2005_06,HB 1435,Voting; persons with disabilities; provisions
 GA2006H1607,19287,2005_06,HB 1607,Elections and primaries; candidates; provisions
+GA2006S367,17029,2005_06,SB 367,"Georgia Accuracy in Elections Act; require all electronic 
+recording voting systems to produce a permanent paper record (PF)"
 GA2006S409,17216,2005_06,SB 409,Elections; require courts to determine contested elections/primaries on expedited basis
 GA2006S517,17857,2005_06,SB 517,Voters Registration; Secretary of State; annually compare electors list with federal databases; ensure accuracy
 GA2006S590,18583,2005_06,SB 590,Voter Registration; participation by nonauthorized private entities
+GA2006S591,18589,2005_06,SB 591,Georgia Vote Count Protection Act; permanent tangible paper record
 GA2007H205,20775,2007_08,HB 205,Election day; registration; provisions
 GA2007H43,20351,2007_08,HB 43,Voter registration; proof of citizenship; require
 GA2007H487,21526,2007_08,HB 487,Elections; primaries; voting; provisions
+GA2007H60,20372,2007_08,HB 60,Elections; hearings challenging candidate's qualifications; provisions
 GA2007H62,20364,2007_08,HB 62,Elections; absentee voting; casting of ballots; change provisions
+GA2007H630,21929,2007_08,HB 630,Agreement Among the States to Elect the President by National Popular Vote; enact
+GA2007H8,20254,2007_08,HB 8,Elections; tampering of electronic voting machines; increase penalty
 GA2007H858,22964,2007_08,HB 858,Elections; optical scan ballots; provisions
+GA2007H859,22965,2007_08,HB 859,Elections; electronic recording voting systems; provisions
+GA2007H9,20252,2007_08,HB 9,Electronic recording voting systems; permanent paper record; require
+GA2007HR128,20820,2007_08,HR 128,Persons convicted of certain felonies; voting provisions; amend - CA
 GA2007S194,21557,2007_08,SB 194,"Election; county election superintendent; tabulation of absentee ballots; prior to the close of the polls on the day of primary, election or runoff"
 GA2007S264,21980,2007_08,SB 264,Elections/Primaries; qualify for a party's nomination/run for public office; provide certain requirements
+GA2007S40,20515,2007_08,SB 40,Elections; fraudulent acts; increase penalties
+GA2007SR4,20248,2007_08,SR 4,Electoral Process; right to register and vote; procedures (CA) PF
 GA2008H1112,23788,2007_08,HB 1112,Elections and primaries; municipal election superintendents; provisions
 GA2008H1143,23920,2007_08,HB 1143,Voter registration and elector data; costs of copying; provide certain exemptions
 GA2008H1175,24030,2007_08,HB 1175,Elections; voter registration; proof of United States citizenship; provisions
@@ -52,14 +103,25 @@ GA2008H1372,24729,2007_08,HB 1372,Elections; superintendent establish polling pl
 GA2008H205,20775,2007_08,HB 205,Election day; registration; provisions
 GA2008H43,20351,2007_08,HB 43,Voter registration; proof of citizenship; require
 GA2008H487,21526,2007_08,HB 487,Elections; primaries; voting; provisions
+GA2008H60,20372,2007_08,HB 60,Elections; hearings challenging candidate's qualifications; provisions
 GA2008H62,20364,2007_08,HB 62,Elections; absentee voting; casting of ballots; change provisions
+GA2008H630,21929,2007_08,HB 630,Agreement Among the States to Elect the President by National Popular Vote; enact
+GA2008H8,20254,2007_08,HB 8,Elections; tampering of electronic voting machines; increase penalty
 GA2008H858,22964,2007_08,HB 858,Elections; optical scan ballots; provisions
+GA2008H859,22965,2007_08,HB 859,Elections; electronic recording voting systems; provisions
+GA2008H9,20252,2007_08,HB 9,Electronic recording voting systems; permanent paper record; require
+GA2008HR123,20777,2007_08,HR 123,Incarcerated persons; moral turpitude felonies; prohibit voting - CA
+GA2008HR128,20820,2007_08,HR 128,Persons convicted of certain felonies; voting provisions; amend - CA
 GA2008S264,21980,2007_08,SB 264,Elections/Primaries; qualify for a party's nomination/run for public office; provide certain requirements
 GA2008S387,23584,2007_08,SB 387,Absentee Ballots; allow electors to request/cast without stating a reason; allow electronic submission of requests by certain electors
 GA2008S422,23838,2007_08,SB 422,Elections; establish polling places outside the boundaries of precincts
+GA2008SR4,20248,2007_08,SR 4,Electoral Process; right to register and vote; procedures (CA) PF
 GA2009H139,26170,2009_10,HB 139,Voter registration; proof of citizenship; provisions
 GA2009H209,26397,2009_10,HB 209,Vote; proof of identity; valid student identification; provide
+GA2009H225,26436,2009_10,HB 225,Elections; handled by state registered voters; require
+GA2009H227,26439,2009_10,HB 227,Elections; address confidentiality; provisions
 GA2009H268,26521,2009_10,HB 268,Elections; superintendent establish polling places outside of boundaries; authorize
+GA2009H408,26986,2009_10,HB 408,Agreement Among the States to Elect the President by National Popular Vote; enact
 GA2009H45,25944,2009_10,HB 45,Elections and primaries; voter registration; proof of United States citizenship; provisions
 GA2009H540,27454,2009_10,HB 540,Elections; remove references to ballot cards; provisions
 GA2009H548,27462,2009_10,HB 548,Elections; conduct at polling places; text messaging or mobile devices; prohibit
@@ -67,74 +129,171 @@ GA2009H665,27820,2009_10,HB 665,Elections; 2010 pilot program; electronic transm
 GA2009H780,28236,2009_10,HB 780,Elections; electronic voting systems; tabulate absentee votes when polls open; authorize
 GA2009H848,28654,2009_10,HB 848,Elections; presidential preference primary; change date
 GA2009H86,26068,2009_10,HB 86,Elections; absentee ballots; returns be made by precinct; provide
+GA2009HR12,25929,2009_10,HR 12,Eligibility to vote; verification of citizenship; provisions - CA
 GA2009HR22,25948,2009_10,HR 22,Public office; elections; vote by secret ballot; provisions - CA
+GA2009HR76,26122,2009_10,HR 76,Incarcerated persons; moral turpitude felonies; vote; provide - CA
+GA2009S11,25903,2009_10,SB 11,Pardons and Paroles; general rule making power; certificate of restoration of voting rights;  person convicted of felony
+GA2009S126,26740,2009_10,SB 126,Elections; party's nomination/run for public office; provide for certain requirements to qualify
+GA2009S134,26873,2009_10,SB 134,Elections; enact Agreement Among the States to Elect the President by National Popular Vote; establish an interstate compact
+GA2009S14,25912,2009_10,SB 14,Local Boards of Education; no person on the national/state sex offender registry shall be eligible for election/service on board
 GA2009S17,25920,2009_10,SB 17,"Election; increase filing fees/fines for campaign, financial, and lobbyist disclosure reports that are filed late"
 GA2009S185,27270,2009_10,SB 185,Elections; polling places outside the boundaries of precincts
+GA2009S33,26147,2009_10,SB 33,Elections; require candidate for public office to be in compliance with disclosure requirements
+GA2009S35,26152,2009_10,SB 35,Election; require a candidate to affirm that his/her residence is within the district which he/she shall be elected to serve
 GA2009S86,26551,2009_10,SB 86,Voters; applying to register to vote; persons shall provide proof of U.S. citizenship prior to acceptance of registration
 GA2009SR108,26420,2009_10,SR 108,Election; right of secret ballot-CA
+GA2010H1032,29337,2009_10,HB 1032,Elections; rotation of candidate names; provide
 GA2010H1073,29562,2009_10,HB 1073,Elections; absentee ballots to uniformed and overseas voters; provisions
 GA2010H1141,29792,2009_10,HB 1141,Elections; number of signatures for ballot access; reduce
+GA2010H1215,30004,2009_10,HB 1215,Elections; use of direct recording electronic voting systems and machines; eliminate
+GA2010H1253,30161,2009_10,HB 1253,Georgia Election Code; general elections held in years specified by law; provide
 GA2010H1257,30165,2009_10,HB 1257,Elections; require candidates to file nomination petitions for ballot access; remove
 GA2010H1335,30390,2009_10,HB 1335,Voter registration; any qualified 16 year old student may preregister; provisions
+GA2010H1367,30617,2009_10,HB 1367,Elections; independent candidates have additional qualifying period; provide
 GA2010H139,26170,2009_10,HB 139,Voter registration; proof of citizenship; provisions
 GA2010H1425,30866,2009_10,HB 1425,Elections; candidates file nomination petitions for ballot access; remove requirement
+GA2010H1516,31590,2009_10,HB 1516,Presidential Preference Primary; establish candidate qualifications; provide
 GA2010H209,26397,2009_10,HB 209,Vote; proof of identity; valid student identification; provide
+GA2010H225,26436,2009_10,HB 225,Elections; handled by state registered voters; require
 GA2010H268,26521,2009_10,HB 268,Elections; superintendent establish polling places outside of boundaries; authorize
+GA2010H408,26986,2009_10,HB 408,Agreement Among the States to Elect the President by National Popular Vote; enact
 GA2010H45,25944,2009_10,HB 45,Elections and primaries; voter registration; proof of United States citizenship; provisions
 GA2010H540,27454,2009_10,HB 540,Elections; remove references to ballot cards; provisions
 GA2010H548,27462,2009_10,HB 548,Elections; conduct at polling places; text messaging or mobile devices; prohibit
 GA2010H665,27820,2009_10,HB 665,Elections; 2010 pilot program; electronic transmission of absentee ballots; provisions
 GA2010H780,28236,2009_10,HB 780,Elections; electronic voting systems; tabulate absentee votes when polls open; authorize
 GA2010H848,28654,2009_10,HB 848,Elections; presidential preference primary; change date
+GA2010HR12,25929,2009_10,HR 12,Eligibility to vote; verification of citizenship; provisions - CA
+GA2010HR76,26122,2009_10,HR 76,Incarcerated persons; moral turpitude felonies; vote; provide - CA
+GA2010S11,25903,2009_10,SB 11,Pardons and Paroles; general rule making power; certificate of restoration of voting rights;  person convicted of felony
+GA2010S126,26740,2009_10,SB 126,Elections; party's nomination/run for public office; provide for certain requirements to qualify
+GA2010S134,26873,2009_10,SB 134,Elections; enact Agreement Among the States to Elect the President by National Popular Vote; establish an interstate compact
 GA2010S17,25920,2009_10,SB 17,"Election; increase filing fees/fines for campaign, financial, and lobbyist disclosure reports that are filed late"
 GA2010S185,27270,2009_10,SB 185,Elections; polling places outside the boundaries of precincts
+GA2010S33,26147,2009_10,SB 33,Elections; require candidate for public office to be in compliance with disclosure requirements
 GA2010S348,29452,2009_10,SB 348,Election; permit absentee voting during a certain period preceding an election or primary
+GA2010S349,29454,2009_10,SB 349,"State Election Board; increase the number of members; qualifications, appointment, vacation of office/terms of office of such new members"
+GA2010S35,26152,2009_10,SB 35,Election; require a candidate to affirm that his/her residence is within the district which he/she shall be elected to serve
 GA2010S359,29532,2009_10,SB 359,Voter Choice and Ballot Access Act; political bodies may nominate candidates for public office without necessity of a nomination petition
 GA2010S406,29896,2009_10,SB 406,Elections; provide for online voter registration; procedures
 GA2010S434,30066,2009_10,SB 434,"Elections; provide municipalities shall use same precinct lines, polling places as the counties in which municipalities located"
 GA2010SR108,26420,2009_10,SR 108,Election; right of secret ballot-CA
 GA2011H138,32321,2011_12,HB 138,Elections; in-person absentee balloting; provide limitations
+GA2011H143,32343,2011_12,HB 143,"Elections; revise, modernize, and correct errors or omissions"
+GA2011H158,32366,2011_12,HB 158,Elections; nonpartisan election; change date
+GA2011H262,32791,2011_12,HB 262,Elections; add 1 percent judicial qualifying fee to fund the Commission; provide
+GA2011H302,32917,2011_12,HB 302,Elections; certain 2012 elections and qualifying; adjust dates
+GA2011H335,33049,2011_12,HB 335,"Doraville, City of; tax levies and elections; change certain provisions"
+GA2011H37,32030,2011_12,HB 37,Elections; President and Vice President candidates meet Constitutional qualifications; provide
+GA2011H401,33230,2011_12,HB 401,Presidential Eligibility Assurance Act; enact
+GA2011H410,33239,2011_12,HB 410,"Suwanee, City of; term vacant upon election to another office; provide"
+GA2011H415,33272,2011_12,HB 415,Jury Composition Reform Act of 2011; enact
+GA2011H438,33330,2011_12,HB 438,Elections; independent candidates have additional qualifying period; provide
+GA2011H439,33331,2011_12,HB 439,Elections; incumbent qualify for reelection as independent without petition; provide
+GA2011H454,33403,2011_12,HB 454,Presidential preference primary; date and publishing of candidates list; provide
 GA2011H494,33549,2011_12,HB 494,Elections; political body and independent candidates file petition for ballot access; remove requirement
+GA2011H667,34618,2011_12,HB 667,Agreement Among the States to Elect the President by National Popular Vote; enact
+GA2011H68,32116,2011_12,HB 68,Elections; special election; modify provisions
 GA2011H92,32221,2011_12,HB 92,Elections; in-person absentee balloting; provide limitations
+GA2011HR7,31992,2011_12,HR 7,Elective public office; person appointed to vacancy not eligible for election; provide - CA
+GA2011HR7,31992,2011_12,HR 7,Elective public office; person appointed to vacancy not eligible for election; provide - CA
+GA2011HR72,32229,2011_12,HR 72,Felony; certain convicted may register to vote; provisions - CA
+GA2011HR792,34214,2011_12,HR 792,House Study Committee on the National Popular Vote Initiative; create
 GA2011S101,32790,2011_12,SB 101,Elections; poll officers; provide for the Student Teen Election Participant program
+GA2011S109,32872,2011_12,SB 109,Elections; adjust dates for certain elections to be held 2012; dates for qualifying for elections
+GA2011S198,33402,2011_12,SB 198,Elections; definitions; cover all disabilities in providing assistance in voting
+GA2011S201,33422,2011_12,SB 201,Henry County; board of commissioners; terms of office; change method of filling vacancies
 GA2011S82,32733,2011_12,SB 82,Elections; provide for oaths of election superintendents/supervisors and designees of board of election
 GA2011S92,32754,2011_12,SB 92,Elections; provide limitations on when in-person absentee balloting may be conducted; advance voting
 GA2012H1228,36896,2011_12,HB 1228,Primaries and elections; use of direct recording electronic (DRE) voting systems and voting machines; eliminate
 GA2012H138,32321,2011_12,HB 138,Elections; in-person absentee balloting; provide limitations
+GA2012H143,32343,2011_12,HB 143,"Elections; revise, modernize, and correct errors or omissions"
+GA2012H158,32366,2011_12,HB 158,Elections; nonpartisan election; change date
+GA2012H262,32791,2011_12,HB 262,Elections; add 1 percent judicial qualifying fee to fund the Commission; provide
+GA2012H302,32917,2011_12,HB 302,Elections; certain 2012 elections and qualifying; adjust dates
+GA2012H335,33049,2011_12,HB 335,"Doraville, City of; tax levies and elections; change certain provisions"
+GA2012H37,32030,2011_12,HB 37,Elections; President and Vice President candidates meet Constitutional qualifications; provide
+GA2012H401,33230,2011_12,HB 401,Presidential Eligibility Assurance Act; enact
+GA2012H410,33239,2011_12,HB 410,"Suwanee, City of; term vacant upon election to another office; provide"
+GA2012H415,33272,2011_12,HB 415,Jury Composition Reform Act of 2011; enact
+GA2012H438,33330,2011_12,HB 438,Elections; independent candidates have additional qualifying period; provide
+GA2012H439,33331,2011_12,HB 439,Elections; incumbent qualify for reelection as independent without petition; provide
+GA2012H454,33403,2011_12,HB 454,Presidential preference primary; date and publishing of candidates list; provide
 GA2012H494,33549,2011_12,HB 494,Elections; political body and independent candidates file petition for ballot access; remove requirement
+GA2012H667,34618,2011_12,HB 667,Agreement Among the States to Elect the President by National Popular Vote; enact
+GA2012H68,32116,2011_12,HB 68,Elections; special election; modify provisions
 GA2012H707,35077,2011_12,HB 707,Elections; valid student identification card with photograph to vote; provide
+GA2012H725,35107,2011_12,HB 725,Elections; selection and qualification of candidates and presidential electors; provisions
 GA2012H899,35643,2011_12,HB 899,Primaries and elections; dates of nonpartisan elections; provide
 GA2012H92,32221,2011_12,HB 92,Elections; in-person absentee balloting; provide limitations
 GA2012H939,35803,2011_12,HB 939,Primaries and elections; candidate disqualification is result of error then qualifying fee may be refunded; provide
 GA2012H949,35831,2011_12,HB 949,Primaries and elections; number of signatures for certain petitions shall be based on the turnout in last presidential election; provide
+GA2012HR1130,35128,2011_12,HR 1130,United States Congress; repeal Seventeenth Amendment to Constitution; urge
+GA2012HR7,31992,2011_12,HR 7,Elective public office; person appointed to vacancy not eligible for election; provide - CA
+GA2012HR72,32229,2011_12,HR 72,Felony; certain convicted may register to vote; provisions - CA
+GA2012HR792,34214,2011_12,HR 792,House Study Committee on the National Popular Vote Initiative; create
 GA2012S101,32790,2011_12,SB 101,Elections; poll officers; provide for the Student Teen Election Participant program
+GA2012S109,32872,2011_12,SB 109,Elections; adjust dates for certain elections to be held 2012; dates for qualifying for elections
+GA2012S198,33402,2011_12,SB 198,Elections; definitions; cover all disabilities in providing assistance in voting
+GA2012S201,33422,2011_12,SB 201,Henry County; board of commissioners; terms of office; change method of filling vacancies
+GA2012S298,35010,2011_12,SB 298,Elections; nonpartisan elections; consolidated governments; shall be held in conjunction with November general election (PF)
 GA2012S325,35267,2011_12,SB 325,Elections; provide for online voter registration; conditions and requirements
 GA2012S326,35268,2011_12,SB 326,Elections; provide for election day voter registration and voting; procedures and methods
+GA2012S377,35600,2011_12,SB 377,Elections; provide circulators of petitions shall be required to verify the identity of persons signing the petition
+GA2012S457,36184,2011_12,SB 457,Elections; provide all offices in this state shall be elected on a partisan basis; exceptions; referendums and procedures
+GA2012S510,36688,2011_12,SB 510,State Board of Pardons and Paroles; issue a certificate of restoration of voting rights; convicted of a felony involving moral turpitude
 GA2012S82,32733,2011_12,SB 82,Elections; provide for oaths of election superintendents/supervisors and designees of board of election
 GA2012S92,32754,2011_12,SB 92,Elections; provide limitations on when in-person absentee balloting may be conducted; advance voting
+GA2013H220,38406,2013_14,HB 220,Crisp County; Board of Commissioners; change descriptions of districts
+GA2013H87,37943,2013_14,HB 87,Elections; use of the boundaries of a gated community as the boundaries of a precinct; authorize
 GA2013HR108,38202,2013_14,HR 108,Public office elections; right of individuals to vote by secret ballot shall be guaranteed; require - CA
+GA2013HR741,39904,2013_14,HR 741,Supreme Court of the United States; affirm clear constitutionality of Section 5 of federal Voting Rights Act of 1965; request support
+GA2013S102,38357,2013_14,SB 102,Elections; Secretary of State; modify the training of certain election registrars and superintendents of elections
+GA2013S175,38909,2013_14,SB 175,General Assembly; general provisions
+GA2013S184,38986,2013_14,SB 184,Election; provide that all offices in this state shall be elected on a partisan basis
 GA2013S44,37842,2013_14,SB 44,Elections; provide for election day voter registration and voting
+GA2013S45,37843,2013_14,SB 45,Voting; change the time periods for advance voting
+GA2013S50,37849,2013_14,SB 50,Election; change time periods for advance voting
+GA2013SR59,38013,2013_14,SR 59,State Board of Pardon and Paroles; urged to issue a Certificate of Restoration of Voting Rights; completion of criminal sentence
 GA2014H1043,41608,2013_14,HB 1043,Henry County; Board of Elections and Registration; provide process for removing the elections supervisor for cause; provisions
+GA2014H1125,42156,2013_14,HB 1125,Special elections; present question to voters regarding imposition or extension of local option sales and use tax or approval of issuance of bonds held only on Tuesday after first Monday in November; provide
+GA2014H220,38406,2013_14,HB 220,Crisp County; Board of Commissioners; change descriptions of districts
+GA2014H800,40717,2013_14,HB 800,Lanier County; probate judge; provide nonpartisan elections
+GA2014H831,40786,2013_14,HB 831,Elections; nonpartisan election of judges of probate court and chief magistrates; provide
+GA2014H834,40789,2013_14,HB 834,Bonded debt; population Act provision relating to dates of bond elections; repeal
 GA2014H852,40881,2013_14,HB 852,Absentee voting; candidate in election or primary entitled to inspect and reproduce ballots for certain period of time after election or primary; provide
+GA2014H87,37943,2013_14,HB 87,Elections; use of the boundaries of a gated community as the boundaries of a precinct; authorize
 GA2014H891,40992,2013_14,HB 891,Elections; period for advance voting prior to municipal primary or election; change
 GA2014H942,41180,2013_14,HB 942,Online Voter Registration Act of 2014; enact
 GA2014H945,41183,2013_14,HB 945,Elections and primaries; provide portable voter registration; provisions
 GA2014HR108,38202,2013_14,HR 108,Public office elections; right of individuals to vote by secret ballot shall be guaranteed; require - CA
 GA2014HR1865,42422,2013_14,HR 1865,House Study Committee on Voter Registration and Voting; create
+GA2014HR741,39904,2013_14,HR 741,Supreme Court of the United States; affirm clear constitutionality of Section 5 of federal Voting Rights Act of 1965; request support
+GA2014S102,38357,2013_14,SB 102,Elections; Secretary of State; modify the training of certain election registrars and superintendents of elections
+GA2014S175,38909,2013_14,SB 175,General Assembly; general provisions
+GA2014S184,38986,2013_14,SB 184,Election; provide that all offices in this state shall be elected on a partisan basis
 GA2014S311,40758,2013_14,SB 311,Elections; remove certain requirements regarding proof of voter identity at the polls
 GA2014S315,40769,2013_14,SB 315,Elections; provide automatic voter registration in certain circumstances
+GA2014S357,41109,2013_14,SB 357,Elections; costs of special elections to fill vacancies in public offices shall be paid by the state
+GA2014S378,41355,2013_14,SB 378,General Assembly; voting qualification or prerequisite; provisions
 GA2014S390,41449,2013_14,SB 390,Elections; revise the dates for primaries and elections and runoffs
 GA2014S4,37740,2013_14,SB 4,Elections and Primaries; nonpartisan elections of clerks of superior court
 GA2014S4,37740,2013_14,SB 4,Elections and Primaries; nonpartisan elections of clerks of superior court
 GA2014S44,37842,2013_14,SB 44,Elections; provide for election day voter registration and voting
+GA2014S45,37843,2013_14,SB 45,Voting; change the time periods for advance voting
 GA2014S5,37741,2013_14,SB 5,Elections and Primaries; nonpartisan elections; district attorneys
 GA2014S5,37741,2013_14,SB 5,Elections and Primaries; nonpartisan elections; district attorneys
+GA2014S50,37849,2013_14,SB 50,Election; change time periods for advance voting
+GA2014S54,37890,2013_14,SB 54,Elections; provide for nonpartisan election of coroners; qualifying
 GA2014S6,37742,2013_14,SB 6,Elections and Primaries; nonpartisan elections; sheriffs
 GA2014S6,37742,2013_14,SB 6,Elections and Primaries; nonpartisan elections; sheriffs
 GA2014S8,37744,2013_14,SB 8,"Elections and Primaries; nonpartisan elections; tax commissioners, tax receivers, and tax collectors"
 GA2014S8,37744,2013_14,SB 8,"Elections and Primaries; nonpartisan elections; tax commissioners, tax receivers, and tax collectors"
 GA2014S9,37745,2013_14,SB 9,Elections and Primaries; nonpartisan elections; solicitors-general
 GA2014S9,37745,2013_14,SB 9,Elections and Primaries; nonpartisan elections; solicitors-general
+GA2014S95,38297,2013_14,SB 95,Elections; counties utilize a chief executive officer/county commission form of government; nonpartisan elections
+GA2014SR1236,42413,2013_14,SR 1236,Georgia Secretary of State; request to look into the feasibility of vote-by-phone in Georgia
+GA2014SR59,38013,2013_14,SR 59,State Board of Pardon and Paroles; urged to issue a Certificate of Restoration of Voting Rights; completion of criminal sentence
 GA2001H234,2674,2001_02,HB 234,Schools used as polling places; close on election day
 GA2001H305,2863,2001_02,HB 305,Pickens County; board of elections and registration; create
 GA2001H326,2902,2001_02,HB 326,Elections; publicly financed campaigns; voter information commission

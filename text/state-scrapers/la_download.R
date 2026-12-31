@@ -14,7 +14,6 @@ library(glue)
 library(fs)
 library(furrr)
 
-plan(multisession, workers = 11)
 
 build_url <- function(session, bill_number){
   glue("https://legis.la.gov/legis/BillInfo.aspx?s={session}&b={bill_number}")
@@ -40,13 +39,17 @@ scrape_text <- function(UUID, session, bill_number){
     text_landing <- page |> html_element('.ctl00_PageBody_MenuDocuments_3') |> html_attr('href')
     text_landing <- glue("https://legis.la.gov/legis/{text_landing}")  
 
-    text_links <- read_html(text_landing) |> html_nodes("a") |> html_attr("href")
+    # Only the version documents, not the site's navigation links; files already on disk are kept
+    text_links <- read_html(text_landing) |> html_nodes("a") |> html_attr("href") |> str_subset("ViewDocument\\.aspx")
     text_links <- glue("https://legis.la.gov/legis/{text_links}")
     
     lapply(text_links, function(link) {
       file_name <- basename(link) |> str_remove_all("ViewDocument.aspx\\?d=")
       file_path <- glue("{TEXT_OUTPUT_PATH}/{UUID}/{file_name}.pdf")
-      download.file(link, file_path, mode = "wb")
+      if (file_exists(file_path)) return(NULL)
+      Sys.sleep(1.2)
+      download.file(link, str_c(file_path, ".part"), mode = "wb", quiet = TRUE)
+      file_move(str_c(file_path, ".part"), file_path)
     })
   }
 }
@@ -86,9 +89,22 @@ master <- vrleg_master_file |>
   ) |>
   select(UUID, session, bill_number)
 
-master |>
-  filter(!(UUID %in% list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/louisiana"))) |>
-  future_pmap(scrape_text)
+# Optional CSV with a UUID column: just those bills, one at a time, all versions
+args <- commandArgs(trailingOnly = TRUE)
+text_dir <- "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/louisiana"
+if (length(args)) {
+  master |>
+    filter(UUID %in% read_csv(args[1], show_col_types = FALSE)$UUID) |>
+    pwalk(\(...) {
+      possibly(scrape_text, NULL)(...)
+      Sys.sleep(1.2)
+    })
+} else {
+  plan(multisession, workers = 11)
+  master |>
+    filter(!(UUID %in% list.files(path = text_dir))) |>
+    future_pmap(scrape_text)
+}
 
 bill_text_files <- data.frame(
   file_path = list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/louisiana", pattern = "*.pdf", full.names = TRUE, recursive = TRUE)) |>

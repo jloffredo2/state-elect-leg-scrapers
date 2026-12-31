@@ -213,7 +213,7 @@ scrape_text <- function(UUID, session, bill_number){
       
       filename <- basename(url) |> str_remove(".HTM")
       # Write the text to a file
-      write_lines(text, path = glue("{TEXT_OUTPUT_PATH}/{UUID}/{filename}_html.txt"))
+      write_lines(text, file = glue("{TEXT_OUTPUT_PATH}/{UUID}/{filename}_html.txt"))
     }
   }
   
@@ -255,6 +255,10 @@ master <- vrleg_master_file |>
   ) |>
   select(UUID, session, bill_number) |>
   distinct()
+
+# Optional CSV with a UUID column limits the run to those bills
+args <- commandArgs(trailingOnly = TRUE)
+if (length(args)) master <- master |> filter(UUID %in% read_csv(args[1], show_col_types = FALSE)$UUID)
 
 master |>
   filter(!(UUID %in% list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/vermont"))) |>

@@ -22,6 +22,16 @@ build_url <- function(session, bill_number) {
   glue("https://malegislature.gov/Bills/{session}/{bill_number}")
 }
 
+wayback_pdf <- function(url, pdf_file, out_file) {
+  avail <- httr::GET("https://archive.org/wayback/available", query = list(url = url)) |> httr::content()
+  snap <- avail$archived_snapshots$closest$url
+  if (is.null(snap)) return(invisible(NULL))
+  snap <- str_replace(snap, "/web/(\\d+)/", "/web/\\1id_/")
+  httr::GET(snap, httr::write_disk(pdf_file, overwrite = TRUE), httr::user_agent("academic research on state election bills"))
+  text <- system2("pdftotext", c("-enc", "UTF-8", shQuote(pdf_file), "-"), stdout = TRUE)
+  if (sum(str_count(text, "[A-Za-z]{2,}")) >= 60) write_lines(text, out_file)
+}
+
 scrape_text <- function(UUID, session, bill_number) {
   message(UUID)
   TEXT_OUTPUT_PATH <- '/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/massachusetts'
@@ -50,7 +60,11 @@ scrape_text <- function(UUID, session, bill_number) {
         str_trim() |>
         str_squish()
       
-      write_lines(text, glue("{TEXT_OUTPUT_PATH}/{UUID}/{UUID}_html.txt"))
+      out_file <- glue("{TEXT_OUTPUT_PATH}/{UUID}/{UUID}_html.txt")
+      write_lines(text, out_file)
+      # Some 2011-12 texts are a stub pointing to a retired mass.gov PDF; take it from the Wayback Machine
+      old_pdf <- str_extract(text, "http://www\\.mass\\.gov/legis/\\S+?\\.pdf")
+      if (!is.na(old_pdf)) wayback_pdf(old_pdf, glue("{TEXT_OUTPUT_PATH}/{UUID}/{UUID}.pdf"), out_file)
     }
   }
 }

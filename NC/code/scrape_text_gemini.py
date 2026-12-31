@@ -36,6 +36,35 @@ Please process the provided file and generate the output following these instruc
 
 This version explicitly tells the model to group contiguous text with the same formatting, which should help resolve the issue you demonstrated with "drug treatment"."""
 
+import re
+import subprocess
+
+# Gemini sometimes wraps the bill in ``` fences, prefaces it with commentary ("Based on the provided
+# OCR text, ..."), or returns unrelated text; such output is rejected and pdftotext (no markup) used.
+COMMENTARY = re.compile(r"^\s*(I am sorry|I cannot|I apologize|Based on|Okay, I will|Here is|I'll)", re.I)
+
+
+def strip_fences(text):
+    return re.sub(r"^\s*```[A-Za-z]*\s*$", "", text, flags=re.M).strip() + "\n"
+
+
+def pdftotext_words(pdf_path):
+    out = subprocess.run(["pdftotext", str(pdf_path), "-"], capture_output=True, text=True).stdout
+    return out, [w.lower() for w in re.findall(r"[A-Za-z]{3,}", out)]
+
+
+def usable(text, pdf_path):
+    """Transcript reads as the bill: no commentary, words match the PDF, not truncated."""
+    if COMMENTARY.search(text):
+        return False
+    _, pdf_words = pdftotext_words(pdf_path)
+    words = [w.lower() for w in re.findall(r"[A-Za-z]{3,}", text)]
+    if not pdf_words:
+        return True
+    overlap = len(set(words) & set(pdf_words)) / max(len(set(words)), 1)
+    return overlap >= 0.8 and len(words) >= 0.9 * len(pdf_words)
+
+
 def scrape_text(pdf_path):
     """
     Scrape text from a PDF file using Google Gemini API and save it as a .txt file.
@@ -62,9 +91,14 @@ def scrape_text(pdf_path):
     logging.info("Generating text file...")
     txt_path = f"{os.path.splitext(pdf_path)[0]}_html.txt"
 
-    # Write response to text file
-    with open(txt_path, 'w', encoding='utf-8') as f:
-        f.write(response.text)
+    text = strip_fences(response.text)
+    if not usable(text, pdf_path):
+        logging.warning(f"Rejected Gemini output for {pdf_path}; using pdftotext")
+        text = pdftotext_words(pdf_path)[0]
+
+    with open(txt_path + ".tmp", 'w', encoding='utf-8') as f:
+        f.write(text)
+    os.replace(txt_path + ".tmp", txt_path)
 
     # Delete uploaded PDF file
     client.files.delete(name=raw_text.name)
@@ -92,6 +126,10 @@ if __name__ == "__main__":
 
     pdf_paths = df["pdf_path"].dropna().tolist()
     pdf_paths = [p for p in pdf_paths if os.path.exists(p)]
+    # Skip PDFs already transcribed (non-empty _html.txt)
+    pdf_paths = [p for p in pdf_paths
+                 if not (os.path.exists(f"{os.path.splitext(p)[0]}_html.txt")
+                         and os.path.getsize(f"{os.path.splitext(p)[0]}_html.txt") > 100)]
 
     logging.info(f"Starting parallel processing on {len(pdf_paths)} files...")
 

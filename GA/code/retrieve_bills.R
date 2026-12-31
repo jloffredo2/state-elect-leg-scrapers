@@ -4,8 +4,7 @@ library(glue)
 
 vrleg_master_file <- readRDS("~/Desktop/GitHub/election-roll-call/bills/vrleg_master_file.rds")
 
-ga_leg_list <- read_csv("GA/output/ga_legislation_by_session.csv") |>
-  filter(grepl("election|vote|voti|elector|ballot", Caption, ignore.case = TRUE) & grepl("ballot|absentee|mail|primary|primaries|registration|polling|place|audit|identification|redistricting|worker|recount|campaign|poll|audit|board of election|certify|HAVA", Caption, ignore.case = TRUE))
+ga_leg_all <- read_csv("GA/output/ga_legislation_by_session.csv")
 
 ga_master <- vrleg_master_file |> 
   filter(STATE == 'GA' & YEAR %in% c(1995:2014)) |>
@@ -32,6 +31,13 @@ ga_master <- vrleg_master_file |>
     bill_number = glue("{bill_type} {bill_number}")
   ) |>
   select(UUID, session, bill_number)
+
+# Caption keyword match, plus every bill in the master file (many have captions like "Election fraud; reward")
+ga_leg_list <- ga_leg_all |>
+  filter(
+    grepl("election|vote|voti|elector|ballot", Caption, ignore.case = TRUE) & grepl("ballot|absentee|mail|primary|primaries|registration|polling|place|audit|identification|redistricting|worker|recount|campaign|poll|audit|board of election|certify|HAVA", Caption, ignore.case = TRUE) |
+      str_c(Session, Description) %in% str_c(ga_master$session, ga_master$bill_number)
+  )
 
 output <- ga_master |>
   right_join(ga_leg_list, by = c("session" = 'Session', "bill_number"='Description')) |>

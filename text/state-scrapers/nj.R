@@ -75,7 +75,8 @@ scrape_text <- function(UUID, session, bill_number){
     text_link <- content(response, as = "text", encoding = "UTF-8") |>
       fromJSON(data) |>
       bind_rows() |>
-      filter(Description != 'Statement') |>
+      # Statements (committee, floor, fiscal) are not bill text
+      filter(!str_detect(Description, "Statement")) |>
       pull(HTML_Link) |>
       tail(1)
     
@@ -92,7 +93,8 @@ scrape_text <- function(UUID, session, bill_number){
       file_name <- glue("{TEXT_OUTPUT_PATH}/{UUID}/{UUID}_html.txt")
       
       dir_create(glue("{TEXT_OUTPUT_PATH}/{UUID}"))
-      write_lines(text, file_name)
+      write_lines(text, str_glue("{file_name}.part"))
+      file_move(str_glue("{file_name}.part"), file_name)
     }
   }
   
@@ -126,7 +128,14 @@ master <- vrleg_master_file |>
   ) |>
   select(UUID, session, bill_number)
 
+# Re-scrape bills whose saved file is a statement (pre Dec 2026 filter kept "Floor Statement")
+text_dir <- "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/new_jersey"
+statement_only <- dir_ls(text_dir, recurse = TRUE, glob = "*_html.txt") |>
+  keep(\(f) str_detect(str_sub(read_file(f), 1, 300), "STATEMENT TO")) |>
+  path_dir() |>
+  path_file()
+
 master |>
-  filter(!(UUID %in% list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/new_jersey"))) |>
+  filter(!(UUID %in% list.files(path = text_dir)) | UUID %in% statement_only) |>
   future_pmap(scrape_text, .progress = TRUE)
 

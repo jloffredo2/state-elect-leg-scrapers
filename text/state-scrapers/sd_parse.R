@@ -16,7 +16,6 @@ library(fs)
 library(httr)
 library(jsonlite)
 
-plan(multisession, workers = 11)
 
 text_links <- read_csv("text/state-scrapers/sd_bill_links.csv")
 
@@ -138,7 +137,21 @@ master <- vrleg_master_file |>
   ) |>
   select(UUID, session = year, bill_number)
 
-master |>
-  filter(!(UUID %in% list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/south_dakota"))) |>
-  future_pmap(scrape_text, .progress = T)
+# Optional CSV with a UUID column: just those bills, one at a time, skipping folders that hold files
+args <- commandArgs(trailingOnly = TRUE)
+text_dir <- "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/south_dakota"
+if (length(args)) {
+  master |>
+    filter(UUID %in% read_csv(args[1], show_col_types = FALSE)$UUID) |>
+    filter(!map_lgl(UUID, \(u) any(file_size(dir_ls(path(text_dir, u), fail = FALSE)) > 100))) |>
+    pwalk(\(...) {
+      possibly(scrape_text, NULL)(...)
+      Sys.sleep(1.2)
+    })
+} else {
+  plan(multisession, workers = 11)
+  master |>
+    filter(!(UUID %in% list.files(path = text_dir))) |>
+    future_pmap(scrape_text, .progress = T)
+}
 

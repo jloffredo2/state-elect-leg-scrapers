@@ -14,7 +14,6 @@ library(glue)
 library(fs)
 library(furrr)
 
-plan(multisession, workers = 11)
 
 scrape_text <- function(UUID, session, bill_number){
   message(UUID)
@@ -66,9 +65,23 @@ master <- vrleg_master_file |>
   ) |>
   select(UUID, session, bill_number)
 
-master |>
-  filter(!(UUID %in% list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/nebraska"))) |>
-  future_pmap(scrape_text, .progress = T)
+# Optional CSV with a UUID column: just those bills, one at a time, skipping folders that hold files
+args <- commandArgs(trailingOnly = TRUE)
+text_dir <- "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/nebraska"
+if (length(args)) {
+  master |>
+    filter(UUID %in% read_csv(args[1], show_col_types = FALSE)$UUID) |>
+    filter(!map_lgl(UUID, \(u) any(file_size(dir_ls(path(text_dir, u), fail = FALSE)) > 100))) |>
+    pwalk(\(...) {
+      possibly(scrape_text, NULL)(...)
+      Sys.sleep(1.2)
+    })
+} else {
+  plan(multisession, workers = 11)
+  master |>
+    filter(!(UUID %in% list.files(path = text_dir))) |>
+    future_pmap(scrape_text, .progress = T)
+}
 
 # precedence 
 precedence <- c("_Intro.pdf" = 1, "_Final.pdf" = 2, "_Slip.pdf" = 3)

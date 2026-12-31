@@ -14,12 +14,11 @@ library(httr2)
 library(furrr)
 library(future)
 library(glue)
-library(threadr)
-library(RCurl)
 library(fs)
 library(googlesheets4)
 
 plan(multisession, workers = 11)
+UA <- "Mozilla/5.0 (compatible; research-scraper)"
 
 # Functions
 clean_html <- function(html_content) {
@@ -61,98 +60,31 @@ clean_html <- function(html_content) {
 retrieve_file_names <- function(session, bill_id){
   bill_id <- str_replace_all(bill_id, " ", "")
   url <- glue("https://capitol.texas.gov/BillLookup/Text.aspx?LegSess={session}&Bill={bill_id}")
-  
-  # Retrieve the HTML
-  html <- read_html(url)
-  # Get the text links in html format
-  html |> html_elements("a") |> html_attr("href") |> str_subset("billtext/html") |> str_remove_all("/tlodocs/[0-9]{2}R/billtext/html/")
+  Sys.sleep(1)
+  html <- request(url) |> req_user_agent(UA) |> req_retry(max_tries = 4) |> req_perform() |> resp_body_html()
+  # Links are now absolute https URLs
+  html |> html_elements("a") |> html_attr("href") |> str_subset("billtext/html") |> url_absolute(url) |> unique()
 }
 
-# Build path for downloading from FTP
+# The FTP route needed the unmaintained threadr package; capitol.texas.gov/tlodocs serves the same files
 get_file_path <- function(session, bill_id){
-  FTP_PATH <- 'ftp://ftp.legis.state.tx.us/bills'
-  # Parse bill number
-  bill_type <- str_extract(bill_id, "^[A-Z]+")
-  bill_type <- case_match(
-    bill_type,
-    "HCR" ~ "HC",
-    "SCR" ~ "SC",
-    "HJR" ~ "HJ",
-    "SJR" ~ "SJ",
-    .default = bill_type
-  )
-
-  bill_number <- as.numeric(str_extract(bill_id, "[0-9]+$"))
-  
-  start_bill <- floor((bill_number) / 100) * 100
-  end_bill <- start_bill + 99
-  
-  if(bill_number < 100){
-    start_bill <- 1
-    end_bill <- 99
-  }
-  start_bill <- str_pad(start_bill, 5, pad = "0", side = "left")
-  end_bill <- str_pad(end_bill, 5, pad = "0", side = "left")
-  
-  # Dynamically create the bucket label using the correct 5-digit format
-  bucket_label <- glue("{bill_type}{start_bill}_{bill_type}{end_bill}")
-  
-  # Bill Category
-  bill_category <- case_match(
-    bill_type,
-    "HB" ~ "house_bills",
-    "SB" ~ "senate_bills",
-    "HJR" ~ "house_joint_resolutions",
-    "HJ" ~ "house_joint_resolutions",
-    "SJR" ~ "senate_joint_resolutions",
-    "SJ" ~ "senate_joint_resolutions",
-    "HR" ~ "house_resolutions",
-    "SR" ~ "senate_resolutions",
-    "HCR" ~ "house_concurrent_resolutions",
-    "HC" ~ "house_concurrent_resolutions",
-    "SCR" ~ "senate_concurrent_resolutions",
-    "SC" ~ "senate_concurrent_resolutions"
-  )
-  
-  
-  dir <- glue("{FTP_PATH}/{session}/billtext/html/{bill_category}/{bucket_label}")
-  
-  # Get text file names
-  file_names <- retrieve_file_names(session, bill_id)
-  
-  glue("{dir}/{file_names}")
+  retrieve_file_names(session, bill_id)
 }
 
 # Download html files
 download_bill_text <- function(UUID, file_path){
   TEXT_OUTPUT_PATH <- '/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/texas'
-  
+
   dir_create(glue("{TEXT_OUTPUT_PATH}/{UUID}"))
-  file_name <- basename(file_path) |> str_remove_all(".htm$")
-  # Create destination file name
-  
+  file_name <- basename(file_path) |> str_remove("(?i)\\.htm$")
   raw_dest_file <- glue("{TEXT_OUTPUT_PATH}/{UUID}/{file_name}_raw.htm")
-  
-  download_ftp_file_with_case <- function(file_path, raw_dest_file) {
-    extensions <- c(".htm", ".HTM")
-    for (ext in extensions) {
-      # Modify the file path based on the extension
-      temp_file_path <- str_replace(file_path, "(\\.htm|\\.HTM)$", ext)
-      
-      # Try downloading the file
-      tryCatch({
-        download_ftp_file(file_remote = temp_file_path, file_local = raw_dest_file)
-        message(glue("Downloaded: {temp_file_path}"))
-        return(invisible()) 
-      }, error = function(e) {
-        # If the file doesn't exist or another error occurs, proceed to the next extension
-        message(glue("Failed to download: {temp_file_path}"))
-      })
-    }
-    stop("Both file versions failed to download.")  # If both fail
-  }
-  download_ftp_file_with_case(file_path, raw_dest_file)
-  
+  tmp <- glue("{raw_dest_file}.tmp")
+
+  Sys.sleep(1)
+  request(file_path) |> req_user_agent(UA) |> req_retry(max_tries = 4) |> req_perform(path = tmp)
+  file_move(tmp, raw_dest_file)
+  message(glue("Downloaded: {file_path}"))
+
   return(raw_dest_file)
 }
 
@@ -163,9 +95,12 @@ process_bill_text <- function(UUID, session, file_path){
   processed_html_dest_file <- glue("{TEXT_OUTPUT_PATH}/{UUID}/{file_name}_html.txt")
   processed_plain_dest_file <- glue("{TEXT_OUTPUT_PATH}/{UUID}/{file_name}_plain.txt")
   
-  html <- read_html(file_path)
+  # 80R+ files are undeclared Latin-1; current libxml2 reads them as UTF-8 and garbles the non-breaking spaces
+  raw_bytes <- readBin(file_path, "raw", file_size(file_path))
+  html <- read_html(file_path, encoding = if (validUTF8(rawToChar(raw_bytes))) "UTF-8" else "windows-1252")
   
-  if(session %in% c("74R","75R","76R","77R")){
+  # 74R-79R files are a single <pre> block with no layout tables
+  if(session %in% c("74R","75R","76R","77R") || length(html_elements(html, "table")) < 2){
     html_format <- html |> html_element("pre") |> as.character() |> str_replace_all(c("\n[0-9]{1,3}-[0-9]{1,3}"=" ","\n [0-9]{1,3}-[0-9]{1,3}"=" ")) |> clean_html() |> str_trim() |> str_squish()
     raw_bill_text <- html |> html_element("pre") |> html_text() |> str_trim() |> str_squish()
   } else{
@@ -173,12 +108,17 @@ process_bill_text <- function(UUID, session, file_path){
     raw_bill_text <- (html |> html_elements("table"))[2] |> html_text() |> str_trim() |> str_squish()
   }
   
-  # Debugging logs
+  # Write via temp file + rename
+  write_atomic <- function(text, dest) {
+    tmp <- glue("{dest}.tmp")
+    writeLines(text, tmp)
+    file_move(tmp, dest)
+  }
   message("Writing plain text file: ", processed_plain_dest_file)
-  writeLines(raw_bill_text, processed_plain_dest_file)
-  
+  write_atomic(raw_bill_text, processed_plain_dest_file)
+
   message("Writing HTML format text file: ", processed_html_dest_file)
-  writeLines(html_format, processed_html_dest_file)
+  write_atomic(html_format, processed_html_dest_file)
 }
 
 scrape_text <- function(UUID, session = NA, bill_number = NA){
@@ -187,6 +127,16 @@ scrape_text <- function(UUID, session = NA, bill_number = NA){
   if(is.na(session)){
     session <- case_match(
       year,
+      "2024" ~ "88R",
+      "2023" ~ "88R",
+      "2022" ~ "87R",
+      "2021" ~ "87R",
+      "2020" ~ "86R",
+      "2019" ~ "86R",
+      "2018" ~ "85R",
+      "2017" ~ "85R",
+      "2016" ~ "84R",
+      "2015" ~ "84R",
       "2014" ~ "83R",
       "2013" ~ "83R",
       "2012" ~ "82R",

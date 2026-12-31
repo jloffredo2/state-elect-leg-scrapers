@@ -20,7 +20,6 @@ library(furrr)
 rm(list = ls())
 gc()
 
-plan(multisession, workers = 11)
 
 OUTPUT_PATH <- 'FL/output'
 
@@ -61,9 +60,17 @@ clean_html <- function(html_content) {
   html_content <- str_replace_all(html_content, "</font>","")
   html_content <- str_replace_all(html_content, "<font[^>]*>", "")
   html_content <- str_replace_all(html_content, "</page>", "")
+  html_content <- str_replace_all(html_content, "<strike>", '<strike class="amendmentDeletedText">')
+  html_content <- str_replace_all(html_content, "<br[^>]*>|</?right>|</?DIV[^>]*>", " ")
   
   html_content <- str_trim(html_content)
   return(html_content)
+}
+
+write_atomic <- function(text, path){
+  tmp <- str_c(path, ".tmp")
+  writeLines(text, tmp)
+  file_move(tmp, path)
 }
 
 build_url <- function(session, bill_number){
@@ -320,22 +327,19 @@ get_bill_text <- function(UUID, state_html){
   message("getting bill text")
   OUTPUT_PATH <- '/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/florida'
   
-  bill_text_info <- state_html |> html_node("#tabBodyBillText") |> html_table(fill = T) |> 
-    select(Version, Posted) |>
-    clean_names() |>
-    mutate(
-      posted = mdy_hm(posted) |> format("%Y-%m-%d"),
-      UUID = UUID) |>
-      select(UUID, everything())
+  # One row per version; some versions (e.g. 2013-14 House) are PDF only
+  version_rows <- state_html |> html_nodes(xpath = "//*[@id='tabBodyBillText']//tr[td]")
+  bill_text_info <- tibble(
+    UUID = UUID,
+    version = version_rows |> html_node("td") |> html_text() |> str_squish(),
+    posted = version_rows |> html_node("td:nth-child(2)") |> html_text() |> mdy_hm() |> format("%Y-%m-%d"),
+    html_url = version_rows |> html_node(".lnk_BillTextHTML") |> html_attr("href"),
+    pdf_url = version_rows |> html_node(".lnk_BillTextPDF") |> html_attr("href")
+  ) |>
+    filter(!is.na(html_url) | !is.na(pdf_url))
   
-  bill_text_links <- state_html |> html_nodes("#tabBodyBillText .lnk_BillTextHTML") |> html_attr("href")
-  bill_text_links <- glue("https://www.flsenate.gov{bill_text_links}")
-  
-  # Check if lengths match before assignment
-  if (nrow(bill_text_info) == length(bill_text_links)) {
-    bill_text_info$text_url <- bill_text_links
-    
-    process_text <- function(UUID, version, posted, text_url){
+  if (nrow(bill_text_info) > 0) {
+    process_text <- function(UUID, version, posted, html_url, pdf_url){
       dir_create(glue("{OUTPUT_PATH}/{UUID}"))
       
       download_path <- glue("{OUTPUT_PATH}/{UUID}")
@@ -346,31 +350,72 @@ get_bill_text <- function(UUID, state_html){
         str_replace_all(c("-"="_"," "="")) |> 
         str_c("_html",".txt")
       
-      download.file(text_url, glue("{download_path}/{raw_file_name}"), mode = "wb")
+      if (is.na(html_url)) {
+        # PDF text layer: drop line numbers, coding note and page footers; no insert/delete markup.
+        # The PDF is kept next to the text for legiscan_pdf_transcribe.py, which adds the markup.
+        tmp_file <- str_c(download_path, "/", str_remove(html_file_name, "_html\\.txt$"), ".pdf")
+        download.file(glue("https://www.flsenate.gov{pdf_url}"), tmp_file, mode = "wb", quiet = TRUE)
+        Sys.sleep(1)
+        raw_text <- pdf_text(tmp_file) |>
+          str_split("\n") |>
+          unlist() |>
+          str_remove("^\\s*[0-9]{1,3}(\\s+|$)") |>
+          discard(\(x) str_detect(x, "^\\s*(CODING: Words|Page [0-9]+ of [0-9]+|[hs][a-z]{0,2}[0-9]{3,4}(-[0-9]{2})+[a-z0-9]*\\s*$)")) |>
+          str_c(collapse = " ") |>
+          str_squish()
+        html_format <- raw_text
+      } else {
+        tmp_file <- file_temp(ext = "html")
+        download.file(glue("https://www.flsenate.gov{html_url}"), tmp_file, mode = "wb", quiet = TRUE)
+        Sys.sleep(1)
       
-      text_html <- read_html(glue("{download_path}/{raw_file_name}"))
+        text_html <- read_html(tmp_file)
+        # 2001-03 versions tag line numbers as <ns>n</ns>
+        xml_remove(html_nodes(text_html, "ns"))
+
+        # Older versions (pre-2011) are tables with a line-number cell per row, not <pre>
+        text_nodes <- html_nodes(text_html, "pre")
+        if (length(text_nodes) == 0) {
+          text_nodes <- html_nodes(text_html, xpath = "//td[not(.//table)][not(@width and translate(normalize-space(.), '0123456789', '') = '')]")
+        }
+        # Some 2008 versions: one <p> per line, line numbers in their own <p>, markup as span styles
+        if (length(text_nodes) == 0) {
+          struck <- html_nodes(text_html, xpath = "//span[contains(@style, 'line-through')]")
+          underlined <- html_nodes(text_html, xpath = "//span[contains(@style, 'underline')]")
+          xml_set_attr(struck, "style", NULL)
+          xml_set_attr(underlined, "style", NULL)
+          xml_name(struck) <- "s"
+          xml_name(underlined) <- "u"
+          text_nodes <- html_nodes(text_html, xpath = "//body//p[translate(normalize-space(.), '0123456789', '') != '']")
+        }
       
-      raw_text <- text_html |> 
-        html_nodes("pre") |> 
-        html_text() |> 
-        str_remove_all("\r\n\r\n[0-9\\s]{1,3}") |>
-        str_remove_all("CODING: Words stricken are deletions; words underlined are additions.") |>
-        str_trim() |> 
-        str_squish()
+        raw_text <- text_nodes |> 
+          html_text() |> 
+          str_c(collapse = " ") |> 
+          str_remove_all("\r\n\r\n[0-9\\s]{1,3}") |>
+          str_remove_all("CODING: Words stricken are deletions; words underlined are additions.") |>
+          str_trim() |> 
+          str_squish()
       
-      html_format <- text_html |> 
-        html_nodes("pre") |> 
-        as.character() |> 
-        str_remove_all("<a name=\"Page[0-9]{1,3}Line\\d+\"></a>\\s*\\d+\\s*") |>
-        str_remove_all("\r\n\r\n[0-9\\s]{1,3}") |>
-        clean_html() |>
-        str_remove_all("CODING: Words <strike class=\"amendmentDeletedText\">stricken</strike> are deletions; words <u class=\"amendmentInsertedText\">underlined</u> are additions.") |>
-        str_trim() |> 
-        str_squish()
+        html_format <- text_nodes |> 
+          as.character() |> 
+          str_c(collapse = " ") |> 
+          str_remove_all("</?td[^>]*>") |> 
+          str_remove_all("<a name=\"Page[0-9]{1,3}Line\\d+\"></a>\\s*\\d+\\s*") |>
+          str_remove_all("\r\n\r\n[0-9\\s]{1,3}") |>
+          clean_html() |>
+          str_remove_all("CODING: Words <strike class=\"amendmentDeletedText\">stricken</strike> are deletions; words <u class=\"amendmentInsertedText\">underlined</u> are additions.") |>
+          str_trim() |> 
+          str_squish()
+      }
       
-      # Debugging logs
-      writeLines(raw_text, glue("{download_path}/{raw_file_name}"))
-      writeLines(html_format, glue("{download_path}/{html_file_name}"))
+      # Empty parse would leave a 0-byte file
+      if (str_count(html_format, "\\w+") < 40) {
+        message(glue("No text parsed for {UUID} {version}"))
+        return(NULL)
+      }
+      write_atomic(raw_text, glue("{download_path}/{raw_file_name}"))
+      write_atomic(html_format, glue("{download_path}/{html_file_name}"))
     }
     
     pmap(bill_text_info, process_text)
@@ -390,6 +435,28 @@ scrape_bill <- function(UUID, session = NA, bill_number = NA){
   get_bill_text(UUID, state_html)
 }
 
+
+# Refetch missing text ----------------------------------------------------
+## Rscript FL/code/scrape_bills.R <csv of UUID,session,bill_number>: text only, sequential;
+## skips bills that already have a non-empty _html.txt
+refetch_text <- function(UUID, session, bill_number){
+  text_dir <- glue("/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/florida/{UUID}")
+  have_text <- dir_exists(text_dir) &&
+    any(file_size(dir_ls(text_dir, regexp = "_html\\.txt$")) > 100)
+  if (have_text) return(NULL)
+  message(UUID)
+  state_html <- read_html(build_url(session, bill_number))
+  Sys.sleep(1)
+  tryCatch(get_bill_text(UUID, state_html), error = \(e) message(glue("{UUID}: {conditionMessage(e)}")))
+}
+
+text_targets <- commandArgs(trailingOnly = TRUE)
+if (length(text_targets) == 1) {
+  read_csv(text_targets, col_types = cols(.default = "c")) |>
+    select(UUID, session, bill_number) |>
+    pwalk(refetch_text)
+  quit(save = "no")
+}
 
 # Build list to scrape ----------------------------------------------------
 vrleg_master_file <- readRDS("~/Desktop/GitHub/election-roll-call/bills/vrleg_master_file.rds")
@@ -442,5 +509,6 @@ fl_master_file <- vrleg_master_file |>
 
 bills_to_process <- bind_rows(fl_master_file, gs_list)
 
+plan(multisession, workers = 11)
 bills_to_process |>
   future_pmap(scrape_bill, .progress = TRUE, .options = furrr_options(seed = TRUE))

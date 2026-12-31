@@ -68,15 +68,20 @@ scrape_text <- function(UUID, session, bill_number){
     message(glue("Failed to fetch {UUID} - status code: {response$status_code}"))
     return(NULL)
   } else{
+    raw <- read_html(response) |> as.character()
+    # Bot-check pages are packed JavaScript, not bill text
+    if (str_detect(raw, fixed("eval(function(p,a,c,k"))) {
+      message(glue("Bot-check page for {UUID}, retry later"))
+      return(NULL)
+    }
     dir_create(glue("{TEXT_OUTPUT_PATH}/{UUID}"))
-    
-    page <- read_html(response)
-    
-    text <- page |> as.character() |> clean_html() |> str_trim() |> str_squish()
-    
+
+    text <- raw |> clean_html() |> str_trim() |> str_squish()
+
     file_name <- glue("{TEXT_OUTPUT_PATH}/{UUID}/{UUID}_html.txt")
-    
-    write_lines(text, file_name)
+
+    write_lines(text, str_glue("{file_name}.part"))
+    file_move(str_glue("{file_name}.part"), file_name)
   }
   
 }
@@ -100,6 +105,12 @@ master <- vrleg_master_file |>
   ) |>
   select(UUID, session = year, bill_number)
 
+text_dir <- "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/new_hampshire"
+bot_check <- dir_ls(text_dir, recurse = TRUE, glob = "*_html.txt") |>
+  keep(\(f) str_detect(read_file(f), fixed("eval(function(p,a,c,k"))) |>
+  path_dir() |>
+  path_file()
+
 master |>
-  filter(!(UUID %in% list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/new_hampshire"))) |>
+  filter(!(UUID %in% list.files(path = text_dir)) | UUID %in% bot_check) |>
   future_pmap(scrape_text, .progress = T)

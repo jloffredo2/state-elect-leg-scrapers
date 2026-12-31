@@ -12,9 +12,9 @@ library(tidyverse)
 library(rvest)
 library(glue)
 library(fs)
-library(furrr)
 
-plan(multisession, workers = 11)
+# Optional CSV with a UUID column limits the run to those bills
+args <- commandArgs(trailingOnly = TRUE)
 
 clean_html <- function(html_content) {
   html_content <- str_replace_all(html_content, "<p[^>]*>", " ")
@@ -90,6 +90,7 @@ scrape_text <- function(UUID, session, bill_number){
   url <- build_url(session, bill_number)
   
   if(session %in% c('80', '81', '82', '83', '84', '85')){
+    Sys.sleep(1)
     response <- httr::GET(url, config = httr::config(ssl_verifypeer = FALSE))
     if(response$status_code != 200){
       message(glue("Failed to fetch {UUID} - status code: {response$status_code}"))
@@ -105,8 +106,16 @@ scrape_text <- function(UUID, session, bill_number){
         str_squish()
       
       dir_create(glue("{TEXT_OUTPUT_PATH}/{UUID}"))
+      # Some attachments (e.g. 83rd GA) are now positioned-div HTML with no <pre>; take the PDF
+      if (sum(nchar(text)) < 100) {
+        Sys.sleep(1)
+        dest <- glue("{TEXT_OUTPUT_PATH}/{UUID}/{UUID}.pdf")
+        download.file(glue("https://www.legis.iowa.gov/docs/publications/LGI/{session}/{bill_number}.pdf"), str_c(dest, ".part"), mode = "wb", quiet = TRUE)
+        file.rename(str_c(dest, ".part"), dest)
+        return(dest)
+      }
       # Write the text to a file
-      write_lines(text, path = glue("{TEXT_OUTPUT_PATH}/{UUID}/{UUID}.txt"))
+      write_lines(text, file = glue("{TEXT_OUTPUT_PATH}/{UUID}/{UUID}.txt"))
     }
   } else{
     dir_create(glue("{TEXT_OUTPUT_PATH}/{UUID}"))
@@ -144,9 +153,14 @@ master <- vrleg_master_file |>
   ) |>
   select(UUID, session, bill_number)
 
+if (length(args)) master <- master |> filter(UUID %in% read_csv(args[1], show_col_types = FALSE)$UUID)
+
+# Skip bills holding a non-empty file (earlier runs left empty .txt files)
+ia_files <- dir_ls("/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/iowa", recurse = TRUE, type = "file")
+have_text <- ia_files[file_size(ia_files) > 0] |> dirname() |> basename()
 master |>
-  filter(!(UUID %in% list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/iowa"))) |>
-  future_pmap(scrape_text)
+  filter(!(UUID %in% have_text)) |>
+  pmap(possibly(scrape_text, NULL))
 
 bill_text_files <- data.frame(
   file_path = list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/iowa", pattern = "*.pdf", full.names = TRUE, recursive = TRUE)) |>

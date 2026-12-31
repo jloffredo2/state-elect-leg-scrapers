@@ -12,9 +12,6 @@ library(tidyverse)
 library(rvest)
 library(glue)
 library(fs)
-library(furrr)
-
-plan(multisession, workers = 11)
 
 clean_html <- function(html_content) {
   html_content <- str_replace_all(html_content, "<p[^>]*>", " ")
@@ -52,6 +49,7 @@ clean_html <- function(html_content) {
   html_content <- str_replace_all(html_content, '<!-- field: [A-Za-z]+ -->', '')
   html_content <- str_replace_all(html_content, '<!-- field: -->', '')
   html_content <- str_replace_all(html_content, '</body>', '')
+  html_content <- str_replace_all(html_content, '</?(tbody|body)[^>]*>', ' ')
   html_content <- str_replace_all(html_content, '<strong>', '')
   html_content <- str_replace_all(html_content, '</strong>', '')
   html_content <- str_replace_all(html_content, '<code>', '')
@@ -64,6 +62,16 @@ clean_html <- function(html_content) {
   return(html_content)
 }
 
+# ILGA's 2025 redesign dropped the 93rd-98th GA status pages; their bill text
+# stays in the FTP archive as <GA>00<type><number>[eng|enr].htm
+ftp_listing <- memoise::memoise(function(session, bill_type){
+  Sys.sleep(1)
+  read_html(glue("https://www.ilga.gov/ftp/legislation/{session}/{bill_type}/")) |>
+    html_nodes("a") |>
+    html_attr("href") |>
+    str_subset("\\.htm$")
+})
+
 build_url <- function(session, bill_number){
   bill_type <- str_extract(bill_number, "^[A-Z]+")
   bill_number <- str_extract(bill_number, "\\d+")
@@ -72,27 +80,13 @@ build_url <- function(session, bill_number){
   if(session %in% c('91', '92')){
     url <- glue("https://ilga.gov/legislation/legisnet{session}/status/{session}0{bill_type}{bill_number}.html")
   } else{
-    session_id <- case_match(
-      session,
-      '93' ~ '3',
-      '94' ~ '50',
-      '95' ~ '51',
-      '96' ~ '76',
-      '97' ~ '84',
-      '98' ~ '85'
-    )
-    bill_range_start <- ((as.numeric(bill_number) - 1) %/% 100) * 100 + 1
-    bill_range_end <- bill_range_start + 99
-    
-    lookup_url <- glue("https://ilga.gov/legislation/grplist.asp?num1={bill_range_start}&num2={bill_range_end}&DocTypeID={bill_type}&GA={session}&SessionId={session_id}")
-    lookup_nodes <- read_html(lookup_url) |> html_nodes("li a")
-    lookup_links_df <- tibble(
-      text = lookup_nodes |> html_text(trim = TRUE),
-      href = lookup_nodes |> html_attr("href")
-    )
-    
-    url <- lookup_links_df |> filter(str_detect(text, glue("{bill_type}{bill_number}"))) |> pull(href)
-    url <- glue("https://ilga.gov{url}")
+    # Latest printed version: enrolled, then engrossed, then introduced (amendments skipped).
+    # Resolution files use short codes (HJRCA -> HC, HJR -> HJ).
+    file_type <- recode(bill_type, HJRCA = "HC", SJRCA = "SC", HJR = "HJ", SJR = "SJ")
+    files <- ftp_listing(session, bill_type) |>
+      str_subset(glue("/{str_pad(session, 3, pad = '0')}00{file_type}{bill_number}(eng|enr)?\\.htm$"))
+    rank <- case_when(str_detect(files, "enr\\.htm$") ~ 3, str_detect(files, "eng\\.htm$") ~ 2, TRUE ~ 1)
+    url <- glue("https://www.ilga.gov{files[which.max(rank)]}")
   }
   
   return(url)
@@ -103,10 +97,7 @@ retrieve_bill_text_link <- function(session, url){
     text_link <- url |> read_html() |>  html_nodes("a") |> html_attr("href") |> str_subset("groups") |> unique()
     return(glue("https://ilga.gov{text_link}"))
   } else{
-    text_link <- url |> read_html() |> html_nodes(".legislinks") |> html_attr("href") |> str_subset("fulltext")
-    text_link <- glue("https://ilga.gov{text_link}")
-    raw_text_link <- text_link |> read_html() |> html_nodes("#toplinks a") |> html_attr("href") |> str_subset("legislation/fulltext")
-    return(glue("https://ilga.gov{raw_text_link}"))
+    return(url)
   }
 }
 
@@ -115,13 +106,20 @@ get_text <- function(UUID, session, url){
   dir_create(glue("{TEXT_OUTPUT_PATH}/{UUID}"))
   dest_file_path <- glue("{TEXT_OUTPUT_PATH}/{UUID}/{UUID}.txt")
   
-  if(session %in% c('91', '92')){
-    text <- read_html(url) |> html_element('pre') |> as.character() |> clean_html() |> str_trim() |> str_squish()
-  } else{
-    text <- read_html(url) |> html_nodes('.notranslate .xsl') |> as.character() |> paste(collapse = "\n") |> clean_html() |> str_trim() |> str_squish()
+  # Legisnet copies hold the bill in <pre>; FTP prints put only the header there and the bill in
+  # line-numbered tables (td.number), so those use the whole body minus the line numbers
+  Sys.sleep(1)
+  page <- read_html(url)
+  node <- page |> html_element('pre')
+  if (is.na(node) || nchar(html_text(node)) < 200 || length(html_elements(page, "td.number")) > 0) {
+    xml2::xml_remove(html_elements(page, "style, td.number, td.junk"))
+    node <- page |> html_element('body')
   }
+  text <- node |> as.character() |> clean_html() |> str_trim() |> str_squish()
   
-  writeLines(text, dest_file_path)
+  tmp <- str_c(dest_file_path, ".part")
+  writeLines(text, tmp)
+  file.rename(tmp, dest_file_path)
   
   return(dest_file_path)
   
@@ -140,9 +138,15 @@ save_bill_text <- function(UUID, session, bill_number){
   return(bill_text)
 }
 
-already_processed <- dir_ls('/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/illinois') |> basename()
+# Bills with a non-empty text file are skipped; an optional CSV with a UUID column limits the run,
+# and a second argument "refetch" redoes those bills
+args <- commandArgs(trailingOnly = TRUE)
+il_files <- dir_ls('/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/illinois', recurse = TRUE, glob = "*.txt")
+already_processed <- il_files[file_size(il_files) > 100] |> dirname() |> basename()
+if (length(args) > 1 && args[2] == "refetch") already_processed <- character()
 bills_to_process <- read_csv("IL/output/il_bills_to_process.csv") |> distinct() |> filter(!(UUID %in% already_processed))
+if (length(args)) bills_to_process <- bills_to_process |> filter(UUID %in% read_csv(args[1], show_col_types = FALSE)$UUID)
 
 bills_to_process |> mutate(
   session = as.character(session),
-  text_path = future_pmap(list(UUID, session, bill_number), save_bill_text))
+  text_path = pmap(list(UUID, session, bill_number), possibly(save_bill_text, NA_character_)))

@@ -11,10 +11,7 @@ gc()
 library(tidyverse)
 library(rvest)
 library(glue)
-library(furrr)
 library(fs)
-
-plan(multisession, workers = 11)
 
 clean_html <- function(html_content) {
   
@@ -109,7 +106,9 @@ scrape_text <- function(UUID, session, bill_number){
   
   url <- build_url(session, bill_number)
   
-  response <- httr::GET(url, config = httr::config(ssl_verifypeer = FALSE, followlocation = TRUE))
+  Sys.sleep(1)
+  response <- httr::GET(url, httr::user_agent("academic research on state election bills"),
+                        config = httr::config(ssl_verifypeer = FALSE, followlocation = TRUE))
   
   if(response$status_code != 200){
     message(url)
@@ -123,23 +122,39 @@ scrape_text <- function(UUID, session, bill_number){
   
     summary <- page |> html_nodes("td") |> html_text() |> tail(1)
     
-    text <- page |> html_node("pre") |> as.character() |> clean_html() |> str_trim() |> str_squish()
+    # Newer pages split the bill into one <pre> per printed page, nested in an outer <pre>, after any
+    # committee-vote blocks
+    pres <- page |> html_nodes(xpath = "//pre[not(.//pre)]")
+    pres <- pres[!str_detect(html_text(pres), "^\\s*Committee:")]
+    text <- map_chr(pres, \(x) as.character(x) |> clean_html()) |> str_c(collapse = " ") |> str_trim() |> str_squish()
+    if (nchar(text) < 200) {
+      message(glue("No bill text on the page for {UUID}"))
+      return(NULL)
+    }
 
     output <- glue("{text}\n\n Summary: {summary}")
     
     file_name <- glue("{TEXT_OUTPUT_PATH}/{UUID}/{UUID}_html.txt")
-    
-    write_lines(output, file_name)
+    tmp <- str_c(file_name, ".tmp")
+    write_lines(output, tmp)
+    file_move(tmp, file_name)
   }
   
 }
 
-vrleg_master_file <- readRDS("~/Desktop/GitHub/election-roll-call/bills/vrleg_master_file.rds")
-master <- vrleg_master_file |> 
-  filter(STATE == 'NY' & YEAR %in% c(1995:2014)) |>
+# Targets: the vrleg master file, or a CSV with a UUID column (Rscript ny.R targets.csv)
+args <- commandArgs(trailingOnly = TRUE)
+targets <- if (length(args) >= 1) {
+  read_csv(args[1], show_col_types = FALSE) |> filter(str_starts(UUID, "NY")) |> mutate(YEAR = as.integer(str_sub(UUID, 3, 6)))
+} else {
+  readRDS("~/Desktop/GitHub/election-roll-call/bills/vrleg_master_file.rds") |> filter(STATE == 'NY' & YEAR %in% c(1995:2014))
+}
+master <- targets |>
   mutate(
     bill_id = str_remove_all(UUID, "NY"),
-    year = str_extract(bill_id, "^[0-9]{4}"),
+    year = str_extract(bill_id, "^[0-9]{4}") |> as.integer(),
+    # Assembly terms are keyed by the odd start year of the session
+    year = year - (year %% 2 == 0),
     bill_type = str_extract(bill_id, "[A-Z]+"),
     bill_number = str_extract(bill_id, "[0-9]+$"),
     bill_number = str_pad(bill_number, width = 5, side = "left", pad = "0"),
@@ -147,7 +162,13 @@ master <- vrleg_master_file |>
   ) |>
   select(UUID, session = year, bill_number)
 
+# Rescrape bills whose saved text is missing or empty (even-year bills were once fetched with the wrong term)
+done <- dir_ls("/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/new_york", recurse = TRUE, glob = "*_html.txt") |>
+  keep(\(f) file_size(f) > 100) |>
+  path_dir() |>
+  path_file()
+
 master |>
-  filter(!(UUID %in% list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/new_york"))) |>
-  future_pmap(scrape_text)
+  filter(!UUID %in% done) |>
+  pwalk(scrape_text)
 

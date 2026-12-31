@@ -112,13 +112,14 @@ scrape_text <- function(UUID, session, bill_number){
       dir_create(glue("{TEXT_OUTPUT_PATH}/{UUID}"))
       
       text <- httr::GET(link, config = httr::config(ssl_verifypeer = FALSE))
-      text <- httr::content(text, "text")
+      # Some older pages are Windows-1252 and fail UTF-8 decoding
+      text <- httr::content(text, "text", encoding = if (validUTF8(rawToChar(text$content))) "UTF-8" else "windows-1252")
       text <- read_html(text) |> html_nodes("p") |> as.character() |> paste(collapse = "\n") |> clean_html() |> str_squish() |> str_trim()
       
       # Create a filename based on the UUID and link
       filename <- basename(link) |> str_remove(".htm")
       # Write the text to a file
-      write_lines(text, path = glue("{TEXT_OUTPUT_PATH}/{UUID}/{filename}.txt"))
+      write_lines(text, file = glue("{TEXT_OUTPUT_PATH}/{UUID}/{filename}.txt"))
       
     }, error = function(e) {
       message(glue("Error scraping {link}: {e$message}"))
@@ -136,6 +137,14 @@ master <- vrleg_master_file |>
   ) |>
   select(UUID, session, bill_number)
 
-master |>
-  future_pmap(scrape_text)
+# Optional CSV with a UUID column limits the run to those bills
+args <- commandArgs(trailingOnly = TRUE)
+if (length(args)) {
+  master |>
+    filter(UUID %in% read_csv(args[1], show_col_types = FALSE)$UUID) |>
+    pmap(scrape_text)
+} else {
+  master |>
+    future_pmap(scrape_text)
+}
 

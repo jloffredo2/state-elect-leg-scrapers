@@ -14,8 +14,6 @@ library(glue)
 library(fs)
 library(furrr)
 
-plan(multisession, workers = 11)
-
 # Create link look up table 
 archived_links <- read_csv("text/state-scrapers/or_archived_bill_links.csv") |>
   mutate(
@@ -28,14 +26,24 @@ archived_links <- read_csv("text/state-scrapers/or_archived_bill_links.csv") |>
   ungroup() |>
   select(session_name, bill_id, version, full_url)
 
+# Latest bill version; amendment sheets are not the bill
 api_links <- read_csv("text/state-scrapers/or_api_bill_links.csv") |>
   mutate(
     title = str_replace(title, "[\u2013\u2014\u2012]","-") |> str_trim(),
     bill_id = str_extract(title, "^[^-]+") |> str_trim(),
-    version = basename(full_url) |> str_trim()
+    version = basename(full_url) |> str_trim(),
+    rank = case_when(
+      version == "Enrolled" ~ 5,
+      str_detect(version, "^[C-Z]-Engrossed") ~ 4,
+      version == "B-Engrossed" ~ 3,
+      version == "A-Engrossed" ~ 2,
+      version == "Introduced" ~ 1,
+      .default = 0
+    )
   ) |>
+  filter(!str_detect(version, "Amendments")) |>
   group_by(session_name, bill_id) |>
-  slice(1) |>
+  slice_max(rank, n = 1, with_ties = FALSE) |>
   ungroup() |>
   select(session_name, bill_id, version, full_url)
 
@@ -67,7 +75,7 @@ scrape_text <- function(UUID, session, bill_number){
     
     file_name <- glue("{TEXT_OUTPUT_PATH}/{UUID}/{UUID}.pdf")
     
-    download.file(url, file_name)
+    download.file(url, file_name, mode = "wb", quiet = TRUE)
   }
 }
 
@@ -84,7 +92,8 @@ master <- vrleg_master_file |>
       year == '2011' ~ '2011 Regular Session',
       year == '2010' ~ '2010 Regular Session',
       year == '2009' ~ '2009 Regular Session',
-      year == '2008' ~ '2008 Regular Session',
+      # 2008 had only the February supplemental session
+      year == '2008' ~ '2008 Special Session',
       year == '2007' ~ '2007 Regular Session',
       year %in% c('2005', '2006') ~ '2005 Regular Session',
       year %in% c('2003', '2004') ~ '2003 Regular Session',
@@ -116,9 +125,22 @@ master <- vrleg_master_file |>
   ) |>
   select(UUID, session, bill_number)
 
-master |>
-  filter(!(UUID %in% list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/oregon"))) |>
-  future_pmap(scrape_text, .progress = T)
+# Optional CSV with a UUID column: just those bills, one at a time
+args <- commandArgs(trailingOnly = TRUE)
+if (length(args)) {
+  master |>
+    filter(UUID %in% read_csv(args[1], show_col_types = FALSE)$UUID) |>
+    filter(!(UUID %in% list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/oregon"))) |>
+    pwalk(\(...) {
+      scrape_text(...)
+      Sys.sleep(1.2)
+    })
+} else {
+  plan(multisession, workers = 11)
+  master |>
+    filter(!(UUID %in% list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/oregon"))) |>
+    future_pmap(scrape_text, .progress = T)
+}
 
 bill_text_files <- data.frame(
   file_path = list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/oregon", pattern = "*.pdf", full.names = TRUE, recursive = TRUE)) |>

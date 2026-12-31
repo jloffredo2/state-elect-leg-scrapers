@@ -9,12 +9,19 @@ library(fs)
 rm(list = ls())
 gc()
 
-TEXT_DIR <- "/Users/josephloffredo/Dropbox (MIT)/election_bill_text"
+TEXT_DIR <- "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text"
+# Local tracker output when available (fresher than GitHub main).
+DB_DIR <- "/Users/josephloffredo/Desktop/GitHub/state-elect-law-db/output"
+DB_URL <- "https://raw.githubusercontent.com/jloffredo2/state-elect-law-db/main/output"
+db_path <- function(file) if (file.exists(file.path(DB_DIR, file))) file.path(DB_DIR, file) else file.path(DB_URL, file)
+# SCRAPE_UUIDS: optional file of UUIDs (one per line) to scrape; bills without
+# any text file are scraped, and versions already on disk are skipped.
+SCRAPE_UUIDS <- Sys.getenv("SCRAPE_UUIDS")
 
-plan(multisession, workers = 11, gc = TRUE)
+plan(multisession, workers = as.integer(Sys.getenv("SCRAPE_WORKERS", "4")), gc = TRUE)
 
 # Load bill data ----------------------------------------------------------
-ncsl_bill_database_archived <- read.csv("https://github.com/jloffredo2/state-elect-law-db/raw/refs/heads/main/output/ncsl_bill_database_2011_2024.csv") |> 
+ncsl_bill_database_archived <- read.csv(db_path("ncsl_bill_database_2011_2024.csv")) |> 
   mutate(SOURCE = 'NCSL') |>
   separate(BILLNUM, into = c("chamber","bill_number"),sep = "(?<=\\D)(?=\\d)",remove = F) |>
   mutate(
@@ -39,7 +46,7 @@ prefiled_bills <- ncsl_bill_database_archived |> filter(!is.na(YEAR2)) |> mutate
 ncsl_bill_database_archived <- rbind(ncsl_bill_database_archived, prefiled_bills) |> select(-c(YEAR2))
 
 #### Current db ####
-ncsl_bill_database <- read.csv("https://raw.githubusercontent.com/jloffredo2/state-elect-law-db/main/output/ncsl_bill_database.csv") |> 
+ncsl_bill_database <- read.csv(db_path("ncsl_bill_database.csv")) |> 
   mutate(SOURCE = 'NCSL') |>
   separate(BILLNUM, into = c("chamber","bill_number"),sep = "(?<=\\D)(?=\\d)",remove = F) |>
   mutate(
@@ -64,7 +71,7 @@ prefiled_bills <- ncsl_bill_database |> filter(!is.na(YEAR2)) |> mutate(YEAR = Y
 ncsl_bill_database <- rbind(ncsl_bill_database, prefiled_bills) |> select(-c(YEAR2))
 
 #### VRL ####
-vrl_bill_database <- read.csv("https://raw.githubusercontent.com/jloffredo2/state-elect-law-db/main/output/vrl_bill_database.csv") |>
+vrl_bill_database <- read.csv(db_path("vrl_bill_database.csv")) |>
   mutate(SOURCE = 'VRL') |>
   separate(BILLNUM, into = c("chamber","bill_number"),sep = "(?<=\\D)(?=\\d)",remove = F) |>
   mutate(
@@ -129,7 +136,7 @@ clean_html <- function(html_content) {
 }
 
 version_pull <- function(url, original_url, uuid){
-  TEXT_DIR = "/Users/josephloffredo/Dropbox (MIT)/election_bill_text"
+  TEXT_DIR = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text"
   
   html <- read_html(url)
   key <- (html |> html_elements(".key") |> html_text())[1]
@@ -146,15 +153,17 @@ version_pull <- function(url, original_url, uuid){
     str_replace_all("[^A-Za-z0-9]", "_") |>  # Removed \\/ from the pattern
     str_squish()
   
+  out_file <- glue("{TEXT_DIR}/LexisNexis/{uuid}/{file_name}_html.txt")
+  if (file.exists(out_file)) return(invisible(NULL))
   message("Writing HTML format text file: ", file_name)
-  writeLines(html_format_text, glue("{TEXT_DIR}/LexisNexis/{uuid}/{file_name}_html.txt"))
+  writeLines(html_format_text, out_file)
   
   Sys.sleep(runif(1, 1, 2) |> as.integer())
 }
 
 # Scraper function
 scrape_text <- function(UUID, BILLTEXTURL){
-  TEXT_DIR = "/Users/josephloffredo/Dropbox (MIT)/election_bill_text"
+  TEXT_DIR = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text"
   # Ensure the directory exists
   dir_create(glue("{TEXT_DIR}/LexisNexis/{UUID}"))
   
@@ -174,6 +183,15 @@ scrape_text <- function(UUID, BILLTEXTURL){
 }
 
 # Scrape text -------------------------------------------------------------
-bills |> 
-  filter(!(UUID %in% list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/LexisNexis"))) |>
-  future_pmap(scrape_text, .progress = T)
+has_text <- function(uuid) {
+  length(list.files(file.path(TEXT_DIR, "LexisNexis", uuid), "_html\\.txt$")) > 0
+}
+if (nzchar(SCRAPE_UUIDS)) {
+  targets <- readLines(SCRAPE_UUIDS)
+  todo <- bills |> filter(UUID %in% targets, !map_lgl(UUID, has_text))
+} else {
+  todo <- bills |> filter(!(UUID %in% list.files(path = file.path(TEXT_DIR, "LexisNexis"))))
+}
+message(nrow(todo), " bill text links to scrape")
+todo |>
+  future_pmap(possibly(scrape_text, otherwise = NULL), .progress = T)
