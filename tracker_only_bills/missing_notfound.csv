@@ -1,0 +1,40 @@
+UUID,reason
+NJ2020A4970,"A4970 was an unused number in the 2020-2021 legislature: the official database has it with no synopsis, date or sponsor (sponsor field OPEN)"
+CT2013HR36,"no HR 36 in 2013 (checked before, CT/README.md); our text is SB 36, pharmacy payments, another bill. CT2013HJR36 (HJ 36) is held and may be the bill meant"
+HR2014S672,"not a state bill: the tracker entry is U.S. House Resolution 672 (J. Lewis, 2014-07-16, to House Rules)"
+IL2026H5840,"introduced 2026-11-18; no final Digest for the 104th General Assembly yet and www.ilga.gov is off limits"
+IA2005HJR51,"no such number: House joint resolutions of the 81st General Assembly run 1-12 and 2001-2011"
+OK2012SJR13,"not in the House Journal index (never reached the House); Senate journals of 2011-2012 not in hand"
+OK2001SJRR2,"not in the House Journal index (never reached the House); Senate journals of 2001 not in hand"
+OH2003SJRR11,"no documents or status report on the legislature's site; Senate journals of 2003-2004 not available"
+OH2001HJR14,"no documents or status report on the legislature's site; journals of 2001-2002 not available"
+MO2007SJRR28,"Senate resolution with no page on the House site; senate.mo.gov off limits"
+MO2004SJRR33,"Senate resolution with no page on the House site; senate.mo.gov off limits"
+MO2002SJRR23,"Senate resolution with no page on the House site; senate.mo.gov off limits"
+MO2001SCR15,"Senate resolution with no page on the House site; senate.mo.gov off limits"
+MO2001SCR16,"Senate resolution with no page on the House site; senate.mo.gov off limits"
+VT2002HJR17,"no roll call in the House Clerk's book; no other source before 2009"
+VT2001S197,"no roll call in the House Clerk's book; no other source before 2009. Our text names only the Committee on Government Operations; VT2002S197 is the same bill"
+OR2001HJR15,"in the House Journal only by number (introduced, sent to the Rules, Redistricting and Public Affairs Committee); no title printed there or in the session summary, so it could not be confirmed"
+FL2001H1631,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2001H1739,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2001H1757,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2001H37,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2001H49,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2001H631,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2001PCBBREE13,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2001S1116,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2001S1118,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2001S1120,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2001S1122,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2001S1124,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2001S1308,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2001S406,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2001S434,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2001S448,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2001S526,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2002H1875,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+FL2002S2334,not fetched: flsenate.gov answered 429 earlier today; run FL/code/scrape_bills_2026.R for it on another day
+VT2002S197,"second year of VT2001S197, which was not found"
+OK2002SJRR2,"second year of OK2001SJRR2, which was not found"
+OH2004SJRR11,"second year of OH2003SJRR11, which was not found"

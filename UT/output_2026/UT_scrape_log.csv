@@ -1,0 +1,109 @@
+uuid,found,same_bill,page_title,status,sponsors,actions,votes,member_votes,journal_only_votes,note
+UT1997H104,TRUE,TRUE,Election Law Commission,House / enacting clause struck,1,11,0,0,0,
+UT1997H116,TRUE,TRUE,Provisional Ballot,House / enacting clause struck,1,5,0,0,0,
+UT1997H126,TRUE,TRUE,Election By District In Municipalities,House / enacting clause struck,1,10,0,0,0,
+UT1997H160,TRUE,TRUE,Election Law Technical Amendments,Enacted,1,25,2,2,0,
+UT1997H161,TRUE,TRUE,Municipal Election Amendments,Enacted,1,27,3,3,0,
+UT1997H168,TRUE,TRUE,Lobbyist Reporting Issues,House / enacting clause struck,1,13,0,0,0,
+UT1997H199,TRUE,TRUE,County Officers Amendments,Enacted,1,33,4,4,0,
+UT1997H24,TRUE,TRUE,Substitute Municipal Districts,Enacted,1,28,3,3,0,same bill number as UT1997H24S1
+UT1997H24S1,TRUE,TRUE,Substitute Municipal Districts,Enacted,1,28,3,3,0,same bill number as UT1997H24
+UT1997H279,TRUE,TRUE,Political Party Primaries,House / enacting clause struck,1,7,0,0,0,
+UT1997H364,TRUE,TRUE,"Substitute Organization, Administration, And Allocation Of Governmental Powers",House / enacting clause struck,1,19,1,1,0,same bill number as UT1997H364S1
+UT1997H364S1,TRUE,TRUE,"Substitute Organization, Administration, And Allocation Of Governmental Powers",House / enacting clause struck,1,19,1,1,0,same bill number as UT1997H364
+UT1997S32,TRUE,TRUE,Voter Registration Information in High Schools,Enacted,1,34,4,4,0,
+UT1997S40,TRUE,TRUE,State School Board Election Procedures,Vetoed,1,26,3,3,0,
+UT1997S78,TRUE,TRUE,Substitute Election Law - Political Parties,Enacted,1,36,4,4,0,same bill number as UT1997S78S1
+UT1997S78S1,TRUE,TRUE,Substitute Election Law - Political Parties,Enacted,1,36,4,4,0,same bill number as UT1997S78
+UT1997S79,TRUE,TRUE,Substitute Election Law - Election Process,Enacted,1,32,3,3,0,same bill number as UT1997S79S1
+UT1997S79S1,TRUE,TRUE,Substitute Election Law - Election Process,Enacted,1,32,3,3,0,same bill number as UT1997S79
+UT1997S82,TRUE,TRUE,Substitute Election Law - Candidate Issues,Enacted,1,31,3,3,0,same bill number as UT1997S82S1
+UT1997S82S1,TRUE,TRUE,Substitute Election Law - Candidate Issues,Enacted,1,31,3,3,0,same bill number as UT1997S82
+UT1998H158,TRUE,TRUE,Voter Registration Amendments,Enacted,1,27,2,2,0,
+UT1998H190,TRUE,TRUE,Third Substitute Felon Voting Restrictions,Enacted,1,48,5,5,0,same bill number as UT1998H190S2 UT1998H190S3
+UT1998H190S2,TRUE,TRUE,Second Substitute Felon Voting Restrictions,Senate/substitute,1,31,3,3,0,same bill number as UT1998H190 UT1998H190S3
+UT1998H190S3,TRUE,TRUE,Third Substitute Felon Voting Restrictions,Enacted,1,48,5,5,0,same bill number as UT1998H190 UT1998H190S2
+UT1998H193,TRUE,TRUE,Election Law - Substantive Revisions,Enacted,1,28,3,3,0,
+UT1998H204,TRUE,TRUE,State Elections Commission,House failed,1,11,1,1,0,
+UT1998H227,TRUE,TRUE,Substitute Special District Elections,Enacted,1,53,6,6,0,same bill number as UT1998H227S1
+UT1998H227S1,TRUE,TRUE,Substitute Special District Elections,Enacted,1,53,6,6,0,same bill number as UT1998H227
+UT1998H297,TRUE,TRUE,County Employees Running for County Office,Enacted,1,31,3,3,0,
+UT1998H304,TRUE,TRUE,Initiative Process Amendments,Enacted,1,34,4,4,0,
+UT1998H340,TRUE,TRUE,Revising Term Limits,House / enacting clause struck,1,7,0,0,0,
+UT1998H342,TRUE,TRUE,Pilot Project of Internet Voting,Enacted,1,29,2,2,0,
+UT1998H355,TRUE,TRUE,Annexation Amendments,House / enacting clause struck,1,13,0,0,0,
+UT1998H73,TRUE,TRUE,Second Substitute Dates for Bond Elections,Vetoed,1,40,4,4,0,same bill number as UT1998H73S1 UT1998H73S2
+UT1998H73S1,TRUE,TRUE,Substitute Dates for Bond Elections,Senate/comm report/ substitute,1,18,1,1,0,same bill number as UT1998H73 UT1998H73S2
+UT1998H73S2,TRUE,TRUE,Second Substitute Dates for Bond Elections,Vetoed,1,40,4,4,0,same bill number as UT1998H73 UT1998H73S1
+UT1998H75,TRUE,TRUE,Prohibiting Fusion Candidates for Political Office,Enacted,1,28,3,3,0,
+UT1998H77,TRUE,TRUE,Substitute Filling Midterm Vacancies in the Legislature,Enacted,1,38,4,4,0,same bill number as UT1998H77S1
+UT1998H77S1,TRUE,TRUE,Substitute Filling Midterm Vacancies in the Legislature,Enacted,1,38,4,4,0,same bill number as UT1998H77
+UT1998S162,TRUE,TRUE,Substitute Election Responsibilities,Enacted,1,31,3,3,0,same bill number as UT1998S162S1
+UT1998S162S1,TRUE,TRUE,Substitute Election Responsibilities,Enacted,1,31,3,3,0,same bill number as UT1998S162
+UT1998S79,TRUE,TRUE,Substitute Election Law - Technical Amendments,Enacted,1,27,3,3,0,same bill number as UT1998S79S1
+UT1998S79S1,TRUE,TRUE,Substitute Election Law - Technical Amendments,Enacted,1,27,3,3,0,same bill number as UT1998S79
+UT1998SJR5,TRUE,TRUE,Resolution Encouraging Development of Electronic Voting,Senate/failed,1,7,1,1,0,
+UT1999H129,TRUE,TRUE,Second Substitute Election Law and Elected Officer Substantive Amendments,Enacted,1,44,4,4,0,same bill number as UT1999H129S1 UT1999H129S2
+UT1999H129S1,TRUE,TRUE,Substitute Election Law and Elected Officer Substantive Amendments,Senate/substitute,1,29,2,2,0,same bill number as UT1999H129 UT1999H129S2
+UT1999H129S2,TRUE,TRUE,Second Substitute Election Law and Elected Officer Substantive Amendments,Enacted,1,44,4,4,0,same bill number as UT1999H129 UT1999H129S1
+UT1999H146,TRUE,TRUE,Substitute Voter Information Pamphlet Amendments,Enacted,1,27,2,2,0,same bill number as UT1999H146S1
+UT1999H146S1,TRUE,TRUE,Substitute Voter Information Pamphlet Amendments,Enacted,1,27,2,2,0,same bill number as UT1999H146
+UT1999H178,TRUE,TRUE,Grama - Voter Registration Form Amendments,Enacted,1,26,2,2,0,
+UT1999H179,TRUE,TRUE,Second Substitute Political Party Amendments,Enacted,1,33,3,3,0,same bill number as UT1999H179S2
+UT1999H179S2,TRUE,TRUE,Second Substitute Political Party Amendments,Enacted,1,33,3,3,0,same bill number as UT1999H179
+UT1999H206,TRUE,TRUE,Second Substitute Creating or Consolidating Counties,Senate/enacting clause struck,1,15,1,1,0,same bill number as UT1999H206S2
+UT1999H206S2,TRUE,TRUE,Second Substitute Creating or Consolidating Counties,Senate/enacting clause struck,1,15,1,1,0,same bill number as UT1999H206
+UT1999H300,TRUE,TRUE,Election and Disclosure Laws Technical Amendments,Enacted,1,28,2,2,0,
+UT1999H301,TRUE,TRUE,Utah Municipal Bond Act Amendments,Enacted,1,25,2,2,0,
+UT1999H302,TRUE,TRUE,Absentee Ballot Amendment,Enacted,1,28,2,2,0,
+UT1999H303,TRUE,TRUE,Substitute Primary Election Amendments,House failed,1,19,1,1,0,same bill number as UT1999H303S1
+UT1999H303S1,TRUE,TRUE,Substitute Primary Election Amendments,House failed,1,19,1,1,0,same bill number as UT1999H303
+UT1999H327,TRUE,TRUE,Special District Elections,Enacted,1,27,2,2,0,
+UT1999H62,TRUE,TRUE,Election Law Commission,House / enacting clause struck,1,7,0,0,0,
+UT1999H89,TRUE,TRUE,Special Election Notice to Registered Voters,Vetoed,1,37,4,4,0,
+UT1999H91,TRUE,TRUE,Second Substitute Western States Presidential Primary,Enacted,1,37,4,4,0,same bill number as UT1999H91S1 UT1999H91S2
+UT1999H91S1,TRUE,TRUE,Substitute Western States Presidential Primary,House substituted,1,11,0,0,0,same bill number as UT1999H91 UT1999H91S2
+UT1999H91S2,TRUE,TRUE,Second Substitute Western States Presidential Primary,Enacted,1,37,4,4,0,same bill number as UT1999H91 UT1999H91S1
+UT1999HJR4,TRUE,TRUE,Resolution changing State Election Cycle,Senate/failed,1,20,3,3,0,
+UT1999HJR7,TRUE,TRUE,Retention of Judges Resolution,House / enacting clause struck,1,9,0,0,0,
+UT1999S170,TRUE,TRUE,Voting by Mail,Senate/enacting clause struck,1,5,0,0,0,
+UT1999S36,TRUE,TRUE,State Elections Commission,Senate/enacting clause struck,1,6,0,0,0,
+UT1999SJR5,TRUE,TRUE,Resolution Amending State and Local Government Provisions,Enacted (resolution adopted),1,33,4,4,0,
+UT2000H18,TRUE,TRUE,Judicial Retention Election Amendments,House / Enacting Clause Struck,1,17,1,0,0,
+UT2000H204,TRUE,TRUE,Judicial Information to Voters,Enacted,1,47,6,4,0,
+UT2000H211,TRUE,TRUE,Notifying Candidates of Filing Deadlines,Enacted,1,30,5,3,0,
+UT2000H220,TRUE,TRUE,Second Substitute Initiative Process Amendments,Senate/enacting clause struck,1,26,5,2,0,same bill number as UT2000H220S1 UT2000H220S2
+UT2000H220S1,TRUE,TRUE,Substitute Initiative Process Amendments,House substituted,1,18,4,1,0,same bill number as UT2000H220 UT2000H220S2
+UT2000H220S2,TRUE,TRUE,Second Substitute Initiative Process Amendments,Senate/enacting clause struck,1,26,5,2,0,same bill number as UT2000H220 UT2000H220S1
+UT2000H384,TRUE,TRUE,Election Amendments,House / Enacting Clause Struck,1,7,0,0,0,
+UT2000H396,TRUE,TRUE,Change of Date of Special District Election,Enacted,1,32,3,2,0,
+UT2000H44,TRUE,TRUE,Substitute Process for Closed Primary,Enacted,1,34,5,3,0,same bill number as UT2000H44S1
+UT2000H44S1,TRUE,TRUE,Substitute Process for Closed Primary,Enacted,1,34,5,3,0,same bill number as UT2000H44
+UT2000H69,TRUE,TRUE,Special District Election Procedure,Enacted,1,30,4,2,0,
+UT2000H76,TRUE,TRUE,Second Substitute Special Election Notice to Registered Voters,Enacted,1,42,6,3,0,
+UT2000H8,TRUE,TRUE,Substitute Election Law Changes,Enacted,1,31,4,3,0,same bill number as UT2000H8S1
+UT2000H8S1,TRUE,TRUE,Substitute Election Law Changes,Enacted,1,31,4,3,0,same bill number as UT2000H8
+UT2000HJR1,TRUE,TRUE,Resolution Changing State Election Cycle,Senate/enacting clause struck,1,18,3,1,0,
+UT2000HJR7,TRUE,TRUE,Resolution Authorizing Recall Election Process,House / Enacting Clause Struck,1,15,2,1,0,
+UT2000HJR8,TRUE,TRUE,Resolution on the State Superintendent,House / Enacting Clause Struck,1,9,1,0,0,
+UT2000S156,TRUE,TRUE,Second Substitute Property Tax - Governing Body Approval,House / Enacting Clause Struck,1,38,5,4,0,same bill number as UT2000S156S1 UT2000S156S2
+UT2000S156S1,TRUE,TRUE,Substitute Property Tax - Governing Body Approval,Senate/substitute,1,22,2,1,0,same bill number as UT2000S156 UT2000S156S2
+UT2000S156S2,TRUE,TRUE,Second Substitute Property Tax - Governing Body Approval,House / Enacting Clause Struck,1,38,5,4,0,same bill number as UT2000S156 UT2000S156S1
+UT2000S91,TRUE,TRUE,Municipal Candidacy Residency Amendment,Enacted,1,32,5,3,0,
+UT2001H143,TRUE,TRUE,Voting by Secret Ballot for Persons with Disabilities,Enacted,1,32,5,3,0,
+UT2001H175,TRUE,TRUE,Substitute Voter Identification Requirements,Senate/enacting clause struck,1,18,2,1,0,
+UT2001H231,TRUE,TRUE,Electoral College Amendments,Enacted,1,30,5,3,0,
+UT2001H29,TRUE,TRUE,Substitute Election Law - Technical Amendments,Enacted,1,38,5,3,0,
+UT2001H296,TRUE,TRUE,Election Law Commission,House / Enacting Clause Struck,1,8,0,0,0,
+UT2001H314,TRUE,TRUE,Election Code - Military Overseas Ballot Procedures,Enacted,1,38,5,3,0,
+UT2001H369,TRUE,TRUE,County Election Amendments,Enacted,1,30,3,2,0,
+UT2001HJR6,TRUE,TRUE,Resolution Urging Congress to Regulate Poll Closing,Enacted (resolution adopted),1,28,5,3,0,
+UT2001S273,TRUE,TRUE,Election Law Procedures,Senate/enacting clause struck,1,8,0,0,0,
+UT2001S55,TRUE,TRUE,Nonpartisan Election Commission,Senate/enacting clause struck,1,6,0,0,0,
+UT2006H13,TRUE,TRUE,Common Polling Places Amendments,Enacted,2,38,6,4,0,repair
+UT2006H15,TRUE,TRUE,Early Voting,Enacted,2,50,7,5,0,repair
+UT2006H348,TRUE,TRUE,Election Code - Electronic Voting Procedures and Requirements,Enacted,2,39,5,3,0,repair
+UT2006H67,TRUE,TRUE,Military and Overseas Citizens Absentee Voter Amendments,Enacted,2,30,5,3,0,repair
+UT2006S10,TRUE,TRUE,Provisional Ballot Amendments,Enacted,2,29,4,3,0,repair
+UT2006S11,TRUE,TRUE,Election Code Revisions,Enacted,2,29,4,3,0,repair
+UT2006S60,TRUE,TRUE,Western States Presidential Primary,Enacted,2,31,5,3,0,repair

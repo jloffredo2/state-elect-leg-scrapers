@@ -9,7 +9,7 @@
 # alaleg.gov/files/pdf/SearchableInstruments/{year}{session}/PrintFiles/{HB|SB}{n}-{Int|Eng|Enr}.pdf.
 # Suffixes are lower case before 2003 (-int) and capitalized after (-Int); either is tried.
 # The regular session is tried first, then the special sessions (FS, SS, TS, 4S), keeping the
-# first whose introduced text matches the bill number and year and is about elections.
+# first whose introduced text matches the bill number and year and is about elections (SESSION_OVERRIDES names exceptions).
 # Text: pdf_free_parse.py al (struck/underlined text marked).
 # Usage (repo root): Rscript --no-init-file text/state-scrapers/al_download.R [uuids.csv]
 
@@ -27,6 +27,8 @@ LOG_PATH <- "text/state-scrapers/al_download_log.csv"
 BASE_URL <- "https://alaleg.gov/files/pdf/SearchableInstruments"
 UA <- user_agent("academic research on state election bills")
 SESSIONS <- c("RS", "FS", "SS", "TS", "4S")
+# The regular session's HB3 (an income tax amendment) passes the election-word check
+SESSION_OVERRIDES <- c(AL2003H3 = "SS")
 ELECTION_WORDS <- regex("\\b(elect\\w*|vot\\w+|ballot\\w*|candidat\\w*|campaign\\w*|registrar\\w*|polling|primar(y|ies)|precinct\\w*|canvass\\w*|absentee|nominat\\w*|referend\\w*)\\b", ignore_case = TRUE)
 
 # Fetch one print file; NULL if absent
@@ -71,7 +73,8 @@ check_text <- function(pdf, bill, year) {
 scrape_text <- function(UUID, year, bill) {
   message(UUID)
   set_aside <- character()
-  for (session in SESSIONS) {
+  sessions <- if (UUID %in% names(SESSION_OVERRIDES)) SESSION_OVERRIDES[[UUID]] else SESSIONS
+  for (session in sessions) {
     files <- fetch_session(UUID, year, bill, session, lower_first = as.integer(year) < 2003)
     if (is_empty(files)) next
     check <- check_text(files[1], bill, year)

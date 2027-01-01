@@ -1,0 +1,9 @@
+uuid,session,chamber,day,description,yeas,nays,likely_date,earliest,latest,basis
+NM2003HJR1,03,H,25,"Passed House, legislative day 25",43,22,,,,
+NM2003HJR1,03,S,48,"Passed Senate, legislative day 48",38,2,2003-03-22,2003-03-21,2003-03-22,amendment dates
+NM2003HJR18,03,H,31,"Passed House, legislative day 31",66,0,2003-03-07,2003-03-04,2003-03-07,amendment dates
+NM2002HJR19,02,H,18,"Failed House, legislative day 18",32,27,2002-02-10,2002-02-09,2002-02-10,amendment dates
+NM2002HJR19,02,H,19,"Failed House, legislative day 19",31,33,2002-02-11,2002-02-11,2002-02-11,amendment dates
+NM2001HJR11,01,H,48,"Failed House, legislative day 48",35,31,2001-03-12,2001-03-12,2001-03-12,amendment dates
+NM2001SJRR10,01,S,43,"Passed Senate, legislative day 43",30,0,2001-03-12,2001-03-06,2001-03-12,amendment dates
+NM2001SJRR16,01,S,49,"Passed Senate, legislative day 49",28,0,2001-03-16,2001-03-10,2001-03-16,amendment dates

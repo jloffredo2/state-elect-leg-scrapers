@@ -15,8 +15,6 @@ library(glue)
 library(furrr)
 library(fs)
 
-plan(multisession, workers = 11)
-
 # Some leginfo pages print the digest and bill body twice in a row (e.g. SB 37 2007-08 enrolled);
 # drop a run of 3+ lines that repeats the run just before it.
 drop_repeated_blocks <- function(text) {
@@ -39,23 +37,40 @@ drop_repeated_blocks <- function(text) {
   str_flatten(lines, "\n")
 }
 
-scrape_text <- function(UUID, session, url){
+# The listing page comes from the bill's own type: some saved records of resolutions are the AB or SB with that number
+build_url <- function(UUID, session) {
+  type <- str_match(UUID, "^CA\\d{4}([A-Z]+?)\\d+")[, 2] |> case_match("A" ~ "ab", "S" ~ "sb", .default = str_to_lower(str_match(UUID, "^CA\\d{4}([A-Z]+?)\\d+")[, 2]))
+  glue("https://leginfo.ca.gov/cgi-bin/postquery?bill_number={type}_{str_extract(UUID, '\\\\d+$')}&sess={str_sub(session, 3, 4)}{str_sub(session, -2)}")
+}
+
+scrape_text <- function(UUID, session){
   TEXT_OUTPUT_PATH <- '/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/california'
   
   dir_create(glue("{TEXT_OUTPUT_PATH}/{UUID}"))
   
-  page <- read_html(url)
+  page <- read_html(build_url(UUID, session))
   
   text_links <- page |>
     html_elements("a") |>
     html_attr("href") |>
     str_subset("_bill_(?!.*(status|history)).*\\.htm[l]?$")
   
-  text_links <- glue("http://leginfo.ca.gov{text_links}")
+  text_links <- glue("https://leginfo.ca.gov{text_links}")
   
   lapply(text_links, function(link) {
+    Sys.sleep(1)
     page <- read_html(link)
-    text <- page |> html_element("pre") |> html_text2() |> drop_repeated_blocks() |> str_trim() |> str_squish()
+    # Amended versions print new words in <em> and struck words in <strike>; both are kept as the project's tags
+    text <- page |>
+      html_element("pre") |>
+      as.character() |>
+      str_replace_all(c("<em>" = "@INS@", "<strike>" = "@DEL@", "</em>" = "@/INS@", "</strike>" = "@/DEL@")) |>
+      read_html() |>
+      html_element("pre") |>
+      html_text2() |>
+      drop_repeated_blocks() |>
+      str_squish() |>
+      str_replace_all(c("@INS@" = "<u class=\"amendmentInsertedText\">", "@DEL@" = "<strike class=\"amendmentDeletedText\">", "@/INS@" = "</u>", "@/DEL@" = "</strike>"))
     
     file_name <- basename(link) |> str_remove(".html")
     dest_file_path <- glue("{TEXT_OUTPUT_PATH}/{UUID}/{file_name}.txt")
@@ -72,6 +87,14 @@ bills <- list.files(path = "CA/output/bill_metadata/", pattern = "*.json", full.
     as_tibble(json)
   })
 
-bills |> 
-  select(UUID = uuid, session, url = state_url) |>
-  future_pmap(scrape_text, .progress = TRUE)
+# Optional CSV with a UUID column: just those bills, one at a time
+args <- commandArgs(trailingOnly = TRUE)
+bills <- bills |> select(UUID = uuid, session)
+if (length(args)) {
+  bills |>
+    filter(UUID %in% read_csv(args[1], show_col_types = FALSE)$UUID) |>
+    pwalk(scrape_text)
+} else {
+  plan(multisession, workers = 11)
+  bills |> future_pwalk(scrape_text, .progress = TRUE)
+}

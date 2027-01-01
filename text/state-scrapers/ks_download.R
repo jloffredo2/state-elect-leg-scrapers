@@ -33,8 +33,8 @@ build_url <- function(session, year, bill_number){
       bill_number,
       c("hb" = "H_Bill_",
         "sb" = "S_Bill_",
-        "hcr" = "H_Con_Res_",
-        "scr" = "S_Con_Res_",
+        "hcr" = "H_CR_",
+        "scr" = "S_CR_",
         "hr" = "H_Res_",
         "sr" = "S_Res_")
     )

@@ -164,7 +164,23 @@ reparse_text <- function(UUID){
 # Run ----
 args <- commandArgs(trailingOnly = TRUE)
 
-if (length(args) == 2 && args[1] == "reparse") {
+if (length(args) == 2 && args[1] == "wayback") {
+  # 1995-96 (42nd Legislature) survives only as Internet Archive copies of azleg.state.az.us;
+  # csv: UUID, version, link (web.archive.org/web/<timestamp>id_/<url>)
+  links <- read_csv(args[2], col_types = cols(.default = "c"))
+  pwalk(links, function(UUID, version, link) {
+    file_name <- basename(link) |> str_remove("\\.htm.*$")
+    out <- glue("{TEXT_OUTPUT_PATH}/{UUID}/{file_name}_{version}.txt")
+    if (file_exists(out)) return(NULL)
+    Sys.sleep(4)
+    page <- httr::GET(link, USER_AGENT, httr::timeout(120))
+    if (httr::status_code(page) %in% c(403, 429)) stop("the archive refused")
+    if (httr::status_code(page) != 200) return(message(glue("{UUID} {file_name}: {httr::status_code(page)}")))
+    dir_create(path_dir(out))
+    writeBin(httr::content(page, as = "raw"), out)
+  })
+  walk(unique(links$UUID[dir_exists(glue("{TEXT_OUTPUT_PATH}/{links$UUID}"))]), reparse_text)
+} else if (length(args) == 2 && args[1] == "reparse") {
   read_csv(args[2], col_types = cols(.default = "c"))$UUID |> walk(reparse_text)
 } else if (length(args) == 2 && args[1] %in% c("fetch", "refetch")) {
   targets <- read_csv(args[2], col_types = cols(.default = "c"))

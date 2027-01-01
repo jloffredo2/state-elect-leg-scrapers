@@ -1,0 +1,184 @@
+uuid,found,same_bill,page_title,overlap,sponsor_match,status,sponsors,actions,votes,member_votes,note
+FL2001H1167,TRUE,TRUE,HB 1167: Voting System Technology Task Force,1,TRUE,Died in Committee on Transportation & Economic Development Appropriations (FRC),3,8,1,0,NA
+FL2001H129,TRUE,TRUE,HB 129: Supervisors of Elections,0.48,TRUE,"Died in Committee on Rules, Ethics & Elections (PRC)",18,4,0,0,NA
+FL2001H139,TRUE,TRUE,HB 139: Election Reform Study Commission,0.95,TRUE,"Died in Committee on Rules, Ethics & Elections (PRC)",1,5,0,0,NA
+FL2001H1583,TRUE,TRUE,HB 1583: Elections,0.77,TRUE,"Died in Committee on Rules, Ethics & Elections (PRC), Link/Iden/Sim/Compare passed, refer to CS/SB 1118 (Ch. 2001-40)",3,4,0,0,NA
+FL2001H1625,TRUE,TRUE,HB 1625: Elections,0.5,TRUE,"Died in Committee on Rules, Ethics & Elections (PRC), Link/Iden/Sim/Compare passed, refer to CS/SB 1118 (Ch. 2001-40)",1,4,0,0,NA
+FL2001H171,TRUE,TRUE,HB 171: Absentee Ballots/Requests,0.96,TRUE,"Died in Committee on Rules, Ethics & Elections (PRC)",1,6,0,0,NA
+FL2001H173,TRUE,TRUE,HB 173: Facilitating Voting,0.64,TRUE,"Withdrawn from Rules, Ethics & Elections (PRC); Judicial Oversight (SGC); General Education (LLC); Fiscal Policy & Resources (FRC); Procedural & Redistricting Council; Withdrawn prior to introduction -HJ 00024",1,3,0,0,NA
+FL2001H189,TRUE,TRUE,HB 189: Military & Overseas Voter Protection,0.76,TRUE,"Died in Committee on Ethics and Elections, Link/Iden/Sim/Compare passed, refer to CS/SB 1118 (Ch. 2001-40)",17,14,3,1,NA
+FL2001H1921,TRUE,TRUE,CS/HB 1921: Voting Systems,0.75,TRUE,"Died in Committee on Ethics and Elections, Link/Iden/Sim/Compare passed, refer to CS/SB 1118 (Ch. 2001-40)",3,10,3,2,NA
+FL2001H1925,TRUE,TRUE,CS/HB 1925: Elections,0.31,TRUE,"Died in Committee on Ethics and Elections, Link/Iden/Sim/Compare passed, refer to CS/SB 1118 (Ch. 2001-40)",2,10,5,4,NA
+FL2001H1987,TRUE,TRUE,HB 1987: Elections,0.25,TRUE,"Died on Calendar, Link/Iden/Sim/Compare passed, refer to CS/SB 1118 (Ch. 2001-40)",3,3,0,0,NA
+FL2001H217,TRUE,TRUE,HB 217: Primary Elections/All Voters,0.85,TRUE,"Died in Committee on Rules, Ethics & Elections (PRC)",2,4,0,0,NA
+FL2001H39,TRUE,TRUE,HB 39: Uniform Statewide Voting System,1,TRUE,"Withdrawn from Rules, Ethics & Elections (PRC); Fiscal Policy & Resources (FRC); Procedural & Redistricting Council; Withdrawn prior to introduction -HJ 00016",1,3,0,0,NA
+FL2001H51,TRUE,TRUE,HB 51: Former Felons' Right to Vote,0.81,TRUE,Died in Committee on Judicial Oversight (SGC),19,9,1,0,NA
+FL2001H587,TRUE,TRUE,HB 587: Elections/Second Primary,0.91,TRUE,"Withdrawn from Rules, Ethics & Elections (PRC); State Administration (SGC); Fiscal Policy & Resources (FRC); Procedural & Redistricting Council; Withdrawn prior to introduction -HJ 00051",2,3,0,0,NA
+FL2001H673,TRUE,TRUE,HB 673: Voter Registration/High Schools,0.81,TRUE,"Died in Committee on Rules, Ethics & Elections (PRC)",13,4,0,0,NA
+FL2001H745,TRUE,TRUE,HB 745: Florida Fair Elections Act of 2001,0.71,TRUE,"Died in Committee on Rules, Ethics & Elections (PRC), Link/Iden/Sim/Compare passed, refer to CS/SB 1118 (Ch. 2001-40)",5,4,0,0,NA
+FL2001H749,TRUE,TRUE,HB 749: Absentee Ballots,0.8,TRUE,"Died on Calendar, Link/Iden/Sim/Compare passed, refer to CS/SB 1118 (Ch. 2001-40)",7,11,2,0,NA
+FL2001H999,TRUE,TRUE,HB 999: Violation of Election Code,0.95,TRUE,"Died in Committee on Rules, Ethics & Elections (PRC)",1,3,0,0,NA
+FL2001S1138,TRUE,TRUE,CS/SB 1138: Elections,1,TRUE,Died in Committee on Governmental Oversight and Productivity,2,8,1,0,NA
+FL2001S1144,TRUE,TRUE,SB 1144: Primary Elections/All Voters,0.85,TRUE,Died in Committee on Ethics and Elections,2,3,0,0,NA
+FL2001S1150,TRUE,TRUE,SB 1150: Absentee Ballots,0.8,TRUE,"Died on Calendar, Link/Iden/Sim/Compare passed, refer to CS/SB 1118 (Ch. 2001-40)",1,7,1,0,NA
+FL2001S1168,TRUE,TRUE,SB 1168: Elections,1,TRUE,Died in Committee on Ethics and Elections,1,3,0,0,NA
+FL2001S1194,TRUE,TRUE,SB 1194: Violation of Election Code,0.96,TRUE,Died in Messages,2,13,3,1,NA
+FL2001S1252,TRUE,TRUE,SB 1252: Florida Fair Elections Act of 2001,0.75,TRUE,"Died in Committee on Ethics and Elections, Link/Iden/Sim/Compare passed, refer to CS/SB 1118 (Ch. 2001-40)",1,3,0,0,NA
+FL2001S1374,TRUE,TRUE,CS/CS/SB 1374: Elections,0.34,TRUE,"Died on Calendar, Link/Iden/Sim/Compare passed, refer to CS/SB 1118 (Ch. 2001-40), CS/SB 1872 (Ch. 2001-220)",4,11,2,0,NA
+FL2001S1418,TRUE,TRUE,SB 1418: Elections,1,TRUE,Died in Committee on Ethics and Elections,1,3,0,0,NA
+FL2001S1422,TRUE,TRUE,SB 1422: Voter Registration Identifying Cards,1,TRUE,Died in Messages,1,9,2,1,NA
+FL2001S1448,TRUE,TRUE,SB 1448: Elections,1,TRUE,Died in Committee on Ethics and Elections,1,3,0,0,NA
+FL2001S152,TRUE,TRUE,CS/SB 152: Felons' Right to Vote,0.88,TRUE,Died in Committee on Rules and Calendar,4,8,1,0,NA
+FL2001S1538,TRUE,TRUE,SB 1538: Elections/Voting Machines,0.94,TRUE,Died in Committee on Ethics and Elections,8,3,0,0,NA
+FL2001S1546,TRUE,TRUE,SB 1546: Elections,1,TRUE,Died in Committee on Ethics and Elections,1,3,0,0,NA
+FL2001S1548,TRUE,TRUE,SB 1548: Elections,1,TRUE,Died in Committee on Ethics and Elections,1,3,0,0,NA
+FL2001S1550,TRUE,TRUE,SB 1550: Elections,1,TRUE,Died in Committee on Ethics and Elections,1,3,0,0,NA
+FL2001S1574,TRUE,TRUE,SB 1574: Elections/Voter Registration Books,0.83,TRUE,Died in Committee on Ethics and Elections,9,3,0,0,NA
+FL2001S1590,TRUE,TRUE,SB 1590: Ballots & Voter Registration/On-line,0.92,TRUE,Withdrawn from Ethics and Elections; Rules and Calendar -SJ 00423; Withdrawn from further consideration -SJ 00423,1,3,0,0,NA
+FL2001S1660,TRUE,TRUE,SB 1660: Absentee Ballots,1,TRUE,Died in Committee on Ethics and Elections,1,4,0,0,NA
+FL2001S1712,TRUE,TRUE,SB 1712: Absentee Ballots/Requests,0.96,TRUE,Died in Committee on Appropriations Subcommittee on Public Safety and Judiciary,1,6,1,0,NA
+FL2001S174,TRUE,TRUE,SB 174: Study of Elections Procedures,1,TRUE,Withdrawn from Ethics and Elections; Appropriations Subcommittee on General Government; Appropriations -SJ 00446; Withdrawn from further consideration -SJ 00446,1,4,0,0,NA
+FL2001S186,TRUE,TRUE,SB 186: Florida Uniform Balloting Act,1,TRUE,Died in Committee on Ethics and Elections,1,4,0,0,NA
+FL2001S1928,TRUE,TRUE,SB 1928: Elections,0.85,TRUE,Died in Committee on Ethics and Elections,8,3,0,0,NA
+FL2001S1930,TRUE,TRUE,SB 1930: Public Records/Central Voter File,0.94,TRUE,Withdrawn from Ethics and Elections; Governmental Oversight and Productivity; Rules and Calendar -SJ 00200; Withdrawn from further consideration -SJ 00200,1,3,0,0,NA
+FL2001S1950,TRUE,TRUE,SB 1950: Voter Registration/High Schools,0.81,TRUE,Died in Committee on Appropriations Subcommittee on Education,1,6,1,0,NA
+FL2001S198,TRUE,TRUE,SB 198: Florida Election Code/Revision,1,TRUE,Died in Committee on Ethics and Elections,1,4,0,0,NA
+FL2001S1982,TRUE,TRUE,SB 1982: Elections,0.83,TRUE,Died in Committee on Ethics and Elections,1,4,0,0,NA
+FL2001S200,TRUE,TRUE,CS/SB 200: Military & Overseas Voter Protection,0.69,TRUE,"Died on Calendar, Link/Iden/Sim/Compare passed, refer to CS/SB 1118 (Ch. 2001-40)",3,9,1,0,NA
+FL2001S2098,TRUE,TRUE,CS/SB 2098: Elections/Voter's Bill Of Rights,0.86,TRUE,"Died on Calendar, Link/Iden/Sim/Compare passed, refer to CS/SB 1118 (Ch. 2001-40)",11,6,1,0,NA
+FL2001S2102,TRUE,TRUE,SB 2102: Supervisors of Elections,0.52,TRUE,Died in Committee on Ethics and Elections,1,4,0,0,NA
+FL2001S2194,TRUE,TRUE,SB 2194: Elections/Voter-education Projects,1,TRUE,"Died in Committee on Education, Link/Iden/Sim/Compare passed, refer to CS/SB 1118 (Ch. 2001-40)",8,7,1,0,NA
+FL2001S2196,TRUE,TRUE,SB 2196: Fla. Elections Commission,0.79,TRUE,Died in Committee on Ethics and Elections,1,3,0,0,NA
+FL2001S230,TRUE,TRUE,SB 230: Uniform Statewide Voting System,1,TRUE,Died in Committee on Ethics and Elections,1,4,0,0,NA
+FL2001S404,TRUE,TRUE,SB 404: Former Felons' Right to Vote,0.85,TRUE,Withdrawn from Ethics and Elections; Criminal Justice; Appropriations Subcommittee on Public Safety and Judiciary; Appropriations; Rules and Calendar -SJ 00325; Withdrawn from further consideration -SJ 00325,3,4,0,0,NA
+FL2001S90,TRUE,TRUE,SB 90: Voting System Technology Task Force,1,TRUE,Died in Committee on Appropriations Subcommittee on General Government,1,7,2,0,NA
+FL2002H103,TRUE,TRUE,HB 103: Elections/Voter's Legal Residence,0.93,TRUE,"Withdrawn from Rules, Ethics & Elections (PRC); Judicial Oversight (SGC); Procedural & Redistricting Council; Withdrawn prior to introduction -HJ 00016",3,3,0,0,NA
+FL2002H105,TRUE,TRUE,HB 105: Citizens' Empowerment Act,0.83,TRUE,"Died in Committee on Rules, Ethics & Elections (PRC)",6,4,0,0,NA
+FL2002H1201,TRUE,TRUE,HB 1201: Elections/Polling Place/Universities,0.88,TRUE,"Died in Committee on Rules, Ethics & Elections (PRC)",2,6,1,0,NA
+FL2002H1235,TRUE,TRUE,HB 1235: Provisional Ballots,0.88,TRUE,"Died in Committee on Rules, Ethics & Elections (PRC)",1,5,0,0,NA
+FL2002H1277,TRUE,TRUE,HB 1277: Supervisors of Elections,0.47,TRUE,Died in Committee on Fiscal Policy & Resources (FRC),7,7,1,0,NA
+FL2002H1369,TRUE,TRUE,HB 1369: Supervisors of Elections,0.47,FALSE,Died in Committee on Judicial Oversight (SGC),1,6,1,0,NA
+FL2002H1391,TRUE,TRUE,HB 1391: Jurors/Registered Electors,0.85,TRUE,"Placed on Special Order Calendar; Substituted CS/SB 434; Laid on Table, Link/Iden/Sim/Compare passed, refer to CS/SB 434 (Ch. 2002-76) -HJ 01898",1,10,2,0,NA
+FL2002H1409,TRUE,TRUE,HB 1409: Elections,0.25,TRUE,"Died on Calendar, Link/Iden/Sim/Compare passed, refer to CS/SB 618 (Ch. 2002-17)",22,6,1,0,NA
+FL2002H1465,TRUE,TRUE,HB 1465: Justices & Judges,0.43,FALSE,Died in Committee on Judicial Oversight (SGC),2,4,0,0,NA
+FL2002H1507,TRUE,TRUE,HB 1507: Voter Registration/High School,0.96,TRUE,"Died in Committee on Rules, Ethics & Elections (PRC)",1,4,0,0,NA
+FL2002H1645,TRUE,TRUE,HB 1645: Elections/Poll Accessibility,0.65,TRUE,"Died in Committee on Ethics and Elections, Link/Iden/Sim/Compare passed, refer to CS/SB 1350 (Ch. 2002-281)",9,9,2,1,NA
+FL2002H493,TRUE,TRUE,HB 493: Voter Registration,0.75,TRUE,Enacted,13,18,5,2,NA
+FL2002H495,TRUE,TRUE,HB 495: Election Code/Violation,0.96,TRUE,"Placed on Special Order Calendar; Substituted SB 172; Laid on Table, Link/Iden/Sim/Compare passed, refer to SB 172 (Ch. 2002-214) -HJ 01238",3,12,3,0,NA
+FL2002H527,TRUE,TRUE,HB 527: City of Palm Coast,0.91,TRUE,Enacted,2,17,5,1,NA
+FL2002H567,TRUE,TRUE,HB 567: Justices & Judges,0.42,FALSE,Withdrawn from Judicial Oversight (SGC); Council for Smarter Government; Withdrawn prior to introduction -HJ 00042,1,3,0,0,NA
+FL2002H91,TRUE,TRUE,HB 91: Voter Registration/Convicted Felon,0.87,FALSE,Died in Committee on Judicial Oversight (SGC),4,4,0,0,NA
+FL2002S1004,TRUE,TRUE,SB 1004: Elections,0.75,TRUE,Withdrawn from Ethics and Elections; Governmental Oversight and Productivity; Appropriations Subcommittee on General Government; Appropriations -SJ 00290; Withdrawn from further consideration -SJ 00290,1,4,0,0,NA
+FL2002S1084,TRUE,TRUE,SB 1084: Supervisors of Elections,0.47,FALSE,Died in Messages,1,13,3,1,NA
+FL2002S1300,TRUE,TRUE,CS/CS/SB 1300: Voter Registration,0.5,TRUE,"Placed on Special Order Calendar -SJ 01212; Read second time -SJ 01434; Amendment(s) adopted -SJ 01435; Substituted HB 493 -SJ 01435; Laid on Table, Link/Iden/Sim/Compare passed, refer to HB 493 (Ch. 2002-189)",3,11,2,0,NA
+FL2002S1358,TRUE,TRUE,SB 1358: Elections,1,TRUE,Died in Committee on Ethics and Elections,1,3,0,0,NA
+FL2002S1504,TRUE,TRUE,CS/SB 1504: Elections,0.66,TRUE,"Died on Calendar, Link/Iden/Sim/Compare passed, refer to CS/SB 1350 (Ch. 2002-281)",3,10,2,0,NA
+FL2002S1536,TRUE,TRUE,SB 1536: Supervisors of Elections,0.88,TRUE,"Died in Committee on Rules, Ethics & Elections (PRC)",1,13,3,1,NA
+FL2002S162,TRUE,TRUE,CS/SB 162: Judicial Qualifications Commission,0.33,FALSE,Died in Committee on Rules and Calendar,3,10,1,0,NA
+FL2002S1696,TRUE,TRUE,SB 1696: Elections,0.5,TRUE,Died in Committee on Ethics and Elections,1,3,0,0,NA
+FL2002S172,TRUE,TRUE,SB 172: Election Code/Violation,0.96,TRUE,Enacted,1,18,7,3,NA
+FL2002S1812,TRUE,TRUE,SB 1812: Primary Elections,0.62,TRUE,Died in Committee on Ethics and Elections,2,3,0,0,NA
+FL2002S1826,TRUE,TRUE,SB 1826: Voter Registration/Convicted Felon,0.87,TRUE,Died in Committee on Ethics and Elections,2,3,0,0,NA
+FL2002S1880,TRUE,TRUE,SB 1880: Citizens' Empowerment Act,0.83,TRUE,Died in Committee on Ethics and Elections,1,3,0,0,NA
+FL2002S1936,TRUE,TRUE,SB 1936: Voter Registration/High School,0.96,TRUE,Died in Committee on Ethics and Elections,1,3,0,0,NA
+FL2002S1978,TRUE,TRUE,SB 1978: Judicial Qualification,0.88,TRUE,"Died in Committee on Ethics and Elections, Link/Iden/Sim/Compare passed, refer to CS/SB 618 (Ch. 2002-17)",1,3,0,0,NA
+FL2002S2360,TRUE,TRUE,SB 2360: Voter Education/High School Seniors,1,TRUE,Died in Committee on Appropriations Subcommittee on Education,1,6,1,0,NA
+FL2002S606,TRUE,TRUE,SB 606: Elections,0.32,TRUE,"Died in Committee on Ethics and Elections, Link/Iden/Sim/Compare passed, refer to CS/SB 618 (Ch. 2002-17)",7,4,0,0,NA
+FL2002S618,TRUE,TRUE,CS/SB 618: Elections,0.16,TRUE,Enacted,2,17,9,8,NA
+FL2002S946,TRUE,TRUE,SB 946: Elections/Polling Place/Universities,0.88,TRUE,Died in Committee on Ethics and Elections,1,4,0,0,NA
+FL2002S950,TRUE,TRUE,SB 950: Elections/Registration Applications,0.9,TRUE,Died in Committee on Ethics and Elections,1,4,0,0,NA
+FL1999S1756,TRUE,TRUE,CS/CS/SB 1756: Educational Accountability,0,TRUE,"Died in Messages, Iden./Sim./Compare Bill(s) passed, refer to CS/HB 751",4,14,10,10,NA
+FL2005H1589,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 1.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL2005S516,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 1.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL2011H1355,TRUE,TRUE,CS/CS/HB 1355: Elections,0,TRUE,Enacted,5,39,29,27,NA
+FL1998H2023,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 1.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL1998H3777,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 1.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL1998H3927,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 1.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL1998H4113,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 1.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL1998H4297,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 1.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL1998S1402,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 2.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL1998S222,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 2.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL1998S240,TRUE,TRUE,SB 240: Overseas Electors & Faxed Ballots,0,TRUE,Died in Messages,13,10,1,1,NA
+FL1999H1025,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 1.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL1999H1507,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 1.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL1999H2163,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 1.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL1999H281,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 1.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL1999H819,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 1.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL1999S710,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 2.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL1999S752,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 2.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL1999S754,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 2.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL1999S756,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"ℹ In index: 2.
+Caused by error in `ask_site()`:
+! not fetched, flsenate.gov had refused further requests"
+FL2000H1011,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2000H1013,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2000H1527,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2000H2433,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2000H917,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2000S1070,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2000S1106,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2000S2104,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2000S2276,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2001AH1-A,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2003H29-B,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2003H7-A,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2003H79-A,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2003S1542,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2003S1732,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2003S2936,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2004H1971,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2004S2566,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2005H1567,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2005H1591,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2005S514,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2006H125,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2006H133,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2006H55,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2007H537,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2008S342,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2008S866,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2009S264,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2010H131,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2010H7079,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2010H7101,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2011H227,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2011H7133,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2011S242,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2012H1339,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2012H1461,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2012S116,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"
+FL2014S486,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,"not fetched, flsenate.gov had refused further requests"

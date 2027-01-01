@@ -12,7 +12,6 @@ library(tidyverse)
 library(rvest)
 library(glue)
 library(fs)
-library(polite)
 library(httr)
 library(furrr)
 
@@ -111,17 +110,28 @@ parse_text <- function(response){
 }
 
 retrieve_html <- function(url){
-  my_bow <- bow(
+  Sys.sleep(1)
+  response <- GET(
     url,
-    force = TRUE,
-    user_agent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36",
-    config = httr::config(
-      ssl_verifypeer = FALSE, 
-      followlocation = FALSE
-    )
+    user_agent("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36"),
+    config(ssl_verifypeer = FALSE, followlocation = FALSE)
   )
-  
-  polite::scrape(my_bow)
+  if (status_code(response) != 200) return(NULL)
+  page <- read_html(response)
+  # The archive answers a missing file with its index page and status 200
+  if (str_detect(as.character(page), "IGA Archives")) return(NULL)
+  page
+}
+
+# Under IN/, SB/ etc. a bare number is the Senate or House bill; resolutions have their own folders and
+# keep their type: RES/SJ0004.1.html (joint), HRESF/HR0037.html (simple, filed or printed)
+stage_url <- function(session, bill_type, stage, bill_number, version_number) {
+  page <- case_when(
+    stage == "RES" ~ glue("RES/{bill_type}{bill_number}.{version_number}.html"),
+    str_detect(stage, "RES[FP]$") ~ glue("{stage}/{bill_type}{bill_number}.html"),
+    .default = glue("{stage}/{stage}{bill_number}.{version_number}.html")
+  )
+  glue("https://archive.iga.in.gov/{session}/bills/{page}")
 }
 
 scrape_text <- function(UUID, session, bill_type, bill_number) {
@@ -131,9 +141,13 @@ scrape_text <- function(UUID, session, bill_type, bill_number) {
   dir_create(glue("{TEXT_OUTPUT_PATH}/{UUID}"))
   
   # Define bill stages based on bill type
-  if(bill_type %in% c('SB', 'SJ', 'SR')) {
+  if (bill_type %in% c('SJ', 'HJ')) {
+    bill_stages <- 'RES'
+  } else if (bill_type %in% c('SR', 'HR')) {
+    bill_stages <- str_c(bill_type, c('ESF', 'ESP'))
+  } else if (bill_type == 'SB') {
     bill_stages <- c('IN', 'SB', 'ES', 'SE')
-  } else if (bill_type %in% c('HB', 'HJ', 'HR')) {
+  } else if (bill_type == 'HB') {
     bill_stages <- c('IN', 'HB', 'EH', 'HE')
   } else {
     stop("Unsupported bill type: ", bill_type)
@@ -145,7 +159,7 @@ scrape_text <- function(UUID, session, bill_type, bill_number) {
     version_number <- 1
     
     # Construct the initial URL with version number
-    url <- glue("https://archive.iga.in.gov/{session}/bills/{stage}/{stage}{bill_number}.{version_number}.html")
+    url <- stage_url(session, bill_type, stage, bill_number, version_number)
     message("Trying URL: ", url)
     
     # Loop through version numbers for each stage until a version doesn't exist
@@ -159,8 +173,12 @@ scrape_text <- function(UUID, session, bill_type, bill_number) {
       
       if (!is.null(response)) {
         last_valid_response <- response  # Update with the valid response
+        if (str_detect(stage, "RES[FP]$")) {
+          version_number <- 2
+          break
+        }
         version_number <- version_number + 1  # Increment version number to try the next version
-        url <- glue("https://archive.iga.in.gov/{session}/bills/{stage}/{stage}{bill_number}.{version_number}.html")
+        url <- stage_url(session, bill_type, stage, bill_number, version_number)
         message("Trying next version: ", url)
       } else {
         break  # Break when a version doesn't exist
@@ -199,6 +217,9 @@ master <- vrleg_master_file |>
   ) |>
   select(UUID, session = year, bill_type, bill_number)
 
-master |>
-  filter(!(UUID %in% list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/indiana"))) |>
-  future_pmap(scrape_text)
+# Optional CSV with a UUID column: just those bills, one at a time
+args <- commandArgs(trailingOnly = TRUE)
+if (length(args)) master <- master |> filter(UUID %in% read_csv(args[1], show_col_types = FALSE)$UUID)
+master <- master |>
+  filter(!(UUID %in% list.files(path = "/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/indiana")))
+if (length(args)) pwalk(master, scrape_text) else future_pwalk(master, scrape_text)

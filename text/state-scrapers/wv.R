@@ -152,7 +152,9 @@ clean_html <- function(html_content) {
 build_url <- function(session, source_houseorig, source_billtype, source_btype, bill_number){
   if(source_btype == 'bill'){
     # Senate bills numbered 1001+ belong to special sessions: SB 4002 is in the 4th (4X)
-    session_type <- if_else(source_houseorig == "s" && as.integer(bill_number) > 1000, str_c(str_sub(bill_number, 1, 1), "X"), "RS")
+    # House bills under 1000 do too: HB 201 is in the 2nd (regular sessions start at HB 2001)
+    special <- if (source_houseorig == "s") as.integer(bill_number) > 1000 else as.integer(bill_number) < 1000
+    session_type <- if_else(special, str_c(str_sub(bill_number, 1, 1), "X"), "RS")
     glue("https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input={bill_number}&year={session}&sessiontype={session_type}&btype={source_btype}")
   } else{
     glue("https://www.wvlegislature.gov/Bill_Status/Resolution_History.cfm?year={session}&sessiontype=RS&input4={bill_number}&billtype={source_billtype}&houseorig={source_houseorig}&btype={source_btype}")
@@ -179,7 +181,7 @@ scrape_text <- function(UUID, session, source_houseorig, source_billtype, source
     
     # Enrolled, else engrossed, else the last version listed
     text_link <- page |> html_nodes("a") |> html_attr("href") |> str_subset("bills_text.cfm") |> unique()
-    text_link <- c(str_subset(text_link, "%20enr"), str_subset(text_link, "%20eng"), rev(text_link))[1]
+    text_link <- c(str_subset(text_link, "(?i)%20enr"), str_subset(text_link, "(?i)%20eng"), rev(text_link))[1]
     text_link <- glue("https://www.wvlegislature.gov/Bill_Status/{text_link}")
     
     text <- read_html(text_link) |> html_node(".textcontainer") |> as.character() |> clean_html() |> str_trim() |> str_squish()

@@ -1,0 +1,59 @@
+uuid,session,chamber,day,description,yeas,nays,likely_date,earliest,latest,basis
+NM2001H250,01,H,21,"Passed House, legislative day 21",67,0,,,,
+NM2001H250,01,S,46,"Passed Senate, legislative day 46",37,0,2001-03-14,2001-03-13,2001-03-14,amendment dates
+NM2001H260,01,H,21,"Passed House, legislative day 21",64,0,,,,
+NM2001H260,01,S,49,"Passed Senate, legislative day 49",26,0,2001-03-16,2001-03-10,2001-03-16,amendment dates
+NM2001H327,01,H,23,"Passed House, legislative day 23",67,0,,,,
+NM2001H327,01,S,49,"Passed Senate, legislative day 49",37,0,2001-03-16,2001-03-10,2001-03-16,amendment dates
+NM2001H349,01,H,21,"Passed House, legislative day 21",66,0,,,,
+NM2001H349,01,S,43,"Passed Senate, legislative day 43",29,0,2001-03-12,2001-03-06,2001-03-12,amendment dates
+NM2001H484,01,H,23,"Passed House, legislative day 23",63,0,,,,
+NM2001H484,01,S,43,"Passed Senate, legislative day 43",30,0,2001-03-12,2001-03-06,2001-03-12,amendment dates
+NM2001H510,01,H,19,"Passed House, legislative day 19",60,0,,,,
+NM2001H510,01,S,27,"Passed Senate, legislative day 27",34,3,2001-02-27,2001-02-26,2001-02-27,amendment dates
+NM2001H532,01,H,39,"Passed House, legislative day 39",65,1,,,,
+NM2001H532,01,S,49,"Passed Senate, legislative day 49",17,14,2001-03-16,2001-03-10,2001-03-16,amendment dates
+NM2001H756,01,S,46,"Passed Senate, legislative day 46",25,2,2001-03-14,2001-03-13,2001-03-14,amendment dates
+NM2001H827,01,H,46,"Failed House, legislative day 46",22,44,,,,
+NM2001H931,01,S,50,"Passed Senate, legislative day 50",42,0,2001-03-17,2001-03-16,2001-03-17,amendment dates
+NM2001H932,01,S,49,"Passed Senate, legislative day 49",25,10,2001-03-16,2001-03-10,2001-03-16,amendment dates
+NM2001H933,01,H,48,"Passed House, legislative day 48",42,23,2001-03-12,2001-03-12,2001-03-12,amendment dates
+NM2001S16,01,S,12,"Passed Senate, legislative day 12",34,0,2001-03-13,2001-03-13,2001-03-13,amendment dates
+NM2001S204,01,S,33,"Passed Senate, legislative day 33",25,17,2001-03-02,2001-02-24,2001-03-02,amendment dates
+NM2001S296,01,S,23,"Passed Senate, legislative day 23",34,0,2001-02-14,2001-02-14,2001-02-14,amendment dates
+NM2001S299,01,S,23,"Passed Senate, legislative day 23",31,8,2001-02-14,2001-02-14,2001-02-14,amendment dates
+NM2001S753,01,S,43,"Passed Senate, legislative day 43",28,0,2001-03-12,2001-03-06,2001-03-12,amendment dates
+NM2002H254,02,H,17,"Passed House, legislative day 17",61,0,2002-02-08,2002-02-07,2002-02-08,amendment dates
+NM2002H422,02,H,18,"Passed House, legislative day 18",62,0,2002-02-10,2002-02-09,2002-02-10,amendment dates
+NM2002H422,02,S,20,"Passed Senate, legislative day 20",38,0,2002-02-14,2002-02-12,2002-02-14,amendment dates
+NM2002S157,02,S,16,"Passed Senate, legislative day 16",37,0,2002-02-12,2002-02-08,2002-02-12,amendment dates
+NM2002S157,02,H,23,"Passed House, legislative day 23",58,1,2002-02-14,2002-02-13,2002-02-14,amendment dates
+NM2003H1039,03,S,45,"Passed Senate, legislative day 45",38,0,2003-03-19,2003-03-13,2003-03-19,amendment dates
+NM2003H382,03,H,25,"Passed House, legislative day 25",65,0,,,,
+NM2003H383,03,H,31,"Passed House, legislative day 31",59,5,2003-03-07,2003-03-04,2003-03-07,amendment dates
+NM2003H383,03,S,47,"Passed Senate, legislative day 47",32,0,2003-03-22,2003-03-17,2003-03-22,amendment dates
+NM2003H409,03,H,18,"Passed House, legislative day 18",43,21,2003-02-14,2003-02-14,2003-02-14,amendment dates
+NM2003H409,03,S,45,"Passed Senate, legislative day 45",28,0,2003-03-19,2003-03-13,2003-03-19,amendment dates
+NM2003H984,03,S,47,"Passed Senate, legislative day 47",21,14,2003-03-22,2003-03-17,2003-03-22,amendment dates
+NM2003H985,03,H,31,"Passed House, legislative day 31",35,29,2003-03-07,2003-03-04,2003-03-07,amendment dates
+NM2003H985,03,S,47,"Passed Senate, legislative day 47",39,0,2003-03-22,2003-03-17,2003-03-22,amendment dates
+NM2003H986,03,H,31,"Passed House, legislative day 31",34,27,2003-03-07,2003-03-04,2003-03-07,amendment dates
+NM2003H986,03,S,47,"Passed Senate, legislative day 47",28,13,2003-03-22,2003-03-17,2003-03-22,amendment dates
+NM2003S540,03,S,32,"Passed Senate, legislative day 32",31,3,2003-03-08,2003-03-06,2003-03-08,amendment dates
+NM2004H248,04,H,10,"Passed House, legislative day 10",56,6,2004-02-06,2004-02-05,2004-02-06,reading dates
+NM2004H500,04,H,12,"Passed House, legislative day 12",42,18,2004-02-07,2004-02-07,2004-02-19,reading dates
+NM2004H501,04,H,19,"Passed House, legislative day 19",36,22,2004-02-14,2004-02-12,2004-02-14,reading dates
+NM2004S245,04,S,15,"Passed Senate, legislative day 15",34,1,2004-02-15,2004-02-09,2004-02-15,reading dates
+NM2005H64,05,S,55,"Passed Senate, legislative day 55",28,10,,,,
+NM2005S108,05,S,26,"Passed Senate, legislative day 26",33,0,2005-02-23,2005-02-22,2005-02-24,reading dates
+NM2005S41,05,S,47,"Passed Senate, legislative day 47",30,7,2005-03-14,2005-03-12,2005-03-15,reading dates
+NM2005S433,05,S,33,"Passed Senate, legislative day 33",35,0,2005-03-04,2005-03-04,2005-03-17,reading dates
+NM2005S462,05,S,38,"Passed Senate, legislative day 38",36,2,2005-03-08,2005-03-06,2005-03-08,amendment dates
+NM2005S678,05,S,48,"Passed Senate, legislative day 48",24,17,2005-03-15,2005-03-11,2005-03-15,amendment dates
+NM2005S83,05,S,31,"Passed Senate, legislative day 31",30,0,2005-03-01,2005-03-01,2005-03-01,amendment dates
+NM2007H1156,07,S,51,"Passed Senate, legislative day 51",34,0,,,,
+NM2007S603,07,S,42,"Passed Senate, legislative day 42",30,0,2007-03-11,2007-03-11,2007-03-12,reading dates
+NM2008H221,08,S,18,"Passed Senate, legislative day 18",38,0,2008-02-11,2008-02-10,2008-02-11,reading dates
+NM2009H280,09,H,24,"Passed House, legislative day 24",41,25,2009-02-19,2009-02-18,2009-02-19,reading dates
+NM2009H390,09,H,24,"Passed House, legislative day 24",62,0,2009-02-19,2009-02-18,2009-02-19,reading dates
+NM2009H487,09,H,37,"Passed House, legislative day 37",56,9,2009-03-05,2009-03-04,2009-03-05,reading dates

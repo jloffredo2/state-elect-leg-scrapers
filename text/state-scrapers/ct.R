@@ -92,9 +92,15 @@ scrape_text <- function(UUID, session, bill_number){
   message(UUID)
   TEXT_OUTPUT_PATH <- '/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/connecticut'
   
-  url <- build_url(session, bill_number)
-  response <- httr::GET(url, config = httr::config(ssl_verifypeer = FALSE))
-  page_text <- httr::content(response, "text")
+  # Status page kept by CT/code/scrape_bills.R, else fetched
+  cached <- glue("CT/intermediate/html/{UUID}.html")
+  if (file_exists(cached)) {
+    page_text <- read_file(cached)
+  } else {
+    Sys.sleep(1)
+    response <- httr::GET(build_url(session, bill_number), config = httr::config(ssl_verifypeer = FALSE))
+    page_text <- httr::content(response, "text")
+  }
   
   page <- read_html(page_text)
   
@@ -111,6 +117,7 @@ scrape_text <- function(UUID, session, bill_number){
     tryCatch({
       dir_create(glue("{TEXT_OUTPUT_PATH}/{UUID}"))
       
+      Sys.sleep(1)
       text <- httr::GET(link, config = httr::config(ssl_verifypeer = FALSE))
       # Some older pages are Windows-1252 and fail UTF-8 decoding
       text <- httr::content(text, "text", encoding = if (validUTF8(rawToChar(text$content))) "UTF-8" else "windows-1252")
@@ -133,7 +140,8 @@ master <- vrleg_master_file |>
   mutate(
     bill_id = str_remove_all(UUID, "CT"),
     session = str_extract(bill_id, "^[0-9]{4}"),
-    bill_number = str_extract(bill_id, "[0-9]+$"),
+    # A bare number returns the Senate or House bill, so resolutions carry their type (HJ11, SJ5)
+    bill_number = str_c(str_extract(bill_id, "[HS][JR](?=R*[0-9]+$)") |> replace_na(""), str_extract(bill_id, "[0-9]+$"))
   ) |>
   select(UUID, session, bill_number)
 

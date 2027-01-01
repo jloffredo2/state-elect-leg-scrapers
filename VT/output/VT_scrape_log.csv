@@ -1,0 +1,51 @@
+uuid,found,same_bill,page_title,status,sponsors,actions,votes,member_votes,note
+VT2001H308,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2001H471,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2001H472,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2001S197,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009. same bill as VT2002S197
+VT2002H109,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2002H125,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2002H286,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2002H298,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2002H313,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2002H341,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2002H409,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2002H514,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2002H640,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2002H642,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2002H70,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2002H717,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2002H757,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2002S16,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2002S197,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009. same bill as VT2001S197
+VT2002S46,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2002S57,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2002S71,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2003H26,TRUE,TRUE,An act relating to candidate qualifications,"Vetoed: House failed to override, 2003-05-22",,1,1,1,"House roll-call book only: no sponsors, no Senate votes, and the history holds only these votes"
+VT2003H460,TRUE,TRUE,An act relating to implementing the Federal Help America Vote Act,"Enacted: Act 59, approved 2003-06-07",,2,2,2,"House roll-call book only: no sponsors, no Senate votes, and the history holds only these votes"
+VT2004H380,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2004H63,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2004H636,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2004S202,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2004S230,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2005H170,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2005H330,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2005S164,TRUE,TRUE,An Act Relating to Elections and Voter Registration,,,7,7,7,"House roll-call book only: no sponsors, no Senate votes, and the history holds only these votes"
+VT2007H536,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2007S167,TRUE,TRUE,An Act Relating to Voter Registration,"Enacted: Act 72, approved 2007-06-06",,2,2,2,"House roll-call book only: no sponsors, no Senate votes, and the history holds only these votes"
+VT2008H373,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2008H665,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2008H771,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2008S232,,,,,,,,,no roll call in the House Clerk's books for the session; no other source before 2009.
+VT2008S270,TRUE,TRUE,An Act Relating to the Agreement Among the States to Elect the President by National Popular Vote,,,1,1,1,"House roll-call book only: no sponsors, no Senate votes, and the history holds only these votes"
+VT2010H298,TRUE,TRUE,An act relating to the use of the instant runoff voting method for a special election to fill a vacancy in the office of U.S. representative or U.S. senator,House: Read First Time and Referred to the Committee on Government Operations,4,1,0,0,
+VT2010H55,TRUE,TRUE,An act relating to absentee ballot confidentiality,House: Read First Time and Referred to the Committee on Government Operations,3,1,0,0,
+VT2010H598,TRUE,TRUE,An act relating to sorting early voter absentee ballots,Enacted: Act 70,20,16,0,0,
+VT2015HJR11,TRUE,TRUE,Joint resolution relating to the Vermont presidential primary,"House: Read First time, treated as a bill and referred to committee on Government Operations",2,1,0,0,same bill as VT2016HJR11
+VT2015P2,TRUE,TRUE,"Elections; Governor, Lieutenant Governor, and Treasurer; majority; runoff election",Senate: Read 1st time & referred to Committee on Government Operations,1,1,0,0,same bill as VT2016P2
+VT2015P3,TRUE,TRUE,"Elections; Governor, Lieutenant-Governor, and Treasurer; 45 percent plurality; runoff election",Senate: Read 1st time & referred to Committee on Government Operations,2,1,0,0,same bill as VT2016P3
+VT2015P5,TRUE,TRUE,Elections; Governor; greatest number of votes; exception; less than 45 percent plurality and less than two percent margin; runoff election; Lieutenant-Governor and Treasurer; greatest number of votes,Senate: Read 1st time & referred to Committee on Government Operations,1,1,0,0,same bill as VT2016P5
+VT2016HJR11,TRUE,TRUE,Joint resolution relating to the Vermont presidential primary,"House: Read First time, treated as a bill and referred to committee on Government Operations",2,1,0,0,same bill as VT2015HJR11
+VT2016P2,TRUE,TRUE,"Elections; Governor, Lieutenant Governor, and Treasurer; majority; runoff election",Senate: Read 1st time & referred to Committee on Government Operations,1,1,0,0,same bill as VT2015P2
+VT2016P3,TRUE,TRUE,"Elections; Governor, Lieutenant-Governor, and Treasurer; 45 percent plurality; runoff election",Senate: Read 1st time & referred to Committee on Government Operations,2,1,0,0,same bill as VT2015P3
+VT2016P5,TRUE,TRUE,Elections; Governor; greatest number of votes; exception; less than 45 percent plurality and less than two percent margin; runoff election; Lieutenant-Governor and Treasurer; greatest number of votes,Senate: Read 1st time & referred to Committee on Government Operations,1,1,0,0,same bill as VT2015P5

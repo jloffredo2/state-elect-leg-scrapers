@@ -20,7 +20,7 @@ library(glue)
 library(fs)
 
 TEXT_OUTPUT_PATH <- '/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/data/colorado'
-DIGEST_PATH <- '/Users/josephloffredo/MIT Dropbox/Joseph Loffredo/election_bill_text/co_session_law_digests'
+DIGEST_PATH <- fs::path_temp("co_session_law_digests") # refetched each session
 dir_create(DIGEST_PATH)
 
 fetch <- function(url, dest) {

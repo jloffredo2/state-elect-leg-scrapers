@@ -1,0 +1,53 @@
+UUID,held_as,evidence
+NJ2005A3605,NJ2004A3605,"same bill, 2004-2005 legislature (introduced 2004-12-13); record written under NJ2004A3605"
+NJ2005S1548,NJ2004S1548,"same bill, 2004-2005 legislature; record written under NJ2004S1548"
+NJ2007A3619,NJ2006A3619,"same bill, 2006-2007 legislature; record written under NJ2006A3619"
+NJ2007S1186,NJ2006S1186,"same bill, 2006-2007 legislature; record written under NJ2006S1186"
+NJ2007S2718,NJ2006S2718,"same bill, 2006-2007 legislature; record written under NJ2006S2718"
+NJ2009A1143,NJ2008A1143,"same bill, 2008-2009 legislature; record written under NJ2008A1143"
+NJ2009A1677,NJ2008A1677,"same bill, 2008-2009 legislature; record written under NJ2008A1677"
+NJ2009S1861,NJ2008S1861,"same bill, 2008-2009 legislature; record written under NJ2008S1861"
+NJ2009S862,NJ2008S862,"same bill, 2008-2009 legislature; record written under NJ2008S862"
+NJ2009SJRR43,NJ2008SJRR43,"same bill (SJR43), 2008-2009 legislature; record written under NJ2008SJRR43"
+ME2008H1150,ME2007H1150,"LD 1150 (HP 843), one bill of the 123rd Legislature; record written under ME2007H1150"
+ME2004H640,ME2003H640,"LD 640 (HP 470), one bill of the 121st Legislature; record written under ME2003H640"
+AK2002H237,AK2001H237,"HB 237, one bill of the 22nd Legislature (2001-2002); record written under AK2001H237"
+AK2004H63,AK2003H63,"HB 63, one bill of the 23rd Legislature (2003-2004); record written under AK2003H63"
+AK2004S52,AK2003S52,"SB 52, one bill of the 23rd Legislature (2003-2004); record written under AK2003S52"
+KS2013S1,KS/output_2026,already collected from the 2013 special session pages (other agent's folder KS/output_2026)
+KS2013H2001,KS/output_2026,already collected from the 2013 special session pages (other agent's folder KS/output_2026)
+HI2008H1439,HI2007H1439,"HB1439, carried over within the 2007-2008 legislature; one record"
+HI2008H381,HI2007H381,"HB381, carried over within the 2007-2008 legislature; one record"
+HI2001HCR117,HI/output,in the Hawaii list now being collected by the other agent
+HI2001HCR137,HI/output,in the Hawaii list now being collected by the other agent
+HI2001HCR181,HI/output,in the Hawaii list now being collected by the other agent
+HI2001SCR117,HI/output,in the Hawaii list now being collected by the other agent
+HI2001SCR142,HI/output,in the Hawaii list now being collected by the other agent
+SC2009H3546,SC2010HJR3546,"H 3546 of the 2009-2010 session (LegiScan row, BILL_NUM H3546): same joint resolution on dual officeholding"
+GA2008HR128,GA2007HR128,"same number, one 2007-2008 legislature; see GA2007HR128"
+GA2008SR4,GA2007SR4,"same number, one 2007-2008 legislature; see GA2007SR4"
+WI2010SJRR49,WI2009SJRR49,"2009 SJR 49, one 2009-2010 legislature; see WI2009SJRR49"
+OK2008HJR1004,OK2007HJR1004,"HJR 1004, one 2007-2008 legislature; see OK2007HJR1004"
+OK2008SJRR2,OK2007SJRR2,"SJR 2, one 2007-2008 legislature; see OK2007SJRR2"
+OK2006HJR1024,OK2005HJR1024,"HJR 1024, one 2005-2006 legislature; see OK2005HJR1024"
+OK2002H1784,OK2001H1784,"HB 1784, one 2001-2002 legislature; see OK2001H1784"
+KS2010SCR1605,KS2009SCR1605,"SCR 1605, one 2009-2010 legislature; see KS2009SCR1605"
+OH2004HJR12,OH2003HJR12,"HJR 12, one 125th General Assembly; see OH2003HJR12"
+IA2004H593,IA2003H593,"HF 593, one 80th General Assembly; see IA2003H593"
+IL2010SJRRCA22,IL2009SJRRCA22,"SJRCA 22, one 96th General Assembly; see IL2009SJRRCA22"
+OK2006H1399,OK2005H1399,"HB 1399 of the 2005-2006 legislature (appointment of U.S. Senators) is listed as OK2005H1399, which uuid_twins folds into OK2009H1399, a 2009 bill: check that fold"
+NV2007SJRR3,NV2007SJR3,same number and session: SJR 3 of 2007 (proof/30-day residency and initiative petitions); the extra R is a tracker spelling
+NV2023BDR33,NV2023A88,"tracker history: ""Assigned ASSEMBLY Bill No. 88"" on 2023-01-30; AB 88 is held"
+MI2002H760,MI2001S760,"Michigan House bills start at 4001, so 760 is SB 760 of 2001-2002, which is held (same tracker topic, logistics)"
+FL2024SPB7010,FL2024S7010,"committee bill before filing; tracker history ""Assigned SENATE Bill No. 7010""; 97% of text shared"
+FL2021PCB6043,FL2021H7041,"committee bill before filing; tracker history ""Assigned HOUSE Bill No. 7041""; 97% of text shared"
+FL2019PCB6087,FL2019H7089,"committee bill before filing; tracker history ""Assigned HOUSE Bill No. 7089"""
+FL2019PCB6117,FL2019H7101,"committee bill before filing (State Affairs Committee, filed a few days later as HB 7101); 79% of text shared, no other 2019 bill is close"
+FL2019SPB7066,FL2019S7066,"committee bill before filing; tracker history ""Assigned SENATE Bill No. 7066"""
+FL2019SPB7086,FL2019S7086,"committee bill before filing; tracker history ""Assigned SENATE Bill No. 7086""; 89% of text shared"
+FL2017PCB6099,FL2017H7103,"committee bill before filing (Government Accountability Committee, PCB GAC 17-03); 82% of text shared with HB 7103"
+FL2015SPB7034,FL2015S7034,"committee bill before filing; tracker history ""Assigned SENATE Bill No. 7034"""
+FL2015SPB7036,FL2015S7036,"committee bill before filing; tracker history ""Assigned SENATE Bill No. 7036""; 96% of text shared"
+FL2015SPB7064,FL2015S7064,"committee bill before filing; tracker history ""Assigned SENATE Bill No. 7064""; 76% of text shared"
+KS2004HCR5005,KS2003HCR5005,"HCR 5005, one 2003-2004 legislature; see KS2003HCR5005"
+WI2010SJRR39,WI2009SJRR39,"same resolution, second year of the 2009-2010 legislature; record written under WI2009SJRR39"

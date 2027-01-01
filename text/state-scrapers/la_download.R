@@ -40,7 +40,11 @@ scrape_text <- function(UUID, session, bill_number){
     text_landing <- glue("https://legis.la.gov/legis/{text_landing}")  
 
     # Only the version documents, not the site's navigation links; files already on disk are kept
-    text_links <- read_html(text_landing) |> html_nodes("a") |> html_attr("href") |> str_subset("ViewDocument\\.aspx")
+    # A label can name another bill: HB 154 of 2003 lists "ACT1108 (HB1548"
+    doc_nodes <- read_html(text_landing) |> html_nodes("a")
+    doc_nodes <- doc_nodes[str_detect(html_attr(doc_nodes, "href"), "ViewDocument\\.aspx") |> replace_na(FALSE)]
+    other_bill <- str_match(html_text(doc_nodes), "\\(([HS]C?[BR]\\d+)")[, 2]
+    text_links <- html_attr(doc_nodes, "href")[is.na(other_bill) | other_bill == bill_number]
     text_links <- glue("https://legis.la.gov/legis/{text_links}")
     
     lapply(text_links, function(link) {
@@ -69,6 +73,7 @@ master <- vrleg_master_file |>
     ),
     bill_number = str_extract(bill_id, "[0-9]+$"),
     session = case_when(
+      UUID == 'LA2002H83' ~ '021ES', # election code bill, Act 130, 1st Extraordinary Session
       year == '2000' ~ '00RS',
       year == '2001' ~ '01RS',
       year == '2002' ~ '02RS',

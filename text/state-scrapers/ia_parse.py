@@ -32,6 +32,8 @@ The uploaded PDF is a legislative bill. Your task is to process it as follows:
 
 5. Remove standard legislative boilerplate including filing information, sponsor names, vote tallies, approval lines, and any other procedural text that appears before the actual bill content.
 
+If the PDF holds a study bill followed by the numbered Senate or House File (headed "SUCCESSOR TO SSB/HSB"), process only the numbered file and leave out the study bill, memos, amendments and fiscal notes.
+
 If the bill contains no underlined or strikethrough text, simply output the plain text of the bill without any markup.
 
 Your response must contain ONLY the processed bill text - no introduction, explanation, or commentary of any kind. You should always try to output the entire text of the bill. Under no circumstances should you output just what was inserted or deleted.

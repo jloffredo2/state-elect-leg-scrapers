@@ -1,0 +1,28 @@
+uuid,found,same_bill,page_title,status,sponsors,actions,votes,member_votes,note
+NM2010SJRR6,TRUE,TRUE,"MODERNIZE ELECTION LANGUAGE, CA",Enacted,1,10,5,0,"floor votes dated from the vote sheets linked on the page; House sheet does not tell absent from excused, so no member list"
+NM2010SJRR8,TRUE,TRUE,"SCHOOL ELECTION TIMES, CA",Action postponed indefinitely,1,3,0,0,
+NM2009HJR14,TRUE,TRUE,"6-DAY GENERAL ELECTIONS, CA",Action postponed indefinitely,1,3,0,0,
+NM2009SJRR11,TRUE,TRUE,"HOLD SCHOOL ELECTIONS APART FROM OTHERS, CA",Action postponed indefinitely,1,3,0,0,
+NM2009SJRR12,TRUE,TRUE,"QUALIFIED ELECTOR LANGUAGE, CA",Action postponed indefinitely,1,5,1,0,
+NM2009SJRR17,TRUE,TRUE,"VOTER IDENTIFICATION, CA",Action postponed indefinitely,1,3,0,0,
+NM2008SJRR4,TRUE,TRUE,"SCHOOL ELECTIONS WITH OTHER ELECTIONS, CA",Enacted,1,13,6,1,
+NM2007HJR3,TRUE,TRUE,"SCHOOL ELECTIONS WITH GENERAL ELECTIONS, CA",Failed in House,1,6,3,0,
+NM2005HJR11,TRUE,TRUE,"REQUIRE VOTER IDENTIFICATION, CA",Action postponed indefinitely,1,3,0,0,
+NM2004HJR15,TRUE,TRUE,"REQUIRE VOTER IDENTIFICATION, CA",Action postponed indefinitely,1,3,0,0,
+NM2004SJRR15,TRUE,TRUE,"REQUIRE VOTER IDENTIFICATION, CA",Action postponed indefinitely,1,2,0,0,
+NM2003HJR1,TRUE,TRUE,"RUNOFF ELECTIONS, CA",Enacted,1,10,3,0,"no firm date, see NM_undated_floor_votes.csv: Passed House, legislative day 25 43-22; Passed Senate, legislative day 48 38-2"
+NM2003HJR11,TRUE,TRUE,"ALLOW RUNOFF ELECTIONS, CA",Action postponed indefinitely,1,5,1,0,
+NM2003HJR18,TRUE,TRUE,"LIEUTENANT GOVERNOR APPOINTMENT, CA",Action postponed indefinitely,1,9,2,0,"no firm date, see NM_undated_floor_votes.csv: Passed House, legislative day 31 66-0; filling a vacancy in the office of Lieutenant Governor: borderline topic"
+NM2002HJR19,TRUE,TRUE,"MUNICIPAL RUNOFF ELECTIONS, CA",Failed in House,1,11,2,0,"no firm date, see NM_undated_floor_votes.csv: Failed House, legislative day 18 32-27; Failed House, legislative day 19 31-33"
+NM2002HJR6,TRUE,TRUE,"MUNICIPAL RUNOFF ELECTIONS, CA",Folded into HJR 19,1,5,0,0,
+NM2002SJRR8,TRUE,TRUE,"MUNICIPAL RUNOFF ELECTIONS, CA",Action postponed indefinitely,1,5,1,0,
+NM2001HJR11,TRUE,TRUE,"ALLOW RUNOFF ELECTIONS IN ALL ELECTIONS, CA",Failed in House,1,10,3,0,"no firm date, see NM_undated_floor_votes.csv: Failed House, legislative day 48 35-31"
+NM2001HJR20,TRUE,TRUE,"ABOLISH ELECTED POSITION OF COUNTY CLERK, CA",Action postponed indefinitely,1,3,0,0,
+NM2001HJR23,TRUE,TRUE,"SCHOOL BOARD ELECTIONS, CA",Failed in House,1,8,4,0,
+NM2001HJR26,TRUE,TRUE,"REMOVE SCHOOL ELECTION RESTRICTIONS, CA",Action postponed indefinitely,1,8,3,0,
+NM2001HJR6,TRUE,TRUE,"MUNICIPAL RUNOFF ELECTIONS, CA",Action postponed indefinitely,1,5,1,0,
+NM2001SJRR10,TRUE,TRUE,"CLARIFY RIGHT TO VOTE PROHIBITIONS, CA",Enacted,1,7,2,0,"no firm date, see NM_undated_floor_votes.csv: Passed Senate, legislative day 43 30-0"
+NM2001SJRR16,TRUE,TRUE,"REMOVE SCHOOL ELECTION RESTRICTIONS, CA",Action postponed indefinitely,1,9,2,0,"no firm date, see NM_undated_floor_votes.csv: Passed Senate, legislative day 49 28-0"
+NM2001SJRR3,TRUE,TRUE,"MUNICIPAL RUNOFF ELECTIONS, CA",Action postponed indefinitely,1,5,2,0,
+NM2001SJRR6,TRUE,TRUE,"ELECTION OF JUSTICES & JUDGES, CA",Action postponed indefinitely,1,5,2,0,
+NM2001SJRR8,TRUE,TRUE,"RESTORATION OF VOTING RIGHTS, CA",Action postponed indefinitely,1,5,1,0,

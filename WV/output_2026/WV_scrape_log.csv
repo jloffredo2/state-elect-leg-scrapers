@@ -1,0 +1,5 @@
+uuid,found,same_bill,page_title,status,sponsors,actions,votes,member_votes,overlap,note
+WV2005S4003,TRUE,TRUE,Relating to limiting wages election officials can receive for unemployment purposes,Senate: On second reading to Finance,2,10,0,0,0.88,"matched on number in text, sponsors in text, SLES sponsor, wording"
+WV2010H201,TRUE,TRUE,United States Senatorial succession,Enacted,2,70,11,11,0.75,"matched on number in text, SLES sponsor, wording; no vote found: S 2010-07-17 Suspension of Constitutional Rule (Roll No. 7)"
+WV2010S2001,TRUE,TRUE,Filling of vacancies in office of U. S. Senator,"House: Tabled on 3rd reading, House Calendar",2,33,3,3,1,"matched on number in text, SLES sponsor, wording"
+WV2010S2011,TRUE,TRUE,Amending deadlines relating to participation in Uniformed Services and Overseas Voter Pilot Program,Senate: To Judiciary,2,4,0,0,0.5,"matched on number in text, sponsors in text, SLES sponsor, wording"

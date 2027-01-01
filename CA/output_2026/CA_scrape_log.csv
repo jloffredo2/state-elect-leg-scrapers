@@ -1,0 +1,751 @@
+uuid,found,same_bill,page_title,status,sponsors,actions,votes,member_votes,note
+CA2009A1335,TRUE,TRUE,Elections: write-in candidates.,Vetoed,1,22,7,7,
+CA2009A1396,TRUE,TRUE,Elections: Democratic Party.,"Enacted - Chapter 392, Statutes of 2009",1,24,5,5,
+CA2009A1440,TRUE,TRUE,Elections: provisional ballots.,"Enacted - Chapter 395, Statutes of 2009",1,32,9,9,
+CA2009A1525,TRUE,TRUE,Elections: recounts.,"Enacted - Chapter 541, Statutes of 2009",2,24,6,6,
+CA2009A1572,TRUE,TRUE,Voting.,"Enacted - Chapter 547, Statutes of 2009",1,20,4,4,
+CA2009A1573,TRUE,TRUE,Elections: voting.,"Enacted - Chapter 548, Statutes of 2009",1,21,5,5,
+CA2009A909,TRUE,TRUE,Vehicles: right turn violations.,Vetoed,1,35,8,8,
+CA2009S817,TRUE,TRUE,Medi-Cal: individuals in county juvenile detention facilities: Alameda County.,From Assembly without further action.,1,20,4,4,
+CA2010A1676,TRUE,TRUE,Elected officials: residency requirements.,Died in Conference.,3,37,7,7,
+CA2010A1681,TRUE,TRUE,Elections: all-mailed ballot elections.,Vetoed,1,17,5,5,
+CA2010A1689,TRUE,TRUE,Elections: Democratic Party.,"Enacted - Chapter 190, Statutes of 2010",1,19,6,6,
+CA2010A1799,TRUE,TRUE,Voting: replacement ballots.,Vetoed,1,19,6,6,
+CA2010A2088,TRUE,TRUE,Recall elections.,Vetoed,1,19,4,4,
+CA2010A2101,TRUE,TRUE,Elections: prohibiting payments.,"Enacted - Chapter 372, Statutes of 2010",1,27,8,8,
+CA2010A2154,TRUE,TRUE,Vote by mail ballots: telephone applications.,Vetoed,1,16,4,4,
+CA2010A2369,TRUE,TRUE,Elections: ballots.,"Enacted - Chapter 261, Statutes of 2010",1,19,6,6,
+CA2010A2371,TRUE,TRUE,Secretary of State: voter registration fraud.,Vetoed,1,22,5,5,
+CA2010A2616,TRUE,TRUE,Elections: vote by mail ballots.,Vetoed,1,23,6,6,
+CA2010A2797,TRUE,TRUE,Elections: voter registration and ballots.,"Enacted - Chapter 402, Statutes of 2010",1,25,5,5,
+CA2010S1404,TRUE,TRUE,Elections: ballot cards and voting systems.,"Enacted - Chapter 333, Statutes of 2010",1,23,5,5,
+CA2010S1434,TRUE,TRUE,Voter registration: incomplete affidavits: rebuttable presumptions.,Vetoed,1,20,5,5,
+CA2010S970,TRUE,TRUE,Vote by mail voting.,Vetoed,6,35,9,9,
+CA2009A441,TRUE,TRUE,Local gaming.,"Enacted - Chapter 530, Statutes of 2010",1,27,7,7,
+CA2010A1717,TRUE,TRUE,Ballot materials: electronic access.,"Enacted - Chapter 119, Statutes of 2010",11,21,5,5,
+CA2010A2023,TRUE,TRUE,Election results.,"Enacted - Chapter 122, Statutes of 2010",1,23,5,5,
+CA2010S1140,TRUE,TRUE,Voter registration: one-stop voting.,From Assembly without further action.,5,25,5,5,
+CA2010S1342,TRUE,TRUE,Election precincts.,"Enacted - Chapter 111, Statutes of 2010",1,17,4,4,
+CA2010S1346,TRUE,TRUE,Special legislative or congressional election: instant runoff voting.,From committee without further action.,1,15,2,2,
+CA2010S994,TRUE,TRUE,Elections: payment of expenses.,From committee without further action.,2,11,2,2,
+CA2011A1343,TRUE,TRUE,Vote by mail: procedures: permanent vote by mail voters: failure to return ballot.,"Enacted - Chapter 191, Statutes of 2011",1,16,4,4,same bill as CA2012A1343
+CA2011A1357,TRUE,TRUE,Voter registration.,"Enacted - Chapter 192, Statutes of 2011",1,18,5,5,same bill as CA2012A1357
+CA2011A1412,TRUE,TRUE,Vote by mail.,"Enacted - Chapter 118, Statutes of 2011",1,16,4,4,same bill as CA2012A1412
+CA2011A1413,TRUE,TRUE,Elections.,"Enacted - Chapter 3, Statutes of 2012",1,32,8,8,same bill as CA2012A1413
+CA2011A193,TRUE,TRUE,Polling place designation.,"Enacted - Chapter 137, Statutes of 2011",1,24,5,5,same bill as CA2012A193
+CA2011A293,TRUE,TRUE,Vote by mail ballots.,Vetoed,1,18,6,6,same bill as CA2012A293
+CA2011A362,TRUE,TRUE,Elections: specified local offices: write-in candidate.,"Enacted - Chapter 214, Statutes of 2011",1,20,5,5,same bill as CA2012A362
+CA2011A413,TRUE,TRUE,Elections: all-mailed ballot elections.,"Enacted - Chapter 187, Statutes of 2011",3,21,5,5,same bill as CA2012A413
+CA2011A459,TRUE,TRUE,Electoral college: interstate compact.,"Enacted - Chapter 188, Statutes of 2011",13,28,6,6,same bill as CA2012A459
+CA2011A461,TRUE,TRUE,Write-in candidates.,"Enacted - Chapter 189, Statutes of 2011",1,21,4,4,same bill as CA2012A461
+CA2011A503,TRUE,TRUE,Processing write-in votes.,"Enacted - Chapter 190, Statutes of 2011",2,21,5,5,same bill as CA2012A503
+CA2011A547,TRUE,TRUE,Voting.,"Enacted - Chapter 260, Statutes of 2011",1,31,7,7,same bill as CA2012A547
+CA2011A754,TRUE,TRUE,Elective office: military service.,"Enacted - Chapter 57, Statutes of 2011",1,17,4,4,same bill as CA2012A754
+CA2011A80,TRUE,TRUE,Presidential primary: election date.,"Enacted - Chapter 138, Statutes of 2011",6,18,4,4,same bill as CA2012A80
+CA2011A84,TRUE,TRUE,Elections: new citizens.,"Enacted - Chapter 186, Statutes of 2011",1,18,5,5,same bill as CA2012A84
+CA2011A985,TRUE,TRUE,Elections: official canvass: manual tally.,"Enacted - Chapter 52, Statutes of 2011",2,16,4,4,same bill as CA2012A985
+CA2011S109,TRUE,TRUE,Elections: special: vote by mail.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,2,2,same bill as CA2012S109
+CA2011S141,TRUE,TRUE,Elections: payment of expenses.,Returned to Secretary of Senate pursuant to Joint Rule 56.,6,11,2,2,same bill as CA2012S141
+CA2011S183,TRUE,TRUE,Ballots: identifying information.,"Enacted - Chapter 739, Statutes of 2011",1,20,5,5,same bill as CA2012S183
+CA2011S199,TRUE,TRUE,Elections: vote by mail ballots.,Vetoed,1,24,6,6,same bill as CA2012S199
+CA2011S205,TRUE,TRUE,Voter registration: paid registration activities.,Vetoed,1,22,5,5,same bill as CA2012S205
+CA2011S397,TRUE,TRUE,Online voter registration.,"Enacted - Chapter 561, Statutes of 2011",8,27,8,8,same bill as CA2012S397
+CA2011S441,TRUE,TRUE,Elections: contributions.,"Enacted - Chapter 563, Statutes of 2011",1,21,5,5,same bill as CA2012S441
+CA2011S641,TRUE,TRUE,Voter registration.,"Set, second hearing. Held in committee and under submission.",1,19,5,5,same bill as CA2012S641
+CA2011S66,TRUE,TRUE,Imperial County: registrar of voters.,"Enacted - Chapter 22, Statutes of 2011",1,17,4,4,same bill as CA2012S66
+CA2011S88,TRUE,TRUE,Elections: names of candidates.,Vetoed,8,25,6,6,same bill as CA2012S88
+CA2011S908,TRUE,TRUE,Elections: ballots: submission by electronic mail.,"Set, first hearing.  Failed passage in committee.  Reconsideration granted.",1,15,4,4,same bill as CA2012S908
+CA2012A1200,TRUE,TRUE,Elections: central committees.,"Enacted - Chapter 8, Statutes of 2012",5,34,7,7,
+CA2012A1343,TRUE,TRUE,Vote by mail: procedures: permanent vote by mail voters: failure to return ballot.,"Enacted - Chapter 191, Statutes of 2011",1,16,4,4,same bill as CA2011A1343
+CA2012A1357,TRUE,TRUE,Voter registration.,"Enacted - Chapter 192, Statutes of 2011",1,18,5,5,same bill as CA2011A1357
+CA2012A1412,TRUE,TRUE,Vote by mail.,"Enacted - Chapter 118, Statutes of 2011",1,16,4,4,same bill as CA2011A1412
+CA2012A1413,TRUE,TRUE,Elections.,"Enacted - Chapter 3, Statutes of 2012",1,32,8,8,same bill as CA2011A1413
+CA2012A1436,TRUE,TRUE,Voter registration.,"Enacted - Chapter 497, Statutes of 2012",14,29,9,9,
+CA2012A1724,TRUE,TRUE,Voting: polling place procedures.,"Enacted - Chapter 238, Statutes of 2012",1,18,4,4,
+CA2012A1805,TRUE,TRUE,Military or overseas voters.,"Enacted - Chapter 744, Statutes of 2012",10,30,9,9,
+CA2012A1929,TRUE,TRUE,Elections: casting ballots.,"Enacted - Chapter 694, Statutes of 2012",14,28,8,8,
+CA2012A193,TRUE,TRUE,Polling place designation.,"Enacted - Chapter 137, Statutes of 2011",1,24,5,5,same bill as CA2011A193
+CA2012A2058,TRUE,TRUE,Voter registration: paid registration activities.,In committee:  Set first hearing.  Failed passage.  Reconsideration granted.,2,13,5,5,
+CA2012A2410,TRUE,TRUE,Elective office: felony conviction.,"Enacted - Chapter 160, Statutes of 2012",1,21,5,5,
+CA2012A293,TRUE,TRUE,Vote by mail ballots.,Vetoed,1,18,6,6,same bill as CA2011A293
+CA2012A362,TRUE,TRUE,Elections: specified local offices: write-in candidate.,"Enacted - Chapter 214, Statutes of 2011",1,20,5,5,same bill as CA2011A362
+CA2012A413,TRUE,TRUE,Elections: all-mailed ballot elections.,"Enacted - Chapter 187, Statutes of 2011",3,21,5,5,same bill as CA2011A413
+CA2012A459,TRUE,TRUE,Electoral college: interstate compact.,"Enacted - Chapter 188, Statutes of 2011",13,28,6,6,same bill as CA2011A459
+CA2012A461,TRUE,TRUE,Write-in candidates.,"Enacted - Chapter 189, Statutes of 2011",1,21,4,4,same bill as CA2011A461
+CA2012A503,TRUE,TRUE,Processing write-in votes.,"Enacted - Chapter 190, Statutes of 2011",2,21,5,5,same bill as CA2011A503
+CA2012A547,TRUE,TRUE,Voting.,"Enacted - Chapter 260, Statutes of 2011",1,31,7,7,same bill as CA2011A547
+CA2012A754,TRUE,TRUE,Elective office: military service.,"Enacted - Chapter 57, Statutes of 2011",1,17,4,4,same bill as CA2011A754
+CA2012A80,TRUE,TRUE,Presidential primary: election date.,"Enacted - Chapter 138, Statutes of 2011",6,18,4,4,same bill as CA2011A80
+CA2012A84,TRUE,TRUE,Elections: new citizens.,"Enacted - Chapter 186, Statutes of 2011",1,18,5,5,same bill as CA2011A84
+CA2012A985,TRUE,TRUE,Elections: official canvass: manual tally.,"Enacted - Chapter 52, Statutes of 2011",2,16,4,4,same bill as CA2011A985
+CA2012S109,TRUE,TRUE,Elections: special: vote by mail.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,2,2,same bill as CA2011S109
+CA2012S1272,TRUE,TRUE,Political party organization: county central committees.,"Enacted - Chapter 507, Statutes of 2012",1,25,6,6,
+CA2012S1275,TRUE,TRUE,Vacancies in office: special elections.,"Enacted - Chapter 685, Statutes of 2012",2,21,5,5,
+CA2012S141,TRUE,TRUE,Elections: payment of expenses.,Returned to Secretary of Senate pursuant to Joint Rule 56.,6,11,2,2,same bill as CA2011S141
+CA2012S183,TRUE,TRUE,Ballots: identifying information.,"Enacted - Chapter 739, Statutes of 2011",1,20,5,5,same bill as CA2011S183
+CA2012S199,TRUE,TRUE,Elections: vote by mail ballots.,Vetoed,1,24,6,6,same bill as CA2011S199
+CA2012S205,TRUE,TRUE,Voter registration: paid registration activities.,Vetoed,1,22,5,5,same bill as CA2011S205
+CA2012S397,TRUE,TRUE,Online voter registration.,"Enacted - Chapter 561, Statutes of 2011",8,27,8,8,same bill as CA2011S397
+CA2012S441,TRUE,TRUE,Elections: contributions.,"Enacted - Chapter 563, Statutes of 2011",1,21,5,5,same bill as CA2011S441
+CA2012S641,TRUE,TRUE,Voter registration.,"Set, second hearing. Held in committee and under submission.",1,19,5,5,same bill as CA2011S641
+CA2012S66,TRUE,TRUE,Imperial County: registrar of voters.,"Enacted - Chapter 22, Statutes of 2011",1,17,4,4,same bill as CA2011S66
+CA2012S88,TRUE,TRUE,Elections: names of candidates.,Vetoed,8,25,6,6,same bill as CA2011S88
+CA2012S908,TRUE,TRUE,Elections: ballots: submission by electronic mail.,"Set, first hearing.  Failed passage in committee.  Reconsideration granted.",1,15,4,4,same bill as CA2011S908
+CA2012SCR81,TRUE,TRUE,Voter Registration Day.,"Enacted - Resolution Chapter 90, Statutes of 2012",1,13,4,4,
+CA2013A131,TRUE,TRUE,Voter registration: affidavits: rebuttable presumptions.,"Enacted - Chapter 93, Statutes of 2013",1,15,4,4,
+CA2013A1311,TRUE,TRUE,Recall elections and voter registration.,"Enacted - Chapter 591, Statutes of 2014",1,30,7,7,same bill as CA2014A1311
+CA2013A1316,TRUE,TRUE,Election ballots: identical candidate names.,"Enacted - Chapter 106, Statutes of 2013",1,20,5,5,
+CA2013A1417,TRUE,TRUE,Elections.,"Enacted - Chapter 560, Statutes of 2013",1,27,6,6,
+CA2013A1419,TRUE,TRUE,Presidential general elections: party qualifications.,"Enacted - Chapter 511, Statutes of 2013",1,25,6,6,
+CA2013A149,TRUE,TRUE,Voting rights: county probation departments.,"Enacted - Chapter 580, Statutes of 2013",1,25,7,7,
+CA2013A214,TRUE,TRUE,Voting: state of emergency.,"Enacted - Chapter 498, Statutes of 2013",7,26,8,8,
+CA2013A280,TRUE,TRUE,Voting rights: preclearance.,From Senate committee without further action.,2,25,4,4,same bill as CA2014A280
+CA2013A530,TRUE,TRUE,Vote by mail ballots: telephone applications.,"Enacted - Chapter 501, Statutes of 2013",1,17,5,5,
+CA2013A700,TRUE,TRUE,Pupil instruction: voter education.,"Enacted - Chapter 483, Statutes of 2013",2,25,6,6,
+CA2013A813,TRUE,TRUE,Election results.,"Enacted - Chapter 112, Statutes of 2013",1,21,5,5,
+CA2013A817,TRUE,TRUE,Elections officials.,"Enacted - Chapter 162, Statutes of 2013",1,23,5,5,
+CA2013A829,TRUE,TRUE,Election management systems.,"Enacted - Chapter 268, Statutes of 2013",1,17,5,5,
+CA2013A877,TRUE,TRUE,Income and Corporation taxes: denial of deduction: owner fine or penalty.,"Enacted - Chapter 792, Statutes of 2014",2,29,6,6,same bill as CA2014A877
+CA2013A938,TRUE,TRUE,Public postsecondary education: fees.,From committee without further action.,1,31,6,6,same bill as CA2014A938
+CA2013AJR15,TRUE,TRUE,Voting Rights Act of 1965.,"Enacted - Resolution Chapter 60, Statutes of 2013",51,12,3,3,same bill as CA2014AJR15
+CA2013S111,TRUE,TRUE,Elections: voter signature.,"Enacted - Chapter 151, Statutes of 2013",8,20,5,5,
+CA2013S112,TRUE,TRUE,Voter information: public examination.,"Enacted - Chapter 118, Statutes of 2013",1,23,5,5,same bill as CA2014S112
+CA2013S113,TRUE,TRUE,Elections: voter registration.,"Enacted - Chapter 619, Statutes of 2014",4,30,8,8,same bill as CA2014S113
+CA2013S213,TRUE,TRUE,Election petitions: circulators.,"Enacted - Chapter 278, Statutes of 2013",1,25,8,8,same bill as CA2014S213
+CA2013S240,TRUE,TRUE,Vote by mail ballot drop boxes.,From Assembly without further action.,4,27,5,5,same bill as CA2014S240
+CA2013S29,TRUE,TRUE,Vote by mail ballots and election result statements.,"Enacted - Chapter 618, Statutes of 2014",5,31,8,8,same bill as CA2014S29
+CA2013S360,TRUE,TRUE,Certification of voting systems.,"Enacted - Chapter 602, Statutes of 2013",1,27,7,7,same bill as CA2014S360
+CA2013S361,TRUE,TRUE,Elections: voter registration.,From Assembly without further action.,1,25,5,5,same bill as CA2014S361
+CA2013S362,TRUE,TRUE,Voting procedures: natural disasters.,"Enacted - Chapter 566, Statutes of 2013",1,23,7,7,same bill as CA2014S362
+CA2013S44,TRUE,TRUE,State Internet Web sites: online voter registration.,"Enacted - Chapter 277, Statutes of 2013",1,22,6,6,
+CA2013S519,TRUE,TRUE,Special elections.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,12,2,2,same bill as CA2014S519
+CA2013S589,TRUE,TRUE,Vote by mail ballots: sample ballots.,"Enacted - Chapter 280, Statutes of 2013",2,28,7,7,same bill as CA2014S589
+CA2013S637,TRUE,TRUE,Early voting.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,19,2,2,same bill as CA2014S637
+CA2013S712,TRUE,TRUE,Hazardous waste facility: permitting: interim status.,"Enacted - Chapter 833, Statutes of 2014",1,27,7,7,same bill as CA2014S712
+CA2013SCR66,TRUE,TRUE,Online Voter Registration Day.,"Enacted - Resolution Chapter 120, Statutes of 2013",1,10,3,3,same bill as CA2014SCR66
+CA2013SJR14,TRUE,TRUE,Voting Rights Act of 1965.,"Enacted - Resolution Chapter 133, Statutes of 2013",3,14,4,4,same bill as CA2014SJR14
+CA2013SJR6,TRUE,TRUE,The Lines Interfere with National Elections Act of 2013.,"Enacted - Resolution Chapter 94, Statutes of 2013",1,11,3,3,same bill as CA2014SJR6
+CA2014A1311,TRUE,TRUE,Recall elections and voter registration.,"Enacted - Chapter 591, Statutes of 2014",1,30,7,7,same bill as CA2013A1311
+CA2014A1446,TRUE,TRUE,Voter registration: personal information.,"Enacted - Chapter 593, Statutes of 2014",1,22,5,5,
+CA2014A1589,TRUE,TRUE,Military or overseas voters: electronic ballots.,"Enacted - Chapter 649, Statutes of 2014",1,18,5,5,
+CA2014A1596,TRUE,TRUE,Elections: vote by mail ballot applications.,"Enacted - Chapter 596, Statutes of 2014",1,15,4,4,
+CA2014A1673,TRUE,TRUE,Political Reform Act of 1974: contributions.,"Enacted - Chapter 882, Statutes of 2014",3,27,6,6,
+CA2014A1768,TRUE,TRUE,Declaration of candidacy: residence address.,"Enacted - Chapter 130, Statutes of 2014",1,19,6,6,
+CA2014A1817,TRUE,TRUE,Voter registration: high school pupils.,"Enacted - Chapter 131, Statutes of 2014",5,20,6,6,
+CA2014A1873,TRUE,TRUE,Special mail ballot elections: San Diego County.,"Enacted - Chapter 598, Statutes of 2014",2,31,8,8,
+CA2014A2233,TRUE,TRUE,Primary elections: petitions: signatures.,"Enacted - Chapter 270, Statutes of 2014",1,19,4,4,
+CA2014A2243,TRUE,TRUE,Elections: voting rights guide: incarcerated persons.,"Enacted - Chapter 899, Statutes of 2014",1,19,5,5,
+CA2014A2351,TRUE,TRUE,Political party qualification.,"Enacted - Chapter 903, Statutes of 2014",1,23,5,5,
+CA2014A2369,TRUE,TRUE,Elections: voter-requested recounts.,"Enacted - Chapter 904, Statutes of 2014",1,19,5,5,
+CA2014A2530,TRUE,TRUE,Ballot processing.,"Enacted - Chapter 906, Statutes of 2014",1,23,6,6,
+CA2014A2562,TRUE,TRUE,Elections.,"Enacted - Chapter 909, Statutes of 2014",1,29,5,5,
+CA2014A2631,TRUE,TRUE,Elections: voting machines.,"Enacted - Chapter 911, Statutes of 2014",1,22,6,6,
+CA2014A2766,TRUE,TRUE,Elections: central committees: oaths.,"Enacted - Chapter 543, Statutes of 2014",1,15,4,4,
+CA2014A280,TRUE,TRUE,Voting rights: preclearance.,From Senate committee without further action.,2,25,4,4,same bill as CA2013A280
+CA2014A877,TRUE,TRUE,Income and Corporation taxes: denial of deduction: owner fine or penalty.,"Enacted - Chapter 792, Statutes of 2014",2,29,6,6,same bill as CA2013A877
+CA2014A938,TRUE,TRUE,Public postsecondary education: fees.,From committee without further action.,1,31,6,6,same bill as CA2013A938
+CA2014AJR15,TRUE,TRUE,Voting Rights Act of 1965.,"Enacted - Resolution Chapter 60, Statutes of 2013",51,12,3,3,same bill as CA2013AJR15
+CA2014S1043,TRUE,TRUE,Elections: in-lieu-filing-fee and political party qualification petitions: penal provisions.,From Assembly without further action.,1,27,5,5,
+CA2014S1063,TRUE,TRUE,Voter registration: juvenile detention facilities.,"Enacted - Chapter 624, Statutes of 2014",1,30,9,9,
+CA2014S112,TRUE,TRUE,Voter information: public examination.,"Enacted - Chapter 118, Statutes of 2013",1,23,5,5,same bill as CA2013S112
+CA2014S113,TRUE,TRUE,Elections: voter registration.,"Enacted - Chapter 619, Statutes of 2014",4,30,8,8,same bill as CA2013S113
+CA2014S1195,TRUE,TRUE,State ballot pamphlet.,"Enacted - Chapter 187, Statutes of 2014",1,27,6,6,
+CA2014S1365,TRUE,TRUE,California Voting Rights Act of 2001.,Vetoed,3,27,5,5,
+CA2014S213,TRUE,TRUE,Election petitions: circulators.,"Enacted - Chapter 278, Statutes of 2013",1,25,8,8,same bill as CA2013S213
+CA2014S240,TRUE,TRUE,Vote by mail ballot drop boxes.,From Assembly without further action.,4,27,5,5,same bill as CA2013S240
+CA2014S29,TRUE,TRUE,Vote by mail ballots and election result statements.,"Enacted - Chapter 618, Statutes of 2014",5,31,8,8,same bill as CA2013S29
+CA2014S360,TRUE,TRUE,Certification of voting systems.,"Enacted - Chapter 602, Statutes of 2013",1,27,7,7,same bill as CA2013S360
+CA2014S361,TRUE,TRUE,Elections: voter registration.,From Assembly without further action.,1,25,5,5,same bill as CA2013S361
+CA2014S362,TRUE,TRUE,Voting procedures: natural disasters.,"Enacted - Chapter 566, Statutes of 2013",1,23,7,7,same bill as CA2013S362
+CA2014S519,TRUE,TRUE,Special elections.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,12,2,2,same bill as CA2013S519
+CA2014S589,TRUE,TRUE,Vote by mail ballots: sample ballots.,"Enacted - Chapter 280, Statutes of 2013",2,28,7,7,same bill as CA2013S589
+CA2014S637,TRUE,TRUE,Early voting.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,19,2,2,same bill as CA2013S637
+CA2014S712,TRUE,TRUE,Hazardous waste facility: permitting: interim status.,"Enacted - Chapter 833, Statutes of 2014",1,27,7,7,same bill as CA2013S712
+CA2014SCR123,TRUE,TRUE,Voter Awareness Week.,"Enacted - Resolution Chapter 78, Statutes of 2014",1,10,3,3,
+CA2014SCR66,TRUE,TRUE,Online Voter Registration Day.,"Enacted - Resolution Chapter 120, Statutes of 2013",1,10,3,3,same bill as CA2013SCR66
+CA2014SJR14,TRUE,TRUE,Voting Rights Act of 1965.,"Enacted - Resolution Chapter 133, Statutes of 2013",3,14,4,4,same bill as CA2013SJR14
+CA2014SJR6,TRUE,TRUE,The Lines Interfere with National Elections Act of 2013.,"Enacted - Resolution Chapter 94, Statutes of 2013",1,11,3,3,same bill as CA2013SJR6
+CA2017HR12,TRUE,TRUE,Relative to voter education,Enacted (resolution adopted),1,8,2,2,same bill as CA2018HR12
+CA2017HR30,TRUE,TRUE,Relative to the California Career Resource Network,Enacted (resolution adopted),1,9,2,2,
+CA2018HR12,TRUE,TRUE,Relative to voter education,Enacted (resolution adopted),1,8,2,2,same bill as CA2017HR12
+CA2020HR105,TRUE,TRUE,"Relative to vote by mail and the November 3, 2020, general election",Enacted (resolution adopted),59,5,1,1,
+CA2026HR106,TRUE,TRUE,HR 106,Enacted (resolution adopted),73,5,2,2,
+CA2009SCA4,TRUE,TRUE,Elections: open primaries.,"Enacted - Resolution Chapter 2, Statutes of 2009",3,20,2,2,
+CA2009ACA2,TRUE,TRUE,Elections: voting age.,Died on third reading file.,1,11,2,2,same bill as CA2010ACA2
+CA2009ACA6,TRUE,TRUE,Tax expenditures: operative period.,Died on third reading file.,1,10,2,2,
+CA2010ACA2,TRUE,TRUE,Elections: voting age.,Died on third reading file.,1,11,2,2,same bill as CA2009ACA2
+CA2013ACA10,TRUE,TRUE,Voter-nominated primary elections.,From committee without further action.,1,6,2,2,same bill as CA2014ACA10
+CA2013SCA12,TRUE,TRUE,Voter-nominated primary elections.,From committee without further action.,1,5,0,0,same bill as CA2014SCA12
+CA2013SCA14,TRUE,TRUE,Voter-nominated primary elections.,From committee without further action.,1,4,0,0,same bill as CA2014SCA14
+CA2014ACA10,TRUE,TRUE,Voter-nominated primary elections.,From committee without further action.,1,6,2,2,same bill as CA2013ACA10
+CA2014ACA12,TRUE,TRUE,Elections: Secretary of State.,From committee without further action.,1,6,0,0,
+CA2014SCA12,TRUE,TRUE,Voter-nominated primary elections.,From committee without further action.,1,5,0,0,same bill as CA2013SCA12
+CA2014SCA14,TRUE,TRUE,Voter-nominated primary elections.,From committee without further action.,1,4,0,0,same bill as CA2013SCA14
+CA2013ACA7,TRUE,TRUE,Elections: voting age.,From committee without further action.,5,7,1,1,same bill as CA2014ACA7
+CA2014ACA7,TRUE,TRUE,Elections: voting age.,From committee without further action.,5,7,1,1,same bill as CA2013ACA7
+CA2013ACA9,TRUE,TRUE,Voter-nominated primary elections.,Motion to continue the motion to reconsider until next Legislative day pursuant to A.R. 100(e) by Assembly Member Gorell. Motion fails. (Ayes 26. Noes 48. Page 1884.),1,12,4,4,same bill as CA2014ACA9
+CA2014ACA9,TRUE,TRUE,Voter-nominated primary elections.,Motion to continue the motion to reconsider until next Legislative day pursuant to A.R. 100(e) by Assembly Member Gorell. Motion fails. (Ayes 26. Noes 48. Page 1884.),1,12,4,4,same bill as CA2013ACA9
+CA2013A1033,TRUE,TRUE,Corruption of voters.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,12,1,1,same bill as CA2014A1033
+CA2013A1075,TRUE,TRUE,Primary elections: voter-nominated offices.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,9,2,2,same bill as CA2014A1075
+CA2013A1122,TRUE,TRUE,Voter registration: Department of Motor Vehicles.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,10,2,2,same bill as CA2014A1122
+CA2013A1157,TRUE,TRUE,Elections: voting procedures.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,8,2,2,same bill as CA2014A1157
+CA2013A1170,TRUE,TRUE,Primary elections: party qualification.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,15,2,2,same bill as CA2014A1170
+CA2013A19,TRUE,TRUE,Internet Voting Pilot Program.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,14,1,1,same bill as CA2014A19
+CA2013A269,TRUE,TRUE,Vote by mail ballots: military or overseas voters.,From Senate committee without further action.,10,23,5,5,same bill as CA2014A269
+CA2013A472,TRUE,TRUE,Vote by mail ballots: military or overseas voters.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,6,0,0,same bill as CA2014A472
+CA2013A476,TRUE,TRUE,Primary election: ballot contents.,Died at Desk.,1,3,0,0,same bill as CA2014A476
+CA2013A843,TRUE,TRUE,Voter registration: identification requirements.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,8,0,0,same bill as CA2014A843
+CA2013A891,TRUE,TRUE,Voter registration: requirements.,Died at Desk.,1,4,0,0,same bill as CA2014A891
+CA2013S148,TRUE,TRUE,Primary elections: voter-nominated offices.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,0,0,same bill as CA2014S148
+CA2013S638,TRUE,TRUE,Election crimes: misrepresentation by candidates.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,5,0,0,same bill as CA2014S638
+CA2013S756,TRUE,TRUE,Voter registration.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,0,0,same bill as CA2014S756
+CA2014A1033,TRUE,TRUE,Corruption of voters.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,12,1,1,same bill as CA2013A1033
+CA2014A1075,TRUE,TRUE,Primary elections: voter-nominated offices.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,9,2,2,same bill as CA2013A1075
+CA2014A1122,TRUE,TRUE,Voter registration: Department of Motor Vehicles.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,10,2,2,same bill as CA2013A1122
+CA2014A1157,TRUE,TRUE,Elections: voting procedures.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,8,2,2,same bill as CA2013A1157
+CA2014A1170,TRUE,TRUE,Primary elections: party qualification.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,15,2,2,same bill as CA2013A1170
+CA2014A19,TRUE,TRUE,Internet Voting Pilot Program.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,14,1,1,same bill as CA2013A19
+CA2014A269,TRUE,TRUE,Vote by mail ballots: military or overseas voters.,From Senate committee without further action.,10,23,5,5,same bill as CA2013A269
+CA2014A472,TRUE,TRUE,Vote by mail ballots: military or overseas voters.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,6,0,0,same bill as CA2013A472
+CA2014A476,TRUE,TRUE,Primary election: ballot contents.,Died at Desk.,1,3,0,0,same bill as CA2013A476
+CA2014A843,TRUE,TRUE,Voter registration: identification requirements.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,8,0,0,same bill as CA2013A843
+CA2014A891,TRUE,TRUE,Voter registration: requirements.,Died at Desk.,1,4,0,0,same bill as CA2013A891
+CA2014S148,TRUE,TRUE,Primary elections: voter-nominated offices.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,0,0,same bill as CA2013S148
+CA2014S638,TRUE,TRUE,Election crimes: misrepresentation by candidates.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,5,0,0,same bill as CA2013S638
+CA2014S756,TRUE,TRUE,Voter registration.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,0,0,same bill as CA2013S756
+CA2011A1141,TRUE,TRUE,Voter education: citizenship.,Died at Desk.,1,3,0,0,same bill as CA2012A1141
+CA2011A1251,TRUE,TRUE,Political Reform Act of 1974: statements of economic interests.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,7,0,0,same bill as CA2012A1251
+CA2011A1365,TRUE,TRUE,Voter registration: information sharing.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,5,0,0,same bill as CA2012A1365
+CA2011A435,TRUE,TRUE,Elections: candidate’s statement: nonpartisan office.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,8,0,0,same bill as CA2012A435
+CA2011A867,TRUE,TRUE,Voters: residency confirmation.,"In committee:  Set, first hearing.  Failed passage.",1,12,5,5,same bill as CA2012A867
+CA2011S106,TRUE,TRUE,Special elections.,Returned to Secretary of Senate pursuant to Joint Rule 56.,8,13,2,2,same bill as CA2012S106
+CA2011S165,TRUE,TRUE,Elections: vote by mail ballot processing.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,4,0,0,same bill as CA2012S165
+CA2011S304,TRUE,TRUE,Elections: all-mailed ballot elections: San Diego County.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,10,0,0,same bill as CA2012S304
+CA2011S348,TRUE,TRUE,Elections: vote by mail ballots.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,12,2,2,same bill as CA2012S348
+CA2011S782,TRUE,TRUE,Presidential primary elections.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,4,0,0,same bill as CA2012S782
+CA2011S802,TRUE,TRUE,Elections: voting.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,4,0,0,same bill as CA2012S802
+CA2012A1141,TRUE,TRUE,Voter education: citizenship.,Died at Desk.,1,3,0,0,same bill as CA2011A1141
+CA2012A1251,TRUE,TRUE,Political Reform Act of 1974: statements of economic interests.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,7,0,0,same bill as CA2011A1251
+CA2012A1365,TRUE,TRUE,Voter registration: information sharing.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,5,0,0,same bill as CA2011A1365
+CA2012A299,TRUE,TRUE,Voting rights: language assistance.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,8,0,0,
+CA2012A435,TRUE,TRUE,Elections: candidate’s statement: nonpartisan office.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,8,0,0,same bill as CA2011A435
+CA2012A867,TRUE,TRUE,Voters: residency confirmation.,"In committee:  Set, first hearing.  Failed passage.",1,12,5,5,same bill as CA2011A867
+CA2012S106,TRUE,TRUE,Special elections.,Returned to Secretary of Senate pursuant to Joint Rule 56.,8,13,2,2,same bill as CA2011S106
+CA2012S165,TRUE,TRUE,Elections: vote by mail ballot processing.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,4,0,0,same bill as CA2011S165
+CA2012S304,TRUE,TRUE,Elections: all-mailed ballot elections: San Diego County.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,10,0,0,same bill as CA2011S304
+CA2012S348,TRUE,TRUE,Elections: vote by mail ballots.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,12,2,2,same bill as CA2011S348
+CA2012S782,TRUE,TRUE,Presidential primary elections.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,4,0,0,same bill as CA2011S782
+CA2012S802,TRUE,TRUE,Elections: voting.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,4,0,0,same bill as CA2011S802
+CA2009A106,TRUE,TRUE,Elections: voter registration.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,10,1,1,same bill as CA2010A106
+CA2009A1228,TRUE,TRUE,Elections: all-mailed ballot elections.,Vetoed,4,29,5,5,
+CA2009A1271,TRUE,TRUE,Elections: vote by mail ballots.,Vetoed,1,21,5,5,
+CA2009A1326,TRUE,TRUE,Voter registration: action to compel registration.,Vetoed,1,30,8,8,
+CA2009A1340,TRUE,TRUE,Special absentee voters.,From Senate committee without further action.,5,18,5,5,same bill as CA2010A1340
+CA2009A1356,TRUE,TRUE,Elections: proof of identification.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,3,9,2,2,same bill as CA2010A1356
+CA2009A1415,TRUE,TRUE,Elections: voting procedures.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,2,9,2,2,same bill as CA2010A1415
+CA2009A1424,TRUE,TRUE,Elections: vote by mail.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,2,9,2,2,
+CA2009A1519,TRUE,TRUE,Elections: vote by mail ballots.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,11,1,1,same bill as CA2010A1519
+CA2009A257,TRUE,TRUE,Elections: reporting irregularities.,From Senate committee without further action.,1,20,5,5,same bill as CA2010A257
+CA2009A30,TRUE,TRUE,Elections: voter registration.,"Enacted - Chapter 364, Statutes of 2009",2,21,8,8,
+CA2009A308,TRUE,TRUE,Property tax revenue allocations: state-assessed property.,"Enacted - Chapter 433, Statutes of 2010",2,39,12,12,
+CA2009A330,TRUE,TRUE,Elections: voting devices.,Vetoed,4,21,6,6,
+CA2009A467,TRUE,TRUE,Elections: voting.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,5,0,0,same bill as CA2010A467
+CA2009A624,TRUE,TRUE,Elections: election precincts.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,8,0,0,same bill as CA2010A624
+CA2009A686,TRUE,TRUE,Voting: polling place procedures.,Vetoed,1,16,4,4,
+CA2009A780,TRUE,TRUE,Elections: failsafe ballots.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,11,1,1,same bill as CA2010A780
+CA2009A84,TRUE,TRUE,Vote by mail ballots.,Vetoed,5,21,7,7,
+CA2009A895,TRUE,TRUE,Elections: primary election ballots.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,6,0,0,same bill as CA2010A895
+CA2009A971,TRUE,TRUE,Elections: voting system.,Died at Desk.,1,3,0,0,same bill as CA2010A971
+CA2009S172,TRUE,TRUE,Voter registration.,Vetoed,1,29,6,6,
+CA2009S288,TRUE,TRUE,Elections: names of candidates.,Vetoed,2,34,6,6,
+CA2009S370,TRUE,TRUE,Elections: voting.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,2,2,same bill as CA2010S370
+CA2009S465,TRUE,TRUE,Voter identification: proof of identity.,Returned to Secretary of Senate pursuant to Joint Rule 56.,16,9,1,1,same bill as CA2010S465
+CA2009S541,TRUE,TRUE,Elections: ballot cards and voting systems.,Vetoed,1,32,6,6,
+CA2009S582,TRUE,TRUE,Elections: vote by mail voting: military personnel.,Returned to Secretary of Senate pursuant to Joint Rule 56.,2,9,2,2,same bill as CA2010S582
+CA2009S631,TRUE,TRUE,Voting: felons.,Returned to Secretary of Senate pursuant to Joint Rule 56.,2,11,2,2,same bill as CA2010S631
+CA2009S779,TRUE,TRUE,Elections: certificate of election or nomination.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,5,0,0,same bill as CA2010S779
+CA2010A106,TRUE,TRUE,Elections: voter registration.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,10,1,1,same bill as CA2009A106
+CA2010A1308,TRUE,TRUE,Elections: registration.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,2,9,2,2,
+CA2010A1335,TRUE,TRUE,Elections: write-in candidates.,Vetoed,1,22,7,7,same bill as CA2009A1335
+CA2010A1340,TRUE,TRUE,Special absentee voters.,From Senate committee without further action.,5,18,5,5,same bill as CA2009A1340
+CA2010A1356,TRUE,TRUE,Elections: proof of identification.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,3,9,2,2,same bill as CA2009A1356
+CA2010A1415,TRUE,TRUE,Elections: voting procedures.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,2,9,2,2,same bill as CA2009A1415
+CA2010A1519,TRUE,TRUE,Elections: vote by mail ballots.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,11,1,1,same bill as CA2009A1519
+CA2010A257,TRUE,TRUE,Elections: reporting irregularities.,From Senate committee without further action.,1,20,5,5,same bill as CA2009A257
+CA2010A467,TRUE,TRUE,Elections: voting.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,5,0,0,same bill as CA2009A467
+CA2010A624,TRUE,TRUE,Elections: election precincts.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,8,0,0,same bill as CA2009A624
+CA2010A780,TRUE,TRUE,Elections: failsafe ballots.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,11,1,1,same bill as CA2009A780
+CA2010A895,TRUE,TRUE,Elections: primary election ballots.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,6,0,0,same bill as CA2009A895
+CA2010A971,TRUE,TRUE,Elections: voting system.,Died at Desk.,1,3,0,0,same bill as CA2009A971
+CA2010S370,TRUE,TRUE,Elections: voting.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,2,2,same bill as CA2009S370
+CA2010S465,TRUE,TRUE,Voter identification: proof of identity.,Returned to Secretary of Senate pursuant to Joint Rule 56.,16,9,1,1,same bill as CA2009S465
+CA2010S582,TRUE,TRUE,Elections: vote by mail voting: military personnel.,Returned to Secretary of Senate pursuant to Joint Rule 56.,2,9,2,2,same bill as CA2009S582
+CA2010S631,TRUE,TRUE,Voting: felons.,Returned to Secretary of Senate pursuant to Joint Rule 56.,2,11,2,2,same bill as CA2009S631
+CA2010S779,TRUE,TRUE,Elections: certificate of election or nomination.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,5,0,0,same bill as CA2009S779
+CA2010S817,TRUE,TRUE,Medi-Cal: individuals in county juvenile detention facilities: Alameda County.,From Assembly without further action.,1,20,4,4,same bill as CA2009S817
+CA2009S740,TRUE,TRUE,Elections: provisional ballots.,"Enacted - Chapter 611, Statutes of 2009",1,27,5,5,
+CA2008ACA15,TRUE,TRUE,Elections: voting age.,Died on unfinished business file. (Reconsideration pending).,1,11,3,3,
+CA2007A1167,TRUE,TRUE,Absentee ballots: voting by mail.,Vetoed,1,25,8,8,
+CA2007A122,TRUE,TRUE,Voter intimidation: candidate notification.,Vetoed,1,18,5,5,
+CA2007A1232,TRUE,TRUE,Voting: ballots.,Died at Desk.,1,4,0,0,same bill as CA2008A1232
+CA2007A157,TRUE,TRUE,Elections: Presidential primary elections.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,7,0,0,same bill as CA2008A157
+CA2007A1654,TRUE,TRUE,California State Lottery.,"Enacted - Chapter 764, Statutes of 2008",1,34,5,5,
+CA2007A1730,TRUE,TRUE,Partisan Presidential primaries.,From Senate committee without further action.,1,10,2,2,same bill as CA2008A1730
+CA2007A355,TRUE,TRUE,Elections: voter registration: provisional ballots.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,8,1,1,same bill as CA2008A355
+CA2007A44,TRUE,TRUE,Absentee voters: ballot materials.,Vetoed,4,33,6,6,
+CA2007A46,TRUE,TRUE,Elections: right to vote.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,2,9,2,2,same bill as CA2008A46
+CA2007A614,TRUE,TRUE,Voting rights: language assistance.,Vetoed,5,25,8,8,
+CA2007A643,TRUE,TRUE,Voting devices.,From Senate committee without further action.,1,18,4,4,
+CA2007A773,TRUE,TRUE,Elections: absentee ballots.,Vetoed,1,23,6,6,
+CA2007A852,TRUE,TRUE,Voting system certification: vendors.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,4,10,1,1,same bill as CA2008A852
+CA2007A9,TRUE,TRUE,Voter identification: proof of identity.,From committee without further action pursuant to Joint Rule 62(a).,16,8,3,3,same bill as CA2008A9
+CA2007A970,TRUE,TRUE,Election campaigns: candidates’ debates.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,8,1,1,same bill as CA2008A970
+CA2007A984,TRUE,TRUE,Vote by mail voter’s ballots: postage.,From Senate committee without further action.,1,15,5,5,same bill as CA2008A984
+CA2007S173,TRUE,TRUE,Elections: voting identification.,Returned to Secretary of Senate pursuant to Joint Rule 62(a).,2,9,1,1,same bill as CA2008S173
+CA2007S37,TRUE,TRUE,Electoral college: interstate compact.,Vetoed,31,30,6,6,same bill as CA2008S37
+CA2007S382,TRUE,TRUE,Elections: new citizens.,Vetoed,11,22,6,6,
+CA2007S439,TRUE,TRUE,Write-in candidates.,Vetoed,1,19,5,5,
+CA2007S448,TRUE,TRUE,Election procedures.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,6,0,0,same bill as CA2008S448
+CA2007S967,TRUE,TRUE,Election precincts.,Vetoed,1,24,5,5,same bill as CA2008S967
+CA2008A1232,TRUE,TRUE,Voting: ballots.,Died at Desk.,1,4,0,0,same bill as CA2007A1232
+CA2008A157,TRUE,TRUE,Elections: Presidential primary elections.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,7,0,0,same bill as CA2007A157
+CA2008A1730,TRUE,TRUE,Partisan Presidential primaries.,From Senate committee without further action.,1,10,2,2,same bill as CA2007A1730
+CA2008A355,TRUE,TRUE,Elections: voter registration: provisional ballots.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,8,1,1,same bill as CA2007A355
+CA2008A46,TRUE,TRUE,Elections: right to vote.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,2,9,2,2,same bill as CA2007A46
+CA2008A852,TRUE,TRUE,Voting system certification: vendors.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,4,10,1,1,same bill as CA2007A852
+CA2008A9,TRUE,TRUE,Voter identification: proof of identity.,From committee without further action pursuant to Joint Rule 62(a).,16,8,3,3,same bill as CA2007A9
+CA2008A970,TRUE,TRUE,Election campaigns: candidates’ debates.,From committee: Filed with the Chief Clerk pursuant to Joint Rule 56.,1,8,1,1,same bill as CA2007A970
+CA2008A984,TRUE,TRUE,Vote by mail voter’s ballots: postage.,From Senate committee without further action.,1,15,5,5,same bill as CA2007A984
+CA2008S173,TRUE,TRUE,Elections: voting identification.,Returned to Secretary of Senate pursuant to Joint Rule 62(a).,2,9,1,1,same bill as CA2007S173
+CA2008S37,TRUE,TRUE,Electoral college: interstate compact.,Vetoed,31,30,6,6,same bill as CA2007S37
+CA2008S381,TRUE,TRUE,Voter registration.,"Enacted - Chapter 613, Statutes of 2008",5,44,11,11,
+CA2008S448,TRUE,TRUE,Election procedures.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,6,0,0,same bill as CA2007S448
+CA2008S967,TRUE,TRUE,Election precincts.,Vetoed,1,24,5,5,same bill as CA2007S967
+CA2007A119,TRUE,TRUE,Elections: payment of expenses.,"Enacted - Chapter 487, Statutes of 2007",2,22,8,8,
+CA2007A452,TRUE,TRUE,Voter registration: notification of change in party affiliation.,"Enacted - Chapter 316, Statutes of 2007",2,32,7,7,
+CA2007A603,TRUE,TRUE,Voter registration: confidentiality.,"Enacted - Chapter 234, Statutes of 2007",3,26,6,6,
+CA2005A1759,TRUE,TRUE,Campaign expenditure disclosures.,"Enacted - Chapter 438, Statutes of 2006",3,25,9,9,same bill as CA2006A1759
+CA2006A1759,TRUE,TRUE,Campaign expenditure disclosures.,"Enacted - Chapter 438, Statutes of 2006",3,25,9,9,same bill as CA2005A1759
+CA2005ACA17,TRUE,TRUE,Elections: voting age.,Died on inactive file.,1,9,2,2,same bill as CA2006ACA17
+CA2005SCA4,TRUE,TRUE,Secretary of State.,From committee without further action.,10,11,4,4,same bill as CA2006SCA4
+CA2006ACA17,TRUE,TRUE,Elections: voting age.,Died on inactive file.,1,9,2,2,same bill as CA2005ACA17
+CA2006ACA33,TRUE,TRUE,Secretary of State.,Died at Desk.,3,4,0,0,
+CA2006SCA4,TRUE,TRUE,Secretary of State.,From committee without further action.,10,11,4,4,same bill as CA2005SCA4
+CA2005A1006,TRUE,TRUE,Elections: voter identification.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,5,2,2,
+CA2005A1014,TRUE,TRUE,Mail ballot elections.,Died at Desk.,1,3,0,0,
+CA2005A1515,TRUE,TRUE,Voter registration.,Died at Desk.,1,3,0,0,
+CA2005A1776,TRUE,TRUE,Elections: statewide special elections: Governor.,Died at Desk.,1,3,0,0,
+CA2005A1777,TRUE,TRUE,Special primary elections.,Died at Desk.,3,3,0,0,
+CA2005A369,TRUE,TRUE,Voting systems.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,0,0,
+CA2005A43,TRUE,TRUE,Write-in candidates.,From Senate committee without further action.,11,14,3,3,same bill as CA2006A43
+CA2005A432,TRUE,TRUE,Elections: New citizens.,From Senate committee without further action.,1,16,9,9,same bill as CA2006A432
+CA2005A45,TRUE,TRUE,Electoral college.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,5,2,2,
+CA2005A5,TRUE,TRUE,Secretary of State: Candidates,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",3,5,2,2,
+CA2005A738,TRUE,TRUE,Elections.,Vetoed,1,23,5,5,
+CA2005A821,TRUE,TRUE,Voting rights.,From Senate committee without further action.,1,17,5,5,same bill as CA2006A821
+CA2005A867,TRUE,TRUE,Vote by mail.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,12,3,3,
+CA2005A868,TRUE,TRUE,Absentee Voting.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,5,0,0,
+CA2005A876,TRUE,TRUE,Absentee ballots: requirements.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,1,1,
+CA2005A934,TRUE,TRUE,Voter registration and voting: proof of citizenship.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,3,3,
+CA2005S1050,TRUE,TRUE,Elections: write-in candidates.,Vetoed,1,21,6,6,
+CA2005S117,TRUE,TRUE,Elections: absentee ballots.,From Assembly without further action.,4,21,5,5,same bill as CA2006S117
+CA2005S191,TRUE,TRUE,Voter registration: public institutions of higher education.,From Assembly without further action.,1,28,5,5,same bill as CA2006S191
+CA2005S272,TRUE,TRUE,Candidates: statements.,From Assembly without further action.,1,18,2,2,same bill as CA2006S272
+CA2005S290,TRUE,TRUE,Elections.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,4,0,0,
+CA2005S394,TRUE,TRUE,Voter registration.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,4,0,0,
+CA2005S787,TRUE,TRUE,Elections officials: restrictions on political activities.,From Assembly without further action.,1,19,4,4,same bill as CA2006S787
+CA2006A43,TRUE,TRUE,Write-in candidates.,From Senate committee without further action.,11,14,3,3,same bill as CA2005A43
+CA2006A432,TRUE,TRUE,Elections: New citizens.,From Senate committee without further action.,1,16,9,9,same bill as CA2005A432
+CA2006A821,TRUE,TRUE,Voting rights.,From Senate committee without further action.,1,17,5,5,same bill as CA2005A821
+CA2006S117,TRUE,TRUE,Elections: absentee ballots.,From Assembly without further action.,4,21,5,5,same bill as CA2005S117
+CA2006S191,TRUE,TRUE,Voter registration: public institutions of higher education.,From Assembly without further action.,1,28,5,5,same bill as CA2005S191
+CA2006S272,TRUE,TRUE,Candidates: statements.,From Assembly without further action.,1,18,2,2,same bill as CA2005S272
+CA2006S787,TRUE,TRUE,Elections officials: restrictions on political activities.,From Assembly without further action.,1,19,4,4,same bill as CA2005S787
+CA2005S39,TRUE,TRUE,Absentee voting.,"Enacted - Chapter 113, Statutes of 2005",9,21,6,6,
+CA2006A2948,TRUE,TRUE,Electoral college: interstate compact.,Vetoed,7,24,6,6,
+CA1997A1007,TRUE,TRUE,Candidates for office: medical report.,From committee without further action pursuant to Joint Rule 62(a).,1,5,2,2,from leginfo.ca.gov
+CA1997S1271,TRUE,TRUE,Voter registration information: confidentiality: exception.,Vetoed,1,31,9,9,from leginfo.ca.gov
+CA1997A1000,TRUE,TRUE,Clean coastal waters and rivers.,From Senate committee without further action.,1,24,3,3,from leginfo.ca.gov
+CA1997A1037,TRUE,TRUE,Elections: vote count: procedure.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,5,0,0,from leginfo.ca.gov
+CA1997A1066,TRUE,TRUE,Elections.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,4,0,0,from leginfo.ca.gov
+CA1997A1069,TRUE,TRUE,Local government finance: property tax exemption: elderly quarters.,From Senate committee without further action.,1,25,6,6,from leginfo.ca.gov
+CA1997A108,TRUE,TRUE,Shake Roof Replacement Bond Act of 1998.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,10,1,1,from leginfo.ca.gov
+CA1997A1094,TRUE,TRUE,Civil actions.,"Enacted - Chapter 932, Statutes of 1998",1,32,6,6,from leginfo.ca.gov
+CA1997A110,TRUE,TRUE,Bonds: educational facilities.,Died on inactive file.,1,12,3,3,from leginfo.ca.gov
+CA1997A1118,TRUE,TRUE,Juvenile Boot Camp Bond Program.,From Senate committee without further action.,1,16,3,3,from leginfo.ca.gov
+CA1997A1180,TRUE,TRUE,Public water systems.,From Senate committee without further action.,1,21,3,3,from leginfo.ca.gov
+CA1997A1182,TRUE,TRUE,Public Utilities Commission: California-American Water Company.,"Enacted - Chapter 797, Statutes of 1998",1,34,7,7,from leginfo.ca.gov
+CA1997A1212,TRUE,TRUE,Juvenile and youth facilities.,Died at Senate Desk.,1,30,6,6,from leginfo.ca.gov
+CA1997A1233,TRUE,TRUE,Elections: campaign material.,"Enacted - Chapter 718, Statutes of 1998",1,40,7,7,from leginfo.ca.gov
+CA1997A1328,TRUE,TRUE,Postsecondary education: community college trustee areas.,From Senate committee without further action.,1,21,5,5,from leginfo.ca.gov
+CA1997A1359,TRUE,TRUE,Statewide initiative measures.,Died on inactive file.,1,18,3,3,from leginfo.ca.gov
+CA1997A1381,TRUE,TRUE,Child care facilities.,Vetoed,1,30,8,8,from leginfo.ca.gov
+CA1997A1453,TRUE,TRUE,California State Lottery: Cardenas Textbook Act of 2000.,"Enacted - Chapter 800, Statutes of 1998",1,41,14,14,from leginfo.ca.gov
+CA1997A1506,TRUE,TRUE,Proposition 218: implementation.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,11,1,1,from leginfo.ca.gov
+CA1997A1528,TRUE,TRUE,Higher education facilities.,From Senate committee without further action.,1,29,5,5,from leginfo.ca.gov
+CA1997A188,TRUE,TRUE,Elections: ballot measures.,Vetoed,1,30,7,7,from leginfo.ca.gov
+CA1997A238,TRUE,TRUE,Absent voters: return of marked ballots.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,11,1,1,from leginfo.ca.gov
+CA1997A254,TRUE,TRUE,"Safe Drinking Water, Clean Water, and Flood Prevention Act.","Read third time, passage refused in Senate. (Ayes 18. Noes 9.)",1,25,6,6,from leginfo.ca.gov
+CA1997A261,TRUE,TRUE,Bonds: educational technology infrastructure.,From Senate committee without further action.,1,18,4,4,from leginfo.ca.gov
+CA1997A383,TRUE,TRUE,Elections: voting identification.,From committee without further action pursuant to Joint Rule 62(a).,1,9,4,4,from leginfo.ca.gov
+CA1997A384,TRUE,TRUE,Reserve peace officers.,From Senate committee without further action.,1,20,4,4,from leginfo.ca.gov
+CA1997A385,TRUE,TRUE,Home rule school districts.,From Senate committee without further action.,1,17,4,4,from leginfo.ca.gov
+CA1997A40,TRUE,TRUE,School facilities construction: Class Size Reduction Kindergarten-University Public Education Facilities Bond Act of 1998.,From Senate committee without further action.,1,21,5,5,from leginfo.ca.gov
+CA1997A439,TRUE,TRUE,School-based before and after school child care programs.,From Senate committee without further action.,1,20,3,3,from leginfo.ca.gov
+CA1997A44,TRUE,TRUE,Digital electoral system.,Vetoed,1,24,8,8,from leginfo.ca.gov
+CA1997A567,TRUE,TRUE,Tahoe Regional Planning Compact: governing body.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,1,1,from leginfo.ca.gov
+CA1997A674,TRUE,TRUE,Political Reform Act of 1974: campaign contributions and expenditures.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,4,0,0,from leginfo.ca.gov
+CA1997A677,TRUE,TRUE,Initiative measures: constitutional review.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,17,3,3,from leginfo.ca.gov
+CA1997A679,TRUE,TRUE,Ballots: ballot measures: printing.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,0,0,from leginfo.ca.gov
+CA1997A693,TRUE,TRUE,Local government reorganization.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,4,0,0,from leginfo.ca.gov
+CA1997A73,TRUE,TRUE,Petition circulation: payment: licensing.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,11,2,2,from leginfo.ca.gov
+CA1997A755,TRUE,TRUE,Education: Class Size Reduction Kindergarten-University Public Education Facilities Bond Act of 1998.,Died in Conference.,1,27,5,5,from leginfo.ca.gov
+CA1997A834,TRUE,TRUE,Special election: consolidation.,"Enacted - Chapter 27, Statutes of 1998",1,28,8,8,from leginfo.ca.gov
+CA1997A855,TRUE,TRUE,Education: Class Size Reduction Kindergarten-University Public Education Facilities Bond Act of 1998.,Died in Conference.,1,24,9,9,from leginfo.ca.gov
+CA1997A878,TRUE,TRUE,Prisons: nonviolent offenders: bond act.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,9,2,2,from leginfo.ca.gov
+CA1997A936,TRUE,TRUE,Elections.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,4,0,0,from leginfo.ca.gov
+CA1997A945,TRUE,TRUE,Firearm safety standards.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,15,2,2,from leginfo.ca.gov
+CA1997A972,TRUE,TRUE,Government records.,"Enacted - Chapter 677, Statutes of 1998",1,33,6,6,from leginfo.ca.gov
+CA1997S1065,TRUE,TRUE,Bonds: educational facilities.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,12,2,2,from leginfo.ca.gov
+CA1997S12,TRUE,TRUE,Class size reduction.,"Enacted - Chapter 334, Statutes of 1998",1,30,8,8,from leginfo.ca.gov
+CA1997S1223,TRUE,TRUE,Elections: mail ballot elections.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,9,0,0,from leginfo.ca.gov
+CA1997S1274,TRUE,TRUE,Payment for voting.,Returned to Secretary of Senate pursuant to Joint Rule 62(a).,1,11,3,3,from leginfo.ca.gov
+CA1997S143,TRUE,TRUE,Records.,"Enacted - Chapter 620, Statutes of 1998",1,33,10,10,from leginfo.ca.gov
+CA1997S147,TRUE,TRUE,Local agency borrowing.,"Enacted - Chapter 35, Statutes of 1998",1,36,8,8,from leginfo.ca.gov
+CA1997S15,TRUE,TRUE,Bonds: Class Size Reduction Facilities Bond Act of 1997.,Died on file.,1,16,4,4,from leginfo.ca.gov
+CA1997S180,TRUE,TRUE,Leroy F. Greene School Facilities Act of 1998: Class Size Reduction Kindergarten-University Public Education Facilities Bond Act of 1998: school facilities construction.,From Assembly without further action.,1,21,3,3,from leginfo.ca.gov
+CA1997S195,TRUE,TRUE,Bonds: educational exploratoria.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,13,2,2,from leginfo.ca.gov
+CA1997S2,TRUE,TRUE,Parks and resources improvement: bond act.,From Assembly without further action.,1,36,10,10,from leginfo.ca.gov
+CA1997S225,TRUE,TRUE,Insurance: Insurance Commissioner.,From committee without further action.,1,35,8,8,from leginfo.ca.gov
+CA1997S241,TRUE,TRUE,Voted absentee ballots: challenges.,From Assembly without further action.,1,20,5,5,from leginfo.ca.gov
+CA1997S242,TRUE,TRUE,Absentee ballots: rejection.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,16,2,2,from leginfo.ca.gov
+CA1997S256,TRUE,TRUE,Local planning: housing elements.,"Enacted - Chapter 819, Statutes of 1998",1,27,8,8,from leginfo.ca.gov
+CA1997S261,TRUE,TRUE,Judicial review: governmental agency actions.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,13,1,1,from leginfo.ca.gov
+CA1997S269,TRUE,TRUE,Elections: voter registration materials.,Vetoed,1,24,6,6,from leginfo.ca.gov
+CA1997S278,TRUE,TRUE,Child Care Facilities Financing Act.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,14,2,2,from leginfo.ca.gov
+CA1997S287,TRUE,TRUE,Tribal-state gaming compacts.,"Enacted - Chapter 409, Statutes of 1998",1,27,11,11,from leginfo.ca.gov
+CA1997S304,TRUE,TRUE,Political Reform Act of 1974: advertisement disclosure: ballot pamphlet.,From Assembly without further action.,1,21,3,3,from leginfo.ca.gov
+CA1997S312,TRUE,TRUE,"Safe Drinking Water, Clean Water, and Flood Prevention Act.",From Assembly without further action.,1,22,5,5,from leginfo.ca.gov
+CA1997S348,TRUE,TRUE,Counties and river port districts.,Vetoed,1,33,10,10,from leginfo.ca.gov
+CA1997S36,TRUE,TRUE,Direct primary election.,Vetoed,1,29,6,6,from leginfo.ca.gov
+CA1997S444,TRUE,TRUE,Voter registration.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,9,2,2,from leginfo.ca.gov
+CA1997S460,TRUE,TRUE,Local health care districts.,"Enacted - Chapter 18, Statutes of 1998",1,25,4,4,from leginfo.ca.gov
+CA1997S473,TRUE,TRUE,Health: county medical facilities.,Vetoed,1,33,8,8,from leginfo.ca.gov
+CA1997S489,TRUE,TRUE,Public records: confidential information.,"Enacted - Chapter 1005, Statutes of 1998",1,42,10,10,from leginfo.ca.gov
+CA1997S490,TRUE,TRUE,Absentee ballots: counting.,"Enacted - Chapter 372, Statutes of 1998",1,26,7,7,from leginfo.ca.gov
+CA1997S50,TRUE,TRUE,Education: Leroy F. Greene School Facilities Act of 1998: Class Size Reduction Kindergarten-University Public Education Facilities Bond Act of 1998: school facilities construction: developers fees.,"Enacted - Chapter 407, Statutes of 1998",1,44,17,17,from leginfo.ca.gov
+CA1997S520,TRUE,TRUE,Elections.,"Enacted - Chapter 408, Statutes of 1998",1,28,7,7,from leginfo.ca.gov
+CA1997S567,TRUE,TRUE,Transportation Finance Bank.,"Enacted - Chapter 664, Statutes of 1998",1,34,8,8,from leginfo.ca.gov
+CA1997S59,TRUE,TRUE,Mail ballot elections: County of San Mateo.,Vetoed,1,23,5,5,from leginfo.ca.gov
+CA1997S627,TRUE,TRUE,Elections: counting votes.,"Enacted - Chapter 1073, Statutes of 1998",1,26,6,6,from leginfo.ca.gov
+CA1997S637,TRUE,TRUE,Land use: housing elements.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,2,2,from leginfo.ca.gov
+CA1997S671,TRUE,TRUE,Elections.,Vetoed,2,28,6,6,from leginfo.ca.gov
+CA1997S7,TRUE,TRUE,Elections: voting.,"Enacted - Chapter 554, Statutes of 1998",1,36,11,11,from leginfo.ca.gov
+CA1997S701,TRUE,TRUE,Reclamation District No. 799.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,0,0,from leginfo.ca.gov
+CA1997S717,TRUE,TRUE,Income taxes: contributions: California Election Campaign Fund.,Vetoed,1,22,6,6,from leginfo.ca.gov
+CA1997S74,TRUE,TRUE,Records.,Vetoed,1,30,8,8,from leginfo.ca.gov
+CA1997S797,TRUE,TRUE,California Infrastructure and Economic Development Bank Bond Act.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,4,0,0,from leginfo.ca.gov
+CA1997S808,TRUE,TRUE,Juvenile offenders: facilities: bonds.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,13,2,2,from leginfo.ca.gov
+CA1997S847,TRUE,TRUE,Local infrastructure: state bonds.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,14,2,2,from leginfo.ca.gov
+CA1997S868,TRUE,TRUE,Military base conversion: loans.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,6,0,0,from leginfo.ca.gov
+CA1997S918,TRUE,TRUE,Voter registration: confidentiality.,From Assembly without further action.,1,24,7,7,from leginfo.ca.gov
+CA1997A2543,TRUE,TRUE,Special districts.,"Enacted - Chapter 435, Statutes of 1998",1,22,6,6,from leginfo.ca.gov
+CA1997A595,TRUE,TRUE,Metropolitan Transportation Commission: tax: motor vehicle fuel.,"Enacted - Chapter 878, Statutes of 1997",1,22,9,9,from leginfo.ca.gov
+CA1997A64,TRUE,TRUE,Education technology.,"Enacted - Chapter 326, Statutes of 1997",1,24,8,8,from leginfo.ca.gov
+CA1997S1077,TRUE,TRUE,Elections: voters: registration.,"Enacted - Chapter 456, Statutes of 1997",1,31,6,6,from leginfo.ca.gov
+CA1997S124,TRUE,TRUE,Political Reform Act of 1974: contributions: gifts: income.,"Enacted - Chapter 450, Statutes of 1997",1,27,6,6,from leginfo.ca.gov
+CA1997S161,TRUE,TRUE,Schools.,"Enacted - Chapter 893, Statutes of 1997",1,22,6,6,from leginfo.ca.gov
+CA1997S1999,TRUE,TRUE,Presidential primaries.,"Enacted - Chapter 913, Statutes of 1998",1,28,7,7,from leginfo.ca.gov
+CA1995A1140,TRUE,TRUE,Orange County Water District.,"Enacted - Chapter 29, Statutes of 1995",1,17,3,2,from leginfo.ca.gov; 1 vote(s) without a full list
+CA1995A1701,TRUE,TRUE,Voter registration: affidavits of registration.,"Enacted - Chapter 913, Statutes of 1995",1,27,7,6,from leginfo.ca.gov; 1 vote(s) without a full list
+CA1995A1702,TRUE,TRUE,Monterey Peninsula Airport District.,"Enacted - Chapter 282, Statutes of 1995",1,23,6,5,from leginfo.ca.gov; 1 vote(s) without a full list
+CA1995A1703,TRUE,TRUE,Elections procedures.,"Enacted - Chapter 725, Statutes of 1996",1,31,10,9,from leginfo.ca.gov; 1 vote(s) without a full list
+CA1995A1705,TRUE,TRUE,Voter registration: confidentiality.,"Enacted - Chapter 344, Statutes of 1995",1,19,5,4,from leginfo.ca.gov; 1 vote(s) without a full list
+CA1995A1708,TRUE,TRUE,Election procedures: judges.,"Enacted - Chapter 736, Statutes of 1995",1,25,6,5,from leginfo.ca.gov; 1 vote(s) without a full list
+CA1995A1709,TRUE,TRUE,Special elections: costs.,"Enacted - Chapter 1102, Statutes of 1996",1,21,8,8,from leginfo.ca.gov
+CA1995A1936,TRUE,TRUE,Elections: ballot pamphlet and ballots: judicial candidates.,"Enacted - Chapter 218, Statutes of 1996",1,17,5,4,from leginfo.ca.gov; 1 vote(s) without a full list
+CA1995A830,TRUE,TRUE,Tear gas weapons.,"Enacted - Chapter 437, Statutes of 1995",1,21,6,5,from leginfo.ca.gov; 1 vote(s) without a full list
+CA1995A10,TRUE,TRUE,Voting: proof of citizenship: declaration of citizenship.,From Senate committee without further action.,1,15,2,2,from leginfo.ca.gov
+CA1995A1020,TRUE,TRUE,Public Safety Training Facility Bond Act of 1995.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,2,2,from leginfo.ca.gov
+CA1995A1026,TRUE,TRUE,Secretary of State: duties: Political Reform Act of 1974: electronic filing.,From Senate committee without further action.,1,20,5,5,from leginfo.ca.gov
+CA1995A1168,TRUE,TRUE,Bonds: public education facilities.,"Enacted - Chapter 1, Statutes of 1996",1,25,7,7,from leginfo.ca.gov
+CA1995A117,TRUE,TRUE,Proposition 117: California Wildlife Protection Act of 1990.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,9,2,2,from leginfo.ca.gov
+CA1995A1281,TRUE,TRUE,Elections: petitions: nominating papers.,From committee without further action pursuant to Joint Rule 62(a).,1,10,3,3,from leginfo.ca.gov
+CA1995A131,TRUE,TRUE,Tahoe Regional Planning Compact: governing body.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,0,0,from leginfo.ca.gov
+CA1995A1362,TRUE,TRUE,Proposition 117: California Wildlife Protection Act of 1990.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,4,0,0,from leginfo.ca.gov
+CA1995A1363,TRUE,TRUE,Mountain lions.,From Senate committee without further action.,1,15,2,2,from leginfo.ca.gov
+CA1995A1433,TRUE,TRUE,Postsecondary education.,From Senate committee without further action.,1,13,2,2,from leginfo.ca.gov
+CA1995A1492,TRUE,TRUE,Elections.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,13,4,4,from leginfo.ca.gov
+CA1995A1533,TRUE,TRUE,Governmental functions: parks and resources improvement: bond act.,Died in Conference.,1,25,9,9,from leginfo.ca.gov
+CA1995A1598,TRUE,TRUE,Political Reform Act of 1974: preelection statements.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,0,0,from leginfo.ca.gov
+CA1995A1640,TRUE,TRUE,Transportation: Orange County Transportation Authority: members: employees.,From Senate committee without further action.,1,24,7,7,from leginfo.ca.gov
+CA1995A17,TRUE,TRUE,"Elections: designation of ""none of the above.""",From committee without further action pursuant to Joint Rule 62(a).,1,7,3,3,from leginfo.ca.gov
+CA1995A1700,TRUE,TRUE,Elections.,"Enacted - Chapter 724, Statutes of 1996",1,27,6,6,from leginfo.ca.gov
+CA1995A1714,TRUE,TRUE,Voter registration.,"Enacted - Chapter 1123, Statutes of 1996",1,28,7,7,from leginfo.ca.gov
+CA1995A1814,TRUE,TRUE,Political Reform Act of 1974: Campaign Finance Reform Act of 1995.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,8,0,0,from leginfo.ca.gov
+CA1995A1830,TRUE,TRUE,Regional park or open-space districts: Marin district: assessment districts: eminent domain.,Vetoed,1,29,5,5,from leginfo.ca.gov
+CA1995A1856,TRUE,TRUE,Elections: student poll workers.,"Enacted - Chapter 337, Statutes of 1996",1,23,5,5,from leginfo.ca.gov
+CA1995A1872,TRUE,TRUE,Elections: precinct boards.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,7,0,0,from leginfo.ca.gov
+CA1995A1873,TRUE,TRUE,Elections: consolidated precincts.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,7,0,0,from leginfo.ca.gov
+CA1995A1874,TRUE,TRUE,Elections: absent voter ballots.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,0,0,from leginfo.ca.gov
+CA1995A1875,TRUE,TRUE,Presidential primary: presidential electors.,Died on inactive file.,1,21,5,5,from leginfo.ca.gov
+CA1995A1908,TRUE,TRUE,Weapons: stun guns.,From Senate committee without further action.,1,17,7,7,from leginfo.ca.gov
+CA1995A1924,TRUE,TRUE,Elections: Orange Unified School District.,From Senate committee without further action.,1,16,3,3,from leginfo.ca.gov
+CA1995A220,TRUE,TRUE,Office of Lieutenant Governor: abolition.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,8,0,0,from leginfo.ca.gov
+CA1995A286,TRUE,TRUE,Voting procedures: voter identification.,"Read third time, passage refused. (Ayes 40. Noes 32. Page 4812.)",1,10,3,3,from leginfo.ca.gov
+CA1995A297,TRUE,TRUE,Voter registration: notification.,From Senate committee without further action.,1,16,4,4,from leginfo.ca.gov
+CA1995A309,TRUE,TRUE,Public Library Learning and Literacy Expansion Act of 1996.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,12,3,3,from leginfo.ca.gov
+CA1995A331,TRUE,TRUE,Bonds: school facilities and technology funding.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,15,3,3,from leginfo.ca.gov
+CA1995A338,TRUE,TRUE,Political Reform Act of 1974: slate mailer requirements.,From committee without further action pursuant to Joint Rule 62(a).,1,7,2,2,from leginfo.ca.gov
+CA1995A375,TRUE,TRUE,Elections: absent voters' ballots.,Died at Desk.,1,3,0,0,from leginfo.ca.gov
+CA1995A447,TRUE,TRUE,Bonds: educational technology infrastructure.,From Senate committee without further action.,1,18,5,5,from leginfo.ca.gov
+CA1995A451,TRUE,TRUE,Voter registration.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,9,0,0,from leginfo.ca.gov
+CA1995A497,TRUE,TRUE,Political Reform Act of 1974: campaign communications.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,2,2,from leginfo.ca.gov
+CA1995A5,TRUE,TRUE,Local agencies: civil actions: initiative measures.,From Senate committee without further action.,1,17,6,6,from leginfo.ca.gov
+CA1995A500,TRUE,TRUE,Voters: residency confirmation.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,7,3,3,from leginfo.ca.gov
+CA1995A52,TRUE,TRUE,Public entities: expenditure of public moneys: statewide measures.,From Senate committee without further action.,1,17,5,5,from leginfo.ca.gov
+CA1995A53,TRUE,TRUE,Security services.,Died on inactive file.,1,21,8,8,from leginfo.ca.gov
+CA1995A544,TRUE,TRUE,Elections: campaign reform.,From committee without further action pursuant to Joint Rule 62(a).,1,9,2,2,from leginfo.ca.gov
+CA1995A58,TRUE,TRUE,Bond act: correctional facilities.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,15,3,3,from leginfo.ca.gov
+CA1995A66,TRUE,TRUE,Home rule districts.,Vetoed,1,36,13,13,from leginfo.ca.gov
+CA1995A672,TRUE,TRUE,Voter registration.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,0,0,from leginfo.ca.gov
+CA1995A677,TRUE,TRUE,Elections: registration.,From Senate committee without further action.,1,26,8,8,from leginfo.ca.gov
+CA1995A680,TRUE,TRUE,Bonds: public facilities.,"Enacted - Chapter 2, Statutes of 1996",1,25,11,11,from leginfo.ca.gov
+CA1995A786,TRUE,TRUE,Higher education facilities.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,9,1,1,from leginfo.ca.gov
+CA1995A797,TRUE,TRUE,Bonds: educational technology infrastructure.,Read third time. Urgency clause refused adoption. Passage refused. (Ayes 49. Noes 28. Page 4679.),1,17,6,6,from leginfo.ca.gov
+CA1995A846,TRUE,TRUE,Flood control.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,11,1,1,from leginfo.ca.gov
+CA1995A87,TRUE,TRUE,Mountain lions.,"From committee: Filed with the Chief Clerk pursuant to Joint Rule 56. Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,8,0,0,from leginfo.ca.gov
+CA1995A978,TRUE,TRUE,Education Code: revision.,From Senate committee without further action.,1,25,8,8,from leginfo.ca.gov
+CA1995S108,TRUE,TRUE,Secretary of State: duties: Political Reform Act of 1974: electronic filing.,From committee without further action.,1,35,7,7,from leginfo.ca.gov
+CA1995S1094,TRUE,TRUE,Voter registration: absentee ballot applications.,Died on file.,1,33,8,8,from leginfo.ca.gov
+CA1995S1152,TRUE,TRUE,Transportation: Los Angeles County Metropolitan Transportation Authority: governing body.,Died on file.,1,28,7,7,from leginfo.ca.gov
+CA1995S1163,TRUE,TRUE,Solid waste : glass containers: plastic packaging containers: cosmetics and food.,From Assembly without further action.,1,17,3,3,from leginfo.ca.gov
+CA1995S1200,TRUE,TRUE,Elections Code: reorganization: election contests.,"Enacted - Chapter 1143, Statutes of 1996",2,27,6,6,from leginfo.ca.gov
+CA1995S1247,TRUE,TRUE,Local agencies: police protection services assessments.,Vetoed,1,32,6,6,from leginfo.ca.gov
+CA1995S1251,TRUE,TRUE,Elections: electioneering.,From committee without further action.,1,26,7,7,from leginfo.ca.gov
+CA1995S1293,TRUE,TRUE,Law enforcement assessments.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,5,0,0,from leginfo.ca.gov
+CA1995S1313,TRUE,TRUE,Voters: residency confirmation.,"Enacted - Chapter 5, Statutes of 1996",1,31,7,7,from leginfo.ca.gov
+CA1995S134,TRUE,TRUE,Public Library Learning and Literacy Expansion Act of 1996.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,1,1,from leginfo.ca.gov
+CA1995S171,TRUE,TRUE,Higher education facilities.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,1,1,from leginfo.ca.gov
+CA1995S174,TRUE,TRUE,California Constitution Revision Commission.,From Assembly without further action.,1,32,7,7,from leginfo.ca.gov
+CA1995S183,TRUE,TRUE,Judicial endorsements.,From Assembly without further action.,1,31,11,11,from leginfo.ca.gov
+CA1995S24,TRUE,TRUE,Political Reform Act of 1974: late filing penalties.,Vetoed,1,32,9,9,from leginfo.ca.gov
+CA1995S244,TRUE,TRUE,Elections: payments for voting.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,12,2,2,from leginfo.ca.gov
+CA1995S279,TRUE,TRUE,Expenditure of public moneys: statewide measures.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,14,4,4,from leginfo.ca.gov
+CA1995S323,TRUE,TRUE,Records.,Vetoed,1,39,7,7,from leginfo.ca.gov
+CA1995S394,TRUE,TRUE,Democratic presidential primary: candidate selection; Democratic National Convention: delegate selection.,From Assembly without further action.,1,42,5,5,from leginfo.ca.gov
+CA1995S569,TRUE,TRUE,Governmental functions: education facilities: bond act.,From Assembly without further action.,1,31,10,10,from leginfo.ca.gov
+CA1995S61,TRUE,TRUE,Elections: city and county charters.,Vetoed,1,21,5,5,from leginfo.ca.gov
+CA1995S704,TRUE,TRUE,Political Reform Act of 1974: monetary limitations and reporting.,From Assembly without further action.,1,22,4,4,from leginfo.ca.gov
+CA1995S714,TRUE,TRUE,Income taxes: exclusions: German property claims.,"Enacted - Chapter 29, Statutes of 1996",1,35,8,8,from leginfo.ca.gov
+CA1995S749,TRUE,TRUE,"California Parks, Natural Resources, and Wildlife Bond Act of 1996.",Returned to Secretary of Senate pursuant to Joint Rule 56.,1,4,0,0,from leginfo.ca.gov
+CA1995S75,TRUE,TRUE,Local government finance: Los Angeles and Orange Counties.,Vetoed,1,35,12,12,from leginfo.ca.gov
+CA1995S752,TRUE,TRUE,Voter registration: identification.,From Assembly without further action.,1,28,8,8,from leginfo.ca.gov
+CA1995S755,TRUE,TRUE,Initiative measures: withdrawal.,Died on file.,1,22,6,6,from leginfo.ca.gov
+CA1995S763,TRUE,TRUE,Bonds: governmental functions.,From Assembly without further action.,1,35,7,7,from leginfo.ca.gov
+CA1995S769,TRUE,TRUE,Crimes: sentencing.,From Assembly without further action.,1,18,4,4,from leginfo.ca.gov
+CA1995S794,TRUE,TRUE,Administrative procedure.,"Enacted - Chapter 390, Statutes of 1996",1,32,7,7,from leginfo.ca.gov
+CA1995S839,TRUE,TRUE,Child Care Facilities Financing Act.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,8,1,1,from leginfo.ca.gov
+CA1995S852,TRUE,TRUE,Veterans' Bond Act of 1996.,"Enacted - Chapter 161, Statutes of 1996",1,25,7,7,from leginfo.ca.gov
+CA1995S877,TRUE,TRUE,Metropolitan Transportation Commission: tax: motor vehicle fuel.,From Assembly without further action.,1,25,4,4,from leginfo.ca.gov
+CA1995S881,TRUE,TRUE,Bonds: educational exploratoria.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,6,0,0,from leginfo.ca.gov
+CA1995S900,TRUE,TRUE,Water bonds.,"Enacted - Chapter 135, Statutes of 1996",1,32,10,10,from leginfo.ca.gov
+CA1995S925,TRUE,TRUE,Insurance.,"Enacted - Chapter 391, Statutes of 1996",1,31,6,6,from leginfo.ca.gov
+CA1995S96,TRUE,TRUE,Negotiable notes.,"Enacted - Chapter 23, Statutes of 1996",1,28,10,10,from leginfo.ca.gov
+CA1995S986,TRUE,TRUE,Elections: candidates' statements.,From Assembly without further action.,1,17,3,3,from leginfo.ca.gov
+CA1995A1713,TRUE,TRUE,Elections: provisional ballot.,"Enacted - Chapter 919, Statutes of 1995",1,23,6,6,from leginfo.ca.gov
+CA1995A2420,TRUE,TRUE,Transportation: Yolo County: transportation district.,"Enacted - Chapter 457, Statutes of 1996",1,20,7,7,from leginfo.ca.gov
+CA1995A51,TRUE,TRUE,Elections: qualifications for office: county officials: judges.,"Enacted - Chapter 729, Statutes of 1995",1,26,6,6,from leginfo.ca.gov
+CA1995A65,TRUE,TRUE,Water districts.,"Enacted - Chapter 260, Statutes of 1995",1,27,6,6,from leginfo.ca.gov
+CA1995S1305,TRUE,TRUE,State and local government: water.,"Enacted - Chapter 833, Statutes of 1995",2,30,7,7,from leginfo.ca.gov
+CA1995S1544,TRUE,TRUE,School facilities improvement districts: bonds.,"Enacted - Chapter 1072, Statutes of 1996",1,28,9,9,from leginfo.ca.gov
+CA1995S2,TRUE,TRUE,Governing bodies: term limits.,"Enacted - Chapter 432, Statutes of 1995",1,25,9,9,from leginfo.ca.gov
+CA1995S28,TRUE,TRUE,Wildlife: mountain lions.,"Enacted - Chapter 779, Statutes of 1995",1,37,11,11,from leginfo.ca.gov
+CA1995S29,TRUE,TRUE,Surprise Valley Groundwater Management District.,"Enacted - Chapter 698, Statutes of 1995",1,28,9,9,from leginfo.ca.gov
+CA1995S379,TRUE,TRUE,Elections.,"Enacted - Chapter 896, Statutes of 1995",1,24,6,6,from leginfo.ca.gov
+CA1995S614,TRUE,TRUE,Local agencies.,"Enacted - Chapter 529, Statutes of 1995",1,28,6,6,from leginfo.ca.gov
+CA1999S275,TRUE,TRUE,1999 Local Agency Omnibus Act.,"Enacted - Chapter 550, Statutes of 1999",1,24,6,6,
+CA1999A102,TRUE,TRUE,Southern California Rapid Transit District:  charter service.,"Enacted - Chapter 145, Statutes of 2000",2,28,9,9,
+CA1999A1034,TRUE,TRUE,Voter registration:  designated entities.,Died at Desk.,1,3,0,0,
+CA1999A1045,TRUE,TRUE,Voting procedures:  identification.,From committee without further action pursuant to Joint Rule 62(a).,1,9,3,3,
+CA1999A1094,TRUE,TRUE,Voter registration.,"Enacted - Chapter 899, Statutes of 2000",21,25,9,9,
+CA1999A1155,TRUE,TRUE,Transportation tax:  election:  expenditure plan.,Vetoed,1,22,6,6,
+CA1999A1174,TRUE,TRUE,Income and Bank and Corporation taxes:  credit:   elections services.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,7,1,1,
+CA1999A1182,TRUE,TRUE,Political Reform Act of 1974.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,4,0,0,
+CA1999A1183,TRUE,TRUE,Political Reform Act of 1974:  online disclosure:  late filing penalties.,From Senate committee without further action.,1,15,5,5,
+CA1999A120,TRUE,TRUE,Elections:  voting identification.,From committee without further action pursuant to Joint Rule 62(a).,2,5,1,1,
+CA1999A1200,TRUE,TRUE,Political Reform Act of 1974:  slate mailers.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,5,0,0,
+CA1999A1270,TRUE,TRUE,Elections:  absent voter’s ballot applications.,From committee without further action pursuant to Joint Rule 62(a).,1,8,3,3,
+CA1999A1271,TRUE,TRUE,Study regarding voter registration fraud.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,9,2,2,
+CA1999A1272,TRUE,TRUE,Vehicle license fee offsets.,From Senate committee without further action.,31,16,2,2,
+CA1999A1273,TRUE,TRUE,Voter programs:  appropriation.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,11,0,0,
+CA1999A1362,TRUE,TRUE,Precincts:  absentee ballots.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,5,0,0,
+CA1999A1377,TRUE,TRUE,Public contracts:  interagency council.,Died Concurrence pending.,1,24,6,6,
+CA1999A1426,TRUE,TRUE,Absent voter ballots.,Died Concurrence pending.,1,30,7,7,
+CA1999A1466,TRUE,TRUE,Provisional ballots.,From Senate committee without further action.,1,17,3,3,
+CA1999A1507,TRUE,TRUE,Notaries public:  renewal of commission.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,11,0,0,
+CA1999A1519,TRUE,TRUE,Probation officer.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,9,0,0,
+CA1999A1591,TRUE,TRUE,Voting procedures.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,5,0,0,
+CA1999A1629,TRUE,TRUE,Political Reform Act of 1974:  campaign finance.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,5,0,0,
+CA1999A164,TRUE,TRUE,Voter registration:  university and college campuses.,Vetoed,18,26,7,7,
+CA1999A1700,TRUE,TRUE,Water replenishment districts.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,4,0,0,
+CA1999A200,TRUE,TRUE,Private postsecondary education:  Bureau for Private Postsecondary and Vocational Education.,Died Concurrence pending.,3,51,10,10,
+CA1999A205,TRUE,TRUE,Domestic violence:  name change.,"Enacted - Chapter 33, Statutes of 2000",2,29,7,7,
+CA1999A228,TRUE,TRUE,Election ballots and voter pamphlets.,Vetoed,2,29,8,8,
+CA1999A307,TRUE,TRUE,Political Reform Act of 1974:  advertisement disclosure.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,0,0,
+CA1999A317,TRUE,TRUE,Gambling Control Act:  gambling establishments.,Vetoed,1,25,8,8,
+CA1999A337,TRUE,TRUE,Political Reform Act of 1974:  filing of judicial campaign statements.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,5,0,0,
+CA1999A587,TRUE,TRUE,Elections:  formation of precincts.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,0,0,
+CA1999A668,TRUE,TRUE,Elections.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,4,0,0,
+CA1999A69,TRUE,TRUE,Political Reform Act of 1974:  state measures.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",7,5,0,0,
+CA1999A709,TRUE,TRUE,Elections: polling place hours.,Vetoed,1,18,7,7,
+CA1999A746,TRUE,TRUE,Political Reform Act of 1974.,"Enacted - Chapter 349, Statutes of 2000",1,28,8,8,
+CA1999A778,TRUE,TRUE,Elections:  city council districts.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,5,0,0,
+CA1999A826,TRUE,TRUE,Ballot propositions:  numbering.,From committee without further action pursuant to Joint Rule 62(a).,1,8,1,1,
+CA1999A843,TRUE,TRUE,Elections:  voting.,Died at Desk.,1,26,7,7,
+CA1999A917,TRUE,TRUE,Presidential primaries.,Vetoed,3,26,10,10,
+CA1999A929,TRUE,TRUE,Payment for voting.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",2,10,2,2,
+CA1999A974,TRUE,TRUE,Political Reform Act:  monetary limits.,"Enacted - Chapter 130, Statutes of 2000",1,30,8,8,
+CA1999ACA13,TRUE,TRUE,Campaign expenditures:  political speech.,From committee without further action.,1,5,0,0,
+CA1999ACA14,TRUE,TRUE,Elections: disqualification of electors.,Died at Desk.,1,4,0,0,
+CA1999ACA19,TRUE,TRUE,Elections: votes.,From committee without further action.,1,4,0,0,
+CA1999S1002,TRUE,TRUE,Elections:  voter registration.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,14,3,3,
+CA1999S1086,TRUE,TRUE,Governor or Lieutenant Governor:  tie vote.,From Assembly without further action.,1,12,2,2,
+CA1999S1135,TRUE,TRUE,Mail ballot elections.,Vetoed,2,23,5,5,
+CA1999S1169,TRUE,TRUE,Campaign Financing Reform Act of 2000.,Died on file.,1,26,4,4,
+CA1999S1220,TRUE,TRUE,Elections:  initiative and referendum circulators.,From Assembly without further action.,1,16,4,4,
+CA1999S1223,TRUE,TRUE,Campaign contributions and expenditures.,"Enacted - Chapter 102, Statutes of 2000",1,31,9,9,
+CA1999S1225,TRUE,TRUE,Voter registration penalties.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,5,0,0,
+CA1999S1278,TRUE,TRUE,Voter registration:  county plans.,Vetoed,1,28,8,8,
+CA1999S1315,TRUE,TRUE,Republican Party National Convention:  selection of delegates.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,0,0,
+CA1999S1316,TRUE,TRUE,Water replenishment districts.,From Assembly without further action.,1,15,3,3,
+CA1999S165,TRUE,TRUE,Local government finance:  special taxes.,"Enacted - Chapter 535, Statutes of 2000",7,31,7,7,
+CA1999S28,TRUE,TRUE,Primary elections.,"Enacted - Chapter 898, Statutes of 2000",2,34,11,11,
+CA1999S365,TRUE,TRUE,Candidates:  nomination documents.,From Assembly without further action.,1,19,5,5,
+CA1999S384,TRUE,TRUE,Ballot measures:  withdrawal.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,0,0,
+CA1999S414,TRUE,TRUE,Voting procedures:  voter identification.,"Enacted - Chapter 260, Statutes of 2000",9,27,8,8,
+CA1999S415,TRUE,TRUE,Voter registration.,Returned to Secretary of Senate pursuant to Joint Rule 62(a).,8,10,3,3,
+CA1999S492,TRUE,TRUE,Conflicts of interest:  reporting.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,0,0,
+CA1999S608,TRUE,TRUE,Elections:  numbering of ballot measures.,Died on inactive file.,2,13,3,3,
+CA1999S682,TRUE,TRUE,Elections:  ballots.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,0,0,
+CA1999S86,TRUE,TRUE,Voter registration.,Vetoed,14,30,8,8,
+CA1999S907,TRUE,TRUE,Voter information:  confidentiality.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,8,1,1,
+CA1999SCA7,TRUE,TRUE,Charter counties:  supervisors.,From Assembly without further action.,4,23,4,4,
+CA1999A1099,TRUE,TRUE,Elections:  ballots.,"Enacted - Chapter 843, Statutes of 1999",1,22,7,7,
+CA1999A2078,TRUE,TRUE,Elections:  unlawful expenditures.,"Enacted - Chapter 840, Statutes of 2000",1,33,8,8,
+CA1999A22,TRUE,TRUE,Elections:  regular election dates.,"Enacted - Chapter 6, Statutes of 1999",8,18,6,6,
+CA1999A669,TRUE,TRUE,Election procedures.,"Enacted - Chapter 368, Statutes of 1999",1,32,6,6,
+CA1999S100,TRUE,TRUE,Political parties:  primaries:  delegate returns.,"Enacted - Chapter 18, Statutes of 1999",2,29,9,9,
+CA1999S1402,TRUE,TRUE,Republican Party:  county central committees.,"Enacted - Chapter 494, Statutes of 2000",2,22,8,8,
+CA1999S350,TRUE,TRUE,Presidential primary delegates and alternates.,"Enacted - Chapter 791, Statutes of 1999",1,24,5,5,
+CA1999S49,TRUE,TRUE,Elections:  regular election dates.,"Enacted - Chapter 2, Statutes of 1999",8,17,6,6,
+CA1999S50,TRUE,TRUE,Political Reform Act of 1974:  campaign statements.,"Enacted - Chapter 158, Statutes of 1999",13,27,6,6,
+CA1999S658,TRUE,TRUE,Political Reform Act of 1974:  campaign statements:  electronic filing.,"Enacted - Chapter 433, Statutes of 1999",1,25,8,8,
+CA2001ACA9,TRUE,TRUE,Right to have vote counted.,"Enacted - Resolution Chapter 114, Statutes of 2001",1,23,6,6,
+CA2001A1065,TRUE,TRUE,Ballot recounts:  approval of election denied.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",2,11,2,2,same bill as CA2002A1065
+CA2001A1300,TRUE,TRUE,Election dates.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",2,6,1,1,same bill as CA2002A1300
+CA2001A1496,TRUE,TRUE,Voter registration:  unique identifier.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,5,0,0,same bill as CA2002A1496
+CA2001A1513,TRUE,TRUE,Signature requirements:  Elections Code.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,7,0,0,same bill as CA2002A1513
+CA2001A1538,TRUE,TRUE,Driving license:  digitized signature.,Died on Senate inactive file.,1,20,7,7,same bill as CA2002A1538
+CA2001A1542,TRUE,TRUE,Absentee ballots.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,7,0,0,same bill as CA2002A1542
+CA2001A1610,TRUE,TRUE,Voting by prisoners.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,5,0,0,same bill as CA2002A1610
+CA2001A1651,TRUE,TRUE,Absentee ballots:  voter education program.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,12,0,0,same bill as CA2002A1651
+CA2001A1667,TRUE,TRUE,Voter registration:  residency confirmation.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,5,2,2,same bill as CA2002A1667
+CA2001A1688,TRUE,TRUE,Elections:  candidate nomination papers.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,9,1,1,same bill as CA2002A1688
+CA2001A1710,TRUE,TRUE,Part-time community college employees:  retirement plans.,Vetoed,10,24,6,6,
+CA2001A1713,TRUE,TRUE,Election data vendors.,Vetoed,1,23,7,7,same bill as CA2002A1713
+CA2001A1714,TRUE,TRUE,Public resources:  prohibited uses.,"Enacted - Chapter 154, Statutes of 2002",1,28,8,8,
+CA2001A183,TRUE,TRUE,Elections: expenses.,Vetoed,1,20,9,9,
+CA2001A28,TRUE,TRUE,Elections:  voting modernization.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",8,5,0,0,same bill as CA2002A28
+CA2001A397,TRUE,TRUE,Voter identity:   substantiation.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,8,3,3,same bill as CA2002A397
+CA2001A45,TRUE,TRUE,Presidential electors.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,2,2,same bill as CA2002A45
+CA2001A518,TRUE,TRUE,Absentee ballots:  military personnel.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,9,3,3,
+CA2001A528,TRUE,TRUE,Elections:  ballots.,Vetoed,1,22,6,6,
+CA2001A55,TRUE,TRUE,Corporations:  disclosure statements.,"Enacted - Chapter 1015, Statutes of 2002",4,34,9,9,
+CA2001A551,TRUE,TRUE,Industrial banks:  acquisition.,"Enacted - Chapter 1162, Statutes of 2002",3,27,9,9,
+CA2001A56,TRUE,TRUE,Voting Modernization Bond Act of 2002.,"Enacted - Chapter 902, Statutes of 2001",4,25,8,8,
+CA2001A561,TRUE,TRUE,Voter registration.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,0,0,same bill as CA2002A561
+CA2001A612,TRUE,TRUE,Overseas ballots:  military voters.,From Senate committee without further action.,2,25,5,5,same bill as CA2002A612
+CA2001A943,TRUE,TRUE,Statewide election administration system:  voter registration:  file maintenance.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,10,2,2,same bill as CA2002A943
+CA2001S1028,TRUE,TRUE,Elections.,Died on file.,1,20,5,5,same bill as CA2002S1028
+CA2001S1220,TRUE,TRUE,Polling place designation.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,5,0,0,same bill as CA2002S1220
+CA2001S137,TRUE,TRUE,Presidential electors.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,4,0,0,same bill as CA2002S137
+CA2001S3,TRUE,TRUE,Cumulative contributions.,From Assembly without further action.,1,21,6,6,same bill as CA2002S3
+CA2001S462,TRUE,TRUE,Absentee voting.,Vetoed,3,22,5,5,
+CA2001S585,TRUE,TRUE,Elections:  ballots.,"Enacted - Chapter 10, Statutes of 2002",2,20,6,6,same bill as CA2002S585
+CA2001S758,TRUE,TRUE,Identification envelope.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,11,2,2,same bill as CA2002S758
+CA2001S902,TRUE,TRUE,Precinct board members:  public postsecondary education.,Vetoed,4,27,7,7,same bill as CA2002S902
+CA2001S905,TRUE,TRUE,Public employees.,Vetoed,1,30,8,8,same bill as CA2002S905
+CA2001S965,TRUE,TRUE,Statewide primary elections.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,5,0,0,same bill as CA2002S965
+CA2001S976,TRUE,TRUE,Elections:  rights of voters.,"Enacted - Chapter 129, Statutes of 2002",1,29,9,9,same bill as CA2002S976
+CA2002A1065,TRUE,TRUE,Ballot recounts:  approval of election denied.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",2,11,2,2,same bill as CA2001A1065
+CA2002A1300,TRUE,TRUE,Election dates.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",2,6,1,1,same bill as CA2001A1300
+CA2002A1496,TRUE,TRUE,Voter registration:  unique identifier.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,5,0,0,same bill as CA2001A1496
+CA2002A1513,TRUE,TRUE,Signature requirements:  Elections Code.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,7,0,0,same bill as CA2001A1513
+CA2002A1538,TRUE,TRUE,Driving license:  digitized signature.,Died on Senate inactive file.,1,20,7,7,same bill as CA2001A1538
+CA2002A1542,TRUE,TRUE,Absentee ballots.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,7,0,0,same bill as CA2001A1542
+CA2002A1584,TRUE,TRUE,Elections: candidates’ names.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,7,0,0,
+CA2002A1610,TRUE,TRUE,Voting by prisoners.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,5,0,0,same bill as CA2001A1610
+CA2002A1651,TRUE,TRUE,Absentee ballots:  voter education program.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,12,0,0,same bill as CA2001A1651
+CA2002A1667,TRUE,TRUE,Voter registration:  residency confirmation.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,5,2,2,same bill as CA2001A1667
+CA2002A1688,TRUE,TRUE,Elections:  candidate nomination papers.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,9,1,1,same bill as CA2001A1688
+CA2002A1713,TRUE,TRUE,Election data vendors.,Vetoed,1,23,7,7,same bill as CA2001A1713
+CA2002A28,TRUE,TRUE,Elections:  voting modernization.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",8,5,0,0,same bill as CA2001A28
+CA2002A397,TRUE,TRUE,Voter identity:   substantiation.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,8,3,3,same bill as CA2001A397
+CA2002A45,TRUE,TRUE,Presidential electors.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,2,2,same bill as CA2001A45
+CA2002A561,TRUE,TRUE,Voter registration.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,0,0,same bill as CA2001A561
+CA2002A612,TRUE,TRUE,Overseas ballots:  military voters.,From Senate committee without further action.,2,25,5,5,same bill as CA2001A612
+CA2002A943,TRUE,TRUE,Statewide election administration system:  voter registration:  file maintenance.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,10,2,2,same bill as CA2001A943
+CA2002S1028,TRUE,TRUE,Elections.,Died on file.,1,20,5,5,same bill as CA2001S1028
+CA2002S1220,TRUE,TRUE,Polling place designation.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,5,0,0,same bill as CA2001S1220
+CA2002S137,TRUE,TRUE,Presidential electors.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,4,0,0,same bill as CA2001S137
+CA2002S3,TRUE,TRUE,Cumulative contributions.,From Assembly without further action.,1,21,6,6,same bill as CA2001S3
+CA2002S585,TRUE,TRUE,Elections:  ballots.,"Enacted - Chapter 10, Statutes of 2002",2,20,6,6,same bill as CA2001S585
+CA2002S758,TRUE,TRUE,Identification envelope.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,11,2,2,same bill as CA2001S758
+CA2002S902,TRUE,TRUE,Precinct board members:  public postsecondary education.,Vetoed,4,27,7,7,same bill as CA2001S902
+CA2002S905,TRUE,TRUE,Public employees.,Vetoed,1,30,8,8,same bill as CA2001S905
+CA2002S965,TRUE,TRUE,Statewide primary elections.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,5,0,0,same bill as CA2001S965
+CA2002S976,TRUE,TRUE,Elections:  rights of voters.,"Enacted - Chapter 129, Statutes of 2002",1,29,9,9,same bill as CA2001S976
+CA2001A1520,TRUE,TRUE,Elections.,"Enacted - Chapter 922, Statutes of 2001",4,28,8,8,
+CA2001A280,TRUE,TRUE,Precinct formation:  voters.,"Enacted - Chapter 904, Statutes of 2001",1,27,9,9,
+CA2001A719,TRUE,TRUE,Absentee voters.,"Enacted - Chapter 918, Statutes of 2001",1,24,6,6,
+CA2001A733,TRUE,TRUE,Elections:  extension of deadlines.,"Enacted - Chapter 919, Statutes of 2001",1,25,5,5,
+CA2001S7,TRUE,TRUE,Voting.,"Enacted - Chapter 925, Statutes of 2001",2,25,6,6,
+CA2003SCA14,TRUE,TRUE,Political reform.,From committee without further action.,6,11,1,1,
+CA2004ACA23,TRUE,TRUE,Primary elections.,From committee without further action.,11,5,2,2,
+CA2004ACA25,TRUE,TRUE,Elections:  voting age.,Died on inactive file.,1,13,6,6,
+CA2004SCA19,TRUE,TRUE,minimum voting age.,From committee without further action.,2,20,5,5,
+CA2003A1332,TRUE,TRUE,Elections:  Polling place workers.,Died at Desk.,1,4,0,0,
+CA2003A1531,TRUE,TRUE,Special recall election expenses.,From Senate committee without further action.,1,16,6,6,
+CA2003A1574,TRUE,TRUE,Candidates:  nomination process.,Died at Desk.,1,4,0,0,
+CA2003A1608,TRUE,TRUE,Voting age:  primary and special elections.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,9,0,0,
+CA2003A1681,TRUE,TRUE,Elections:  absentee voting.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,6,0,0,
+CA2003A1687,TRUE,TRUE,Elections.,From Senate committee without further action.,1,16,5,5,
+CA2003A177,TRUE,TRUE,Elections.,"Enacted - Chapter 425, Statutes of 2003",4,32,10,10,
+CA2003A487,TRUE,TRUE,Rental vehicle fees.,Vetoed,2,22,7,7,
+CA2003A526,TRUE,TRUE,Voter registration.,Vetoed,2,26,8,8,
+CA2003A603,TRUE,TRUE,Polling places.,From committee without further action pursuant to Joint Rule 62(a).,3,13,2,2,
+CA2003A622,TRUE,TRUE,Preelection procedures.,"From committee:  Filed with the Chief Clerk pursuant to Joint Rule 56.  Died pursuant to Art. IV, Sec. 10(c) of the Constitution.",1,8,1,1,
+CA2003A714,TRUE,TRUE,Elections:  election day procedures.,From Senate committee without further action.,1,19,5,5,same bill as CA2004A714
+CA2003A718,TRUE,TRUE,Elections:  municipal elections.,Vetoed,1,25,5,5,
+CA2003A828,TRUE,TRUE,Elections:  election day procedures.,Vetoed,1,32,10,10,
+CA2003S1023,TRUE,TRUE,Ballots.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,12,0,0,
+CA2003S152,TRUE,TRUE,Write-in candidates.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,8,1,1,
+CA2003S240,TRUE,TRUE,Overseas absentee voting.,Returned to Secretary of Senate pursuant to Joint Rule 56.,1,7,0,0,
+CA2003S348,TRUE,TRUE,Intermodal marine terminals.,Vetoed,1,39,8,8,
+CA2003S430,TRUE,TRUE,Statewide primary election.,Died on file.,17,26,6,6,same bill as CA2004S430
+CA2004A714,TRUE,TRUE,Elections:  election day procedures.,From Senate committee without further action.,1,19,5,5,same bill as CA2003A714
+CA2004S1606,TRUE,TRUE,Voting age.,From committee without further action.,1,12,4,4,
+CA2004S430,TRUE,TRUE,Statewide primary election.,Died on file.,17,26,6,6,same bill as CA2003S430
+CA2003A1689,TRUE,TRUE,Elections:  voter registration.,"Enacted - Chapter 364, Statutes of 2003",1,19,5,5,
+CA2003A188,TRUE,TRUE,Absentee voting.,"Enacted - Chapter 347, Statutes of 2003",15,32,7,7,
+CA2003A593,TRUE,TRUE,Voter registration.,"Enacted - Chapter 819, Statutes of 2003",1,25,8,8,
+CA2003S448,TRUE,TRUE,Voter registration.,"Enacted - Chapter 412, Statutes of 2003",1,23,7,7,
+CA1999A84,TRUE,TRUE,Planning and zoning:  retail stores.,Vetoed,2,29,8,8,
+CA1999S917,TRUE,TRUE,Political Reform Act of 1974.,"Enacted - Chapter 161, Statutes of 2000",1,21,6,6,
+CA1999S953,TRUE,TRUE,Campaign contributions and expenditures: Insurance Commissioner.,From Assembly without further action.,1,23,9,9,
+CA1999S1979,TRUE,TRUE,Water replenishment districts.,"Enacted - Chapter 894, Statutes of 2000",7,38,9,9,
+CA1999S762,TRUE,TRUE,Real estate fraud: recording fees.,"Enacted - Chapter 765, Statutes of 2000",1,32,8,8,
+CA2005S226,TRUE,TRUE,Elections: voting identification.,Returned to Secretary of Senate pursuant to Joint Rule 56.,18,7,2,2,
+CA1999S329,TRUE,TRUE,San Diego Regional Government Efficiency Commission.,"Enacted - Chapter 764, Statutes of 2000",1,32,9,8,1 vote(s) without a full list
+CA2009A101,TRUE,TRUE,Elections: vote by mail ballots.,Vetoed,1,22,8,8,

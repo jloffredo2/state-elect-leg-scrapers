@@ -35,10 +35,17 @@ DEL = '<strike class="amendmentDeletedText">'
 STATES = {
     "mt": dict(rules=True),
     "co": dict(rules=True),
-    "ia": dict(rules=True, line_numbers=True),
+    # IA scans can open with the study bill; the numbered file starts at "(SUCCESSOR TO SSB 3037)"
+    "ia": dict(rules=True, line_numbers=True, start=r"SUCCESSOR\s+TO"),
     "mo": dict(rules=True, bold=True, line_numbers=True, brackets=True, unmark=r"AN ACT"),
     "ar": dict(rules=True, line_numbers=True),
+    "ct": dict(rules=True, line_numbers=True, brackets=True),
+    "md": dict(rules=True, line_numbers=True),
+    "me": dict(rules=True, line_numbers=True),
     "id": dict(rules=True, line_numbers=True),
+    "ri": dict(rules=True, line_numbers=True),
+    "sd": dict(rules=True),
+    "ak": dict(rules=True, line_numbers=True, brackets=True),
     "nc": dict(rules=True, line_numbers=True, unmark=r"GENERAL ASSEMBLY OF NORTH CAROLINA[^<\n]*"),
     "oh": dict(rules=True, trailing_line_numbers=True),
     "nv": dict(rules=False, bold_italic=True, line_numbers=True, brackets=True),
@@ -204,7 +211,11 @@ def ocr(pdf_path):
 
 def parse_pdf(path, opts):
     with pdfplumber.open(path) as pdf:
-        lines = [l for p in pdf.pages for l in page_text(p, opts)]
+        pages = pdf.pages
+        if opts.get("start"):
+            hits = [i for i, p in enumerate(pages) if re.search(opts["start"], p.extract_text() or "")]
+            pages = pages[hits[-1]:] if hits else pages
+        lines = [l for p in pages for l in page_text(p, opts)]
     text = render(lines, opts)
     plain = re.sub(r"<[^>]+>", "", text)
     if readable(plain) < 0.5:

@@ -99,7 +99,7 @@ scrape_text <- function(UUID, session, bill_number){
     
     for(t in 1:length(text)){
       # Write the text to a file
-      write_lines(text[t], path = glue("{TEXT_OUTPUT_PATH}/{UUID}/{UUID}_{t}.txt"))
+      write_lines(text[t], file = glue("{TEXT_OUTPUT_PATH}/{UUID}/{UUID}_{t}.txt"))
     }
   } else{
     dir_create(glue("{TEXT_OUTPUT_PATH}/{UUID}"))
